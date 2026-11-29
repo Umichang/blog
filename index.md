@@ -590,13 +590,13 @@
 - [同じ値段で、何が飛び抜けていたのか――ファミコンの性能を、同時代の機械とカートリッジから読む](famicom-price-performance-cartridge-expansion.md) 🟡
 - [WiiとWii Uはなぜゲームデザイン史の中心から外れやすいのか](wii-wii-u-design-language-and-legacy.md) 🟢
 - [プレイステーション、セガサターン、NINTENDO64――次世代32/64ビット機戦争を市場から読む](playstation-saturn-n64-market-war-history.md) 🟢
-- [レポート：PCゲームと家庭用コンソールのゲームの性能比較](pc-vs-console-gaming-performance-report.md) 🟡
 - [携帯ゲーム機はなぜ性能で勝てなかったのか――駆動時間の法則が消えるまで](portable-console-competition-battery-software-history.md) 🟢
 
 ### ⚙️ ハードウェア技術・仕様・保護
 
 - [パチンコ・パチスロの「抽選」と「演出」はなぜ分かれているのか――遊技機を支える一方向制御](pachinko-pachislot-lottery-performance-separation.md) 🟡
 - [ハードウェア「スペック戦争」の実態史――128ビットからテラフロップスまで](128-bit-to-teraflops-spec-wars.md) 🟢
+- [PCゲームと家庭用ゲーム機の性能差は、どこで生まれるのか――汎用OSと専用OSの違いから読む](pc-vs-console-gaming-performance-report.md) 🟡
 - [なぜPS2・PS3世代のリマスターは難しいのか――ハード固有最適化を「技術的負債」で読む](ps2-ps3-remaster-technical-debt.md) 🔴
 - [海賊版をどう止め、正規のプレイヤーをどう守るか——任天堂の対策史を、本体・ゲーム・法の三つの手段で読む](nintendo-hardware-anti-piracy-report.md) 🟡
 - [Nintendo Switch 2の電池交換対応から読む、EU規制がハードウェア設計を変える仕組み](nintendo-switch-2-eu-battery-regulation-design.md) 🔴

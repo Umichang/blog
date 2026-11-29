@@ -1,409 +1,195 @@
 ---
-description: "PCゲームと家庭用ゲーム機ゲームの性能差は、単純に「PCのほうが高性能」「家庭用機のほうが最適化されている」では片づかない。実態としては、 PCは上限性能・自由度・拡張性で勝ち、家庭用機は一定性能の引き出しやすさ・開発時の予測可能性・ユーザー体験の統一性で勝つ 、という構図だ。"
-category: console-platform-history
+description: "Windows PC、SteamOS、家庭用ゲーム機を比べ、ゲームの実行経路と動作検証の範囲から、性能と遊びやすさの差がどこで生まれるかを読み解く。"
+category: hardware-tech-protection
 difficulty: yellow
 ---
 
-# レポート：PCゲームと家庭用コンソールのゲームの性能比較
+# PCゲームと家庭用ゲーム機の性能差は、どこで生まれるのか――汎用OSと専用OSの違いから読む
 
-## ― 汎用OSと専用OSの違いは、どこで効くのか
+> 2026年11月29日改版：記事全体を全面的に書き直し、最新の情報に更新しました。内容の変更はGitの履歴から追えます。
 
-## 1. 要旨
+同じゲームでも、高性能なPCなら、家庭用ゲーム機より高い解像度や、より滑らかな映像を狙える。処理を担うCPUや描画を担うGPUに予算を振り向けられ、デスクトップPCなら後から部品を交換できる。一方、家庭用機では、画質モードを一つ選ぶだけで、街に入っても戦闘が始まっても、画面の動きが安定していると感じることがある。この差はどこで生まれるのだろうか。
 
-PCゲームと家庭用ゲーム機ゲームの性能差は、単純に「PCのほうが高性能」「家庭用機のほうが最適化されている」では片づかない。実態としては、 **PCは上限性能・自由度・拡張性で勝ち、家庭用機は一定性能の引き出しやすさ・開発時の予測可能性・ユーザー体験の統一性で勝つ** 、という構図だ。
+ここでいうOSは、ゲームなどのソフトウェアに、処理時間やメモリを割り当て、機器を使えるようにする基本ソフトウェアだ。Windowsのような汎用OSと、特定の本体向けに作られた専用OSでは、ゲームが機器を使うまでの経路と、開発チームが事前に揃えられる条件が違う。街のデータを読み込む場面から、その違いを見ていこう。
 
-特に近年は、PC側にも変化がある。Windowsだけでなく、Steam Deck以降のSteamOS／Proton環境が成長し、LinuxベースのゲーミングOSが「PCだけど家庭用機に近い体験」を提供し始めている。ValveはSteamOSをLinuxベースのOSとして位置づけ、Steam DeckにはWindowsゲームを動かす互換レイヤーであるProtonが含まれると説明している。[[1](#ref-1)][[2](#ref-2)]
+***
 
-一方で、PCゲーム市場の中心は依然としてWindowsだ。Steam Hardware & Software Surveyの2026年4月データでも、OS全体ではWindowsが93.47%、Linuxが4.52%となっている。つまり、SteamOSは重要な新潮流ではあるものの、現時点では「Windowsを置き換えた主流」ではなく、 **携帯PC・リビングPC・Steamエコシステム向けの強い選択肢** と見るのが妥当である。[[3](#ref-3)]
+## 街の入口で、ゲームは何を待つのか
 
----
+プレイヤーが街へ入るとき、ゲームは建物の形や表面の画像をストレージから読み込み、描画に間に合うように渡す。このときゲームが使うのが、読み込みや描画を依頼するための窓口であるAPIだ。OSは処理や機器へのアクセスを管理し、ドライバと呼ばれるソフトウェアが、機器ごとの制御を引き受ける。家庭用機もこうした層を持つ。たとえばソニーが公開するPS4のオープンソースソフトウェア一覧には、OSの中核に使われるFreeBSDカーネルが載っている。[[1](#ref-1)]
 
-## 2. 比較対象の整理
+Xbox Series X｜Sでは、マイクロソフトがSSD、データを展開する専用回路、読み込み用APIのDirectStorageなどを、Xbox Velocity Architectureとして組み合わせた。旧来のファイル読み込みでは、細かな依頼が大量にあるほど、依頼ごとの処理やデータのコピーにCPUの時間がかかる。Xbox向けDirectStorageは依頼をまとめ、コピーを減らす。圧縮データの展開も専用回路へ渡せるため、CPUはその時間をゲームの別の処理に使える。ファイルの中身を読み出すために周辺で費やすこうした手間が、OSのオーバーヘッドの具体例だ。[[2](#ref-2)][[3](#ref-3)]
 
-ここでいう「PCゲーム」は、主に以下を含む。
+WindowsにもDirectStorageがあり、バージョン1.1ではGDeflateという圧縮形式のデータをGPUで展開できるようになった。マイクロソフトは高速なNVMe SSDと最新のドライバを推奨している。ゲーム側で機能を実装したうえで、どのSSDやGPU、ドライバの組み合わせで効果が出るかを確かめることになる。家庭用機の専用設計が効くのは、ハードウェアと読み込み経路を一緒に決め、その条件を開発チームがあらかじめ使える点だ。[[4](#ref-4)]
 
-| 区分 | 代表例 | 特徴 |
-|---|---|---|
-| Windows PC | デスクトップPC、ゲーミングノート、ROG Ally系 | 最大市場。DirectX、各種ランチャー、MOD、周辺機器が強い |
-| SteamOS系PC | Steam Deck、SteamOS対応携帯機、Steam Machine | Linuxベース。Steam中心。ProtonでWindowsゲームを動かす |
-| Linuxゲーミング環境 | Bazziteなど | SteamOSに近い体験を一般PC・携帯PCに拡張 |
+もう一つ、遊んでいる最中に資源を取り合うことがある。PCでクラウド同期や録画、別のゲームの更新が走れば、ゲームと同じCPU、メモリ、ストレージを使う。処理が重なった瞬間に画面一枚を作る時間が伸びれば、平均では滑らかに動いていても、一瞬の引っかかりとして見える。家庭用機にもダウンロードや録画はある。提供する機能とゲームへの資源配分を、本体メーカーがまとめて設計できる点に違いがある。
 
-「家庭用ゲーム機」は、主にPS5／Xbox Series X｜S／Nintendo Switch系のような、ハードとOSとストアが統合された環境を想定する。
+遊び始めるまでの待ち時間にも別の経路がある。PCでは、購入したストアから、ゲームを起動・更新するランチャーが開き、作品によってはメーカー独自のランチャーや、利用権を確認するDRMが続く。ログインや更新で待つのは起動時の問題であり、プレイ中に画面へ情報を重ねるオーバーレイの相性や、裏で動く処理の負荷とは切り分けて考えたい。家庭用機ではストアや利用権の確認を本体側の仕組みに統合できる。ゲームが止まった場面を見れば、調べるべき経路も変わってくる。
 
-PlayStation系では、Sonyの公式OSSページでPlayStation製品に使われるオープンソースソフトウェアが公開されており、PS4のページにはFreeBSD Kernelなどが明記されている。Xbox Series X｜Sは、Windows系技術やDirectX、専用ストレージアーキテクチャと密接に結びついた設計だ。MicrosoftはXbox Velocity Architectureを、SSD・専用ハードウェア・DirectStorage APIなどを組み合わせたアセットストリーミング基盤として説明している。[[4](#ref-4)][[5](#ref-5)]
+***
 
----
+## 同じ街の入口で、もう一度起こせるか
 
-## 3. 性能比較の基本構図
+QA（品質保証）の担当者に「街に入った瞬間、画面が止まる」という報告が届いたとする。家庭用機なら、まず同じ機種、ゲームのバージョン、画質モード、セーブデータを揃えて入り直せる。機種違いや本体ソフトの版、テレビの表示設定など、確認する条件は残る。それでも、機種を一つに絞れば、CPUやGPUの構成まで入れ替えて調べる必要は通常ない。
 
-### 3.1 ピーク性能：PCが有利
+PC版で同じ報告を受けたときは、GPUとCPUの型番に加え、VRAM（GPUが描画データを置くメモリ）の容量、OSとドライバの版、解像度を聞きたくなる。ストアやランチャーが違えば起動経路も変わる。操作が止まったという報告なら、キーボードとマウスで起きたのか、コントローラーを途中でつないだときに起きたのかでも、再現手順が変わる。一つの軸で選択肢が増えるたび、ほかの軸と組み合わさる。テストに必要な機材だけでなく、サポートが聞き取る情報と、修正後に確かめ直す範囲も増えていく。
 
-最高級GPU・高クロックCPU・大容量メモリ・高速NVMe SSDを組み合わせたハイエンドPCは、家庭用ゲーム機より高い解像度、フレームレート、レイトレーシング品質を狙える。
+![家庭用機の同一機種では本体構成を揃えやすく、PCでは部品や設定などの組み合わせでQAの検証範囲が広がる](image/pc-console-qa-verification-scope.webp)
 
-PCの強みは、たとえるなら「レースカーを自分で組める」ことだ。高価なパーツを投入すれば、4K高リフレッシュレート、ウルトラ設定、マルチモニター、VR、高品質MODなど、家庭用機の枠を超える体験が可能になる。
+そこでPC版のチームは、全候補の組み合わせから、最低動作環境に近い構成や、利用者が多い構成、過去に不具合が出た構成を選ぶ。同じ不具合でも、全員に出る場合と、特定のドライバでだけ出る場合では、修正の優先順位も告知の書き方も違う。本体構成が揃っていることは、遊ぶ人に同じ調整結果を届けやすくするだけでなく、問題が起きたあとに調べる範囲も狭めてくれる。
 
-ただし、これは **上限性能の話** だ。市場に存在するPCの大半はハイエンドではない。PCゲーム開発では、多様なハードウェア構成への対応が常に課題になる。
+***
 
-### 3.2 実効性能：家庭用機が意外に強い
+## Steam Deckは、Windows向けゲームをどう動かすか
 
-家庭用機は、同価格帯のPCと比べると実効性能で強みを発揮しやすい。理由は明確だ。
+Steam DeckのライブラリでWindows向けのゲームを選ぶと、Linuxを基盤にしたSteamOSでも、そのまま起動できる作品がある。間に入るのがProtonだ。互換層とは、ある環境向けに書かれたソフトウェアからの呼び出しを、別の環境で受けられるようにする仕組みである。ProtonはWineを使ってWindowsのAPIに応え、描画ではDXVKやvkd3d-protonを使い、DirectXのうち主にDirect3Dの呼び出しを、別の描画APIであるVulkanへ変換する。ゲーム本体はWindows向けのまま、呼び出しの行き先が変わる。[[5](#ref-5)][[6](#ref-6)]
 
-- ハード構成が固定されている
-- OS・ドライバ・API・ストレージがゲーム向けに統合されている
-- 開発者が特定構成に対して深く最適化できる
-- ユーザー環境のばらつきが少ない
-- バックグラウンドプロセスや常駐ソフトの影響が小さい
+![WindowsとSteamOSで同じWindows向けゲームを実行する経路。SteamOSではProtonがゲームからの呼び出しを橋渡しする](image/pc-console-windows-steamos-execution-path.webp)
 
-たとえばXbox Velocity Architectureは、ストレージ、専用I/O、展開処理、APIをまとめてゲームのアセットストリーミングに最適化する設計だ。Microsoftは、DirectStorageのコンソール向け説明で、DirectStorageがOSオーバーヘッドを減らし、ハードウェア展開によってCPU負荷を下げると説明している。[[5](#ref-5)][[6](#ref-6)]
-
-PCにもDirectStorageはある。MicrosoftはDirectStorage 1.1について、GPU展開とGDeflateを利用でき、NVMe SSDや最新ドライバの利用を推奨している。ただしPCでは、SSD、GPU、ドライバ、OS設定、ゲーム側実装がそろわないと効果が出にくい。家庭用機では、その前提条件を最初からプラットフォーム側が固定できる。[[7](#ref-7)]
-
----
-
-## 4. 汎用OSのオーバーヘッドとは何か
-
-「Windowsは重い」「汎用OSはオーバーヘッドがある」とよく言われるが、これは単にCPU使用率が数%高いという話だけではない。主なオーバーヘッドは次の通りだ。
-
-### 4.1 バックグラウンド処理
-
-Windows PCでは、ゲーム以外にも多くの処理が同時に動く。
-
-![Windows PCのバックグラウンド処理とゲームへの影響](image/pc-console-background-overhead.webp)
-
-家庭用機にもバックグラウンド処理はあるが、ゲーム体験を壊さない範囲に設計・制限されている。PCではユーザーが自由に環境を構築できる反面、ゲームに関係ないソフトがフレームタイムの乱れ、入力遅延、メモリ消費、I/O競合を生むことがある。
-
-### 4.2 ドライバと互換性レイヤー
-
-PCゲームは、膨大なGPU、CPU、メモリ構成、ディスプレイ、入力機器、サウンド環境に対応する必要がある。これはゲーマーにとっては自由度だが、開発側には検証コストとして跳ね返る。
-
-家庭用機なら「このGPU、このメモリ帯域、このSSD、このコントローラー」でほぼ固定だ。PCでは「あるユーザーだけクラッシュする」「特定ドライバだけ描画が崩れる」「特定ランチャーのオーバーレイで不具合が出る」といった問題が起きやすい。
-
-### 4.3 セキュリティと管理機能
-
-汎用OSはゲーム専用ではない。仕事、金融、ブラウジング、開発、動画編集、企業管理などにも使われる。そのため、ゲームだけを考えれば余分に見えるセキュリティ機能、権限管理、互換性維持、仮想化、更新機構が必要である。
-
-これは「無駄」というより、PCが汎用機であるための税金だ。ゲーム機は空港の専用レーン、PCは巨大な総合駅、という感じだ。総合駅は便利だが、人も店も広告も多く、ゲームだけに最短化されてはいない。
-
-### 4.4 ストア・ランチャー・DRMの多重化
-
-PCではSteam、Epic Games Store、Battle.net、EA app、Ubisoft Connect、Xboxアプリなどが並立する。これらは便利な反面、以下のコストを生む。
-
-![PCのストア・ランチャー・DRMの重層構造](image/pc-console-launcher-stack.webp)
-
-家庭用機にもDRMやストア認証はあるが、プラットフォーム全体に統合されている。PCでは「ゲームの上にストア、その上にOS、その横に別ランチャー」という重層構造になりがちだ。
-
----
-
-## 5. SteamOSの最新動向と意味
-
-SteamOSは、PCゲームの世界においてかなり面白い中間地点だ。PCの自由度を残しつつ、家庭用機のような起動体験・スリープ復帰・コントローラー操作・統一UIを目指している。
-
-ValveはProtonを、SteamクライアントでWindows専用ゲームをLinux上で動かすためのツールとして公開している。Steam Deckのソフトウェア紹介でも、SteamOSはLinuxシステムであり、Protonによって開発者の移植作業なしにゲームを動かせる場合があると説明されている。[[1](#ref-1)][[2](#ref-2)]
-
-### 5.1 Protonとは何か
-
-Protonは、単なる「Windowsゲーム起動ボタン」ではない。大まかには、Windows向けゲームが期待するAPIや実行環境を、Linux上で再現する互換レイヤーだ。Wineを土台にしつつ、DirectXをVulkanへ変換するDXVKやvkd3d-proton、音声・動画・入力・Steamworks連携などの部品を組み合わせ、Steamクライアントから扱いやすい形にまとめている。ValveのProtonリポジトリでも、ProtonはWineなどを使ってWindows専用ゲームをLinux上で動かすためのツールとして説明されている。[[2](#ref-2)]
-
-![WindowsとLinux／ProtonにおけるWindows向けゲームの実行経路](image/pc-console-proton-compatibility-layer.webp)
-
-新人プランナー向けに言うなら、Protonは「ゲームを移植する」のではなく、 **Windowsゲームが呼び出す前提条件をLinux側で受け止める翻訳・互換の層** だ。ゲーム側から見るとWindowsのAPIを呼んでいるつもりでも、その裏では描画、入力、ファイルアクセス、ネットワーク、動画再生、ミドルウェアなどがLinux環境へ橋渡しされる。
-
-この仕組みがあるため、SteamOSはLinuxベースでありながら、多くのWindows向けSteamゲームを動かせる。ただし、Protonは万能ではない。Windowsの機能を完全に再現できない場合、独自ランチャーやDRMが複雑な場合、アンチチートがカーネル空間に依存する場合などは、互換性の壁に当たりやすい。
-
-Proton周辺では、互換性と性能を上げるための低レイヤー改善も続いている。たとえばNTSYNCは、Windows NT系の同期プリミティブをLinux上でより正確かつ効率よく扱うためのLinuxカーネル側ドライバだ。Linuxカーネル文書では、NTSYNCはユーザー空間のNTエミュレータ向け互換ツールであり、既存のユーザー空間実装だけではWindows相当の性能と正確な意味論を両立しにくいことが背景として説明されている。Wine側でもNTSYNCを使った同期処理の実装が提案されている。[[11](#ref-11)][[12](#ref-12)]
-
-ただし、NTSYNCは「SteamOSなら常に効く魔法の高速化」と見るべきではない。効果はカーネル、Wine/Proton側の対応、ゲームの処理内容によって変わる。ここで重要なのは、SteamOSやProtonが静的な互換レイヤーではなく、Linuxカーネル、Wine、DXVK、vkd3d-proton、ドライバ更新と一緒に改善され続ける技術スタックだという点である。
-
-### 5.2 SteamOSのメリット
-
-SteamOSの強みは、特に携帯ゲーミングPCで出る。
+出典：Steam Deck公式ソフトウェア紹介、ValveのProtonリポジトリ。[[5](#ref-5)][[6](#ref-6)]
 
 ![Steam Deck OLED本体](image/steam-deck-oled-official.webp)
 
 *画像引用: [Steam Deck公式サイト](https://www.steamdeck.com/en/)（Valve公開のSteam Deck OLED本体画像, © Valve Corporation。携帯ゲーミングPCとしての本体形状と操作系を説明するために引用。WebP変換）*
 
-![SteamOSが携帯ゲーミングPCで効く理由](image/pc-console-steamos-benefits.webp)
+ValveはSteam Deckの動作確認結果を、「確認済み（Verified）」「プレイ可能（Playable）」「非対応（Unsupported）」「不明（Unknown）」の4分類で表示する。「プレイ可能」には手動設定などが必要な作品が入り、「不明」はValveによる確認が済んでいないことを示す。評価では起動に加え、内蔵コントローラーで操作できるか、小さな画面で文字が読めるかといった点も見る。PCゲームの買い手が、遊ぶ機種を決めたうえで動作の目安を持てる。SteamOSとSteam Deckの組み合わせは、固定構成と検証の仕組みをPCに持ち込むという意味で、「PCの家庭用機化」の試みである。[[7](#ref-7)][[8](#ref-8)]
 
-Steam Deck Verifiedでは、ValveがSteam Deckでの互換性評価を行い、Verified、Playable、Unsupported、Unknownの4カテゴリで表示している。これは、PCでありながら家庭用機的な「このゲームはこの環境で遊べるのか」を可視化する仕組みだ。[[8](#ref-8)]
+互換性は、ゲームの画面が開いたあとにも問われる。たとえば、対戦前に不正を検知するアンチチートが、Windowsのカーネル（OSの中核部分）で動くことを前提にしていれば、そこで進めなくなる。Valveは、Protonで一部のアンチチート製品に対応する一方、Windowsのカーネル空間で動く方式はサポート対象外としている。独自ランチャーやDRMが動作を妨げる場合もある。[[9](#ref-9)]
 
-### 5.3 SteamOSの弱点
+逆に、OSの側に手を入れることで互換性や処理効率を改善できることもある。ゲームの中で複数の処理が並行して走ると、一方が終わるまで他方を待たせる仕組みが要る。NTSYNCは、Windows NT系のこうした待ち合わせをLinuxのカーネル側で扱うための仕組みで、Wineでは開発版10.16で対応が発表された。効果は、利用するカーネルやWine・Protonの版と、ゲームが待ち合わせをどれだけ使うかで変わる。[[10](#ref-10)][[11](#ref-11)][[12](#ref-12)]
 
-一方で、SteamOSにも明確な弱点がある。
+2026年10月のSteam Hardware & Software Surveyでは、任意参加の調査におけるOSの割合はWindowsが93.70%、Linux全体が3.95%だった。SteamOSを含むLinux向けの検証を計画する際は、この調査でWindowsの利用が多いことと、Steam Deckという具体的な検証対象を選べることを、別々の判断材料にできる。[[13](#ref-13)]
 
-最大の問題は、 **互換性が100%ではない** ことだ。Protonは非常に強力だが、すべてのWindowsゲームが完全に動くわけではない。ValveもProtonを「進行中のプロジェクト」と位置づけ、カーネル空間のアンチチートは現在サポートされず推奨しないと説明している。特に問題になりやすいのは、カーネルレベルのアンチチートや独自ランチャーだ。[[9](#ref-9)][[10](#ref-10)]
+***
 
-つまりSteamOSは、シングルプレイ中心、Steam中心、携帯機中心ならかなり強い。しかし、競技系FPS、ライブサービス、独自ランチャー依存タイトルを多く遊ぶユーザーにとっては、Windowsのほうが安全だ。
+## Steam Machineは、同じ仕組みをテレビの下へ持ち込む
 
-### 5.4 SteamOSは「PCの家庭用機化」である
-
-SteamOSの本質は、Linuxそのものよりも、 **PCゲーム環境をゲーム機的に再設計する試み** だ。
-
-Windows PCは「何でもできる機械」だ。SteamOSは「Steamゲームを気持ちよく遊ぶ機械」に寄せている。この違いは大きい。新人プランナー向けに言うなら、SteamOSはプラットフォーム設計として、PCとコンソールの中間にある「半固定環境」だ。
-
-### 5.5 Steam Machineの発売で「リビング向けSteamOS PC」が具体化
-
-Valveは2025年11月12日に新しいSteam Machineを発表し、2026年6月22日に予約受付を開始した。2015年のSteam Machineが複数メーカーによる製品群だったのに対し、今回はValveが設計した約160mm角の小型PCで、テレビにつないでSteamライブラリを遊ぶことを明確な用途としている。[[13](#ref-13)][[14](#ref-14)]
+2025年11月、ValveはリビングのテレビにつないでSteamライブラリを遊ぶ小型PC、Steam Machineを発表した。2026年2月5日（日本時間）には、メモリとストレージの供給不足と価格高騰を受け、Steam MachineとSteam Frameの価格と具体的な出荷時期を見直すと明らかにした。この時点で上半期の出荷目標は維持していた。部材高騰が価格と出荷計画にどう波及したかは、[半導体価格高騰とゲーム機への影響を扱った記事](ai-demand-semiconductor-price-surge-console-industry-impact.md)に譲る。[[14](#ref-14)][[15](#ref-15)]
 
 ![Steam Machine本体](image/steam-machine-official.webp)
 
-*画像引用: [Steam Machine公式製品ページ](https://store.steampowered.com/sale/steammachine)（Valve公開のSteam Machine本体画像, © Valve Corporation。リビング向け小型PCとしての本体形状を説明するために引用。WebP変換）*
+*画像引用: [Steam Machine公式製品ページ](https://store.steampowered.com/hardware/steammachine)（Valve公開のSteam Machine本体画像, © Valve Corporation。リビング向け小型PCとしての本体形状を説明するために引用。WebP変換）*
 
-主な仕様は次の通りだ。
+Valveは2026年6月22日（米国太平洋時間）に発売を告知し、直販地域で予約受付を始めた。初回は登録順で購入枠を決めず、受付後に順番を無作為に決める抽選方式だった。発売時の米国価格は、512GBが1,049ドル、2TBが1,349ドル。Steam Controller同梱版はそれぞれ1,128ドルと1,428ドルだった。[[16](#ref-16)][[17](#ref-17)]
 
-| 項目 | Steam Machineの仕様 |
-|---|---|
-| CPU | セミカスタムAMD Zen 4、6コア／12スレッド、最大4.8GHz、TDP 30W |
-| GPU | セミカスタムAMD RDNA 3、28 CU、最大持続クロック2.45GHz、TDP 110W |
-| メモリ | 16GB DDR5＋8GB GDDR6 VRAM |
-| ストレージ | 512GBまたは2TBのNVMe SSD。microSDで拡張可能 |
-| OS | Arch LinuxベースのSteamOS 3。デスクトップ環境はKDE Plasma |
+日本では6月23日、正規販売代理店のKOMODOが台湾・香港と同時に、公式ストア「KOMODO STATION」で販売を始めた。国内の発売時価格は税込で、512GBが189,980円、2TBが249,980円。Steam Controller同梱版はそれぞれ204,980円と264,980円だった。販売開始後はサイトにアクセスが集中し、順番待ちが発生した。[[18](#ref-18)][[19](#ref-19)][[20](#ref-20)]
 
-ValveはSteam Deckの6倍を超える性能と、FSR 4.1を利用した最大4Kのゲーム体験を掲げている。また、Steam Deck Verifiedに相当する「Steam Machine Verified」を導入し、各ゲームがどの程度動作するかを購入前に確認できるようにする。[[13](#ref-13)]
+Steam Machineは、ストレージ容量を選べる一方、CPUとGPUが共通で、開発者がテレビ向けの調整を試す基準にできる。ValveはSteam Machine向けにも動作確認の区分を用意した。[[8](#ref-8)][[14](#ref-14)] そのうえでValveは、Steam DeckとSteam Machineを本質的にはPCと位置づけている。[[21](#ref-21)] SteamOS 3.8では、好みの部品で組んだリビングのPCでも、Steam Machineと同じコードとOSを動かせるようになった。対応するGPUは、現時点でAMD製のみである。[[16](#ref-16)] そこでSteam Machineと同じ操作画面を使えても、部品が異なれば検証条件も変わる。SteamOSが揃える操作環境と、Valveの本体が揃えるハードウェア構成には、それぞれの役割がある。
 
-一方、米国価格は512GBモデルが1,049ドル、2TBモデルが1,349ドルで、Steam Controller付きはそれぞれ79ドル高い。Valveは、家庭用機のようにハードを原価割れで販売してソフトやサブスクリプションで回収する方式を採らず、Steam Machineをコンソールではなく「PCゲームの拡張」と位置づけている。部品価格の上昇と供給不足により当初の価格目標を維持できず、初回生産数も制約を受けたという。[[14](#ref-14)]
+***
 
-予約は2026年6月25日10時（太平洋時間）に一度抽選され、購入案内は6月29日の週から年内にかけて順次送られる予定だ。日本ではValveからの直接販売ではなく、公式販売代理店KOMODOを通じて扱われる。[[13](#ref-13)][[14](#ref-14)]
+## Windows、SteamOS、家庭用機で揃えられる条件
 
-性能比較の観点で重要なのは、Steam Machineが **家庭用機に近い固定構成と統一UIを持ちながら、別のアプリやOSも導入できるPC** だという点である。固定ハードによってValveや開発者は動作検証と最適化の基準を作りやすくなるが、価格構造、周辺機器、ソフトウェアの自由度はPCの論理を維持している。
-
-さらにValveは、SteamOS 3.8から一般のリビングPCにもSteam Machineと同じコードベースのOSを導入できるようにした。現時点ではAMD GPUのみの対応だが、Steam Machineは単体製品であると同時に、SteamOSを自作PCや他社ハードへ広げるための基準機としての意味も持つ。[[13](#ref-13)]
-
----
-
-## 6. 家庭用ゲーム機のメリット
-
-### 6.1 最適化しやすい
-
-家庭用機最大の強みは、固定ハードだ。開発者は、CPUコア数、GPU性能、メモリ容量、I/O性能、コントローラー、表示モードをかなり正確に想定できる。
-
-PCでは「最低設定」「推奨設定」「ウルトラ設定」を分ける必要があるが、家庭用機では特定のターゲットに合わせて最適化できる。結果として、スペック表だけを見るとPCより劣るハードでも、見た目やフレームレートが安定しやすい。
-
-### 6.2 ユーザー体験が安定している
-
-家庭用機では、ユーザーがゲームを買って起動するまでの経路が短い。
-
-- 本体を起動
-- ゲームを選ぶ
-- 遊ぶ
-
-PCでは、その間に以下が入りがちだ。
-
-- OS更新
-- GPUドライバ更新
-- ランチャーログイン
-- ランタイム導入
-- グラフィック設定
-- コントローラー設定
-- 互換性確認
-
-もちろんPCに慣れたゲーマーにはこれも楽しみの一部だが、一般ユーザー向けには摩擦だ。
-
-### 6.3 開発・QAの予測可能性
-
-家庭用機は、QAの観点でも有利だ。検証対象が限定されるため、「全ユーザーで同じように動く」状態を作りやすい。
-
-![家庭用機とPC版のQA範囲の違い](image/pc-console-qa-scope.webp)
-
-PC版では、GPUメーカー、VRAM容量、CPU世代、OSバージョン、ドライバ、解像度、入力機器、ウルトラワイド、MOD、ランチャーなど、検証項目が爆発する。家庭用機では、その分のコストをゲーム内容やパフォーマンス調整に回しやすい。
-
----
-
-## 7. 家庭用ゲーム機のデメリット
-
-### 7.1 上限性能は固定される
-
-家庭用機は発売時点のハードに縛られる。世代後半になるほど、PCとの差は広がる。中間強化モデルはあるが、それでもPCのようにGPUだけ交換することはできない。
-
-### 7.2 表現設定の自由度が低い
-
-家庭用機では、グラフィック設定が限られることが多い。
-
-- 品質モード
-- パフォーマンスモード
-- 120Hzモード
-- レイトレーシングON/OFF
-
-この程度に整理されることが一般的だ。これは分かりやすい反面、PCのようにテクスチャ、影、AO、DLSS/FSR、視野角、描画距離、フレーム上限などを細かく調整したいユーザーには物足りない。
-
-### 7.3 ストアとプラットフォームに縛られる
-
-家庭用機では、ストア、セーブ、オンライン、MOD、外部ツール、配信機能、周辺機器がプラットフォームの制約下にある。PCは不便なことも多いが、やろうと思えばかなり自由だ。
-
-家庭用機は「旅館の会席料理」、PCは「巨大な業務スーパー＋自炊」だ。前者は整っていて失敗しにくい。後者は面倒だが、自由度と上限が高い。
-
----
-
-## 8. PCゲームのメリット
-
-### 8.1 上限性能と拡張性
-
-PC最大の魅力は、性能の天井が高いことだ。
-
-- 4K／8K
-- 高リフレッシュレート
-- ウルトラワイド
-- マルチモニター
-- 高品質レイトレーシング
-- DLSS／FSR／XeSS
-- MOD
-- 配信・録画・編集の統合
-- キーボード・マウス・各種コントローラー
-- VR・シミュレーター周辺機器
-
-家庭用機は「一定品質を多くの人に届ける」設計だ。PCは「こだわる人が限界まで伸ばせる」設計だ。
-
-### 8.2 後方互換・保存性
-
-PCゲームは、古いタイトルを長く遊べる可能性が高い。もちろんOS更新やDRM終了で動かなくなる例もあるが、エミュレーション、互換レイヤー、MOD、非公式パッチにより復活することもある。
-
-家庭用機は世代交代の影響を受けやすく、ストア閉鎖や互換性方針に左右される。
-
-### 8.3 開発者にとっての市場規模
-
-PCは世界市場が大きく、Steamを中心にインディーゲームの販売経路も整っている。家庭用機に比べると、ストア審査や開発機材のハードルが低い場合も多く、早期アクセスや頻繁なアップデートとも相性がよい。
-
----
-
-## 9. PCゲームのデメリット
-
-### 9.1 環境差が大きい
-
-PC版開発の最大の敵は、ユーザー環境のばらつきだ。
-
-同じゲームでも、以下のような差がある。
-
-![PCゲームのユーザー環境差](image/pc-console-pc-environment-variance.webp)
-
-新人プランナーが理解すべきなのは、PC版の仕様を考えるとき、 **「ゲームデザイン」だけでなく「環境差を吸収する設計」も必要になる** ということだ。
-
-### 9.2 追加コストが発生する
-
-PCゲームでは、家庭用機には少ない追加コストが発生する。
-
-![PCゲームで発生しやすい追加コスト](image/pc-console-pc-extra-costs.webp)
-
-PCゲームは安いセールも多いが、総体験としては「機材と知識に投資する趣味」になりやすい。
-
----
-
-## 10. Windows、SteamOS、家庭用機の比較
-
-| 観点 | Windows PC | SteamOS系PC | 家庭用ゲーム機 |
+| 比較する点 | Windows PC | SteamOS搭載PC | 家庭用ゲーム機 |
 |---|---|---|---|
-| 性能上限 | 非常に高い | 機種次第 | 固定。世代内では一定 |
-| 体験の安定性 | 環境差が大きい | Steam中心なら高い | 高い |
-| 互換性 | 最大 | Proton依存。弱点あり | その機種向けなら高い |
-| アンチチート対応 | 強い | 一部タイトルで弱い | 強い |
-| UI | 汎用PC寄り | コンソール寄り | 完全にコンソール向け |
-| MOD | 強い | タイトル次第 | 弱い |
-| 開発QA負荷 | 高い | 中〜高 | 比較的低い |
-| ストア自由度 | 高い | Steam中心 | 低い |
-| 携帯機体験 | Windowsは課題あり | 強い | Switch系は強い |
-| 長期保存性 | 比較的強い | 比較的強い | 世代・ストア方針に依存 |
+| ゲームの実行経路 | Windows向けゲームがWindowsのAPIを使う | Windows向けゲームは主にProtonを介する | 各機種向けのゲームが本体のAPIを使う |
+| 性能の上限と調整 | 部品構成に応じて高い性能を狙え、画質設定で幅を持たせやすい | 上限は搭載機種による。Steam Deckなどは実機を基準に調整できる | 機種ごとの性能枠で、画質や滑らかさのモードを調整できる |
+| 購入から起動まで | ストアとランチャーの組み合わせが作品ごとに異なる | Steamを中心に操作が揃い、独自ランチャーは作品ごとに確認が要る | ストアや利用権確認が本体側に統合されている |
+| QAとサポートで見る条件 | 部品、OS、ドライバ、表示、入力、配信経路の組み合わせ | 上記に加え、Protonやアンチチートの対応状況。Valve製の機種では本体構成を揃えやすい | 対象機種、本体ソフト、表示モード、周辺機器など |
 
----
+***
 
-## 11. ゲームプランナー視点で重要なポイント
+## プランナーは、どの遊びをどの環境で確かめるか
 
-新人ゲームプランナーにとって大事なのは、「性能」は単なるスペック表ではなく、 **設計上の制約条件** だということだ。
+PC版の設定項目を考えるなら、まず設定を下げた画面で、遊びに必要なものが残るかを見たい。たとえば敵の攻撃予告が地面の発光だけで伝わるゲームでは、エフェクトを減らしたときにも範囲が読める必要がある。最低動作環境にはどこまでの体験を約束し、推奨環境ではどの解像度・画質設定・滑らかさを目標とするか。部品名と合わせて書けば、買う人にもQAにも、想定する遊びが伝わる。対戦や協力プレイがあるなら、描画の速さで操作や判定が変わらないか、ロードに時間がかかる参加者をどう待つかも仕様に入る。
 
-### 11.1 PC向けに考えるべきこと
+入力機器については、単に「ゲームパッド対応」と書くところから、もう一歩進める。キーボードとマウスで始めた人がパッドをつないだとき、ボタン表示が切り替わるか。ランチャーや最初の利用規約画面もパッドだけで進めるか。こうした確認を、代表構成や最低動作環境に近い構成と組み合わせて検証範囲に入れる。Steam Deckを対象にするなら、内蔵画面での文字の読みやすさ、消費電力、スリープからの復帰やクラウドセーブとの整合も、実際の遊び方に沿って確かめられる。
 
-PC版では、プレイヤー環境が違うため、ゲーム設計にも柔軟性が必要である。
+家庭用機向けでは、機種ごとの性能枠を何に使うかが企画の判断になる。品質モードと性能モードを用意するなら、混雑した街や激しい戦闘といった負荷の高い場面で、それぞれが何を優先するかを先に決める。読み込みに時間がかかる箇所では、プレイヤーが操作できるまま進める場面と、待つ場面をレベル設計と合わせる。テレビから離れて読める文字の大きさや、標準コントローラーで迷わず操作できるメニューも、機種を定めて試せる。XboxとPlayStationがどの作品をPCに出すかという判断については、[両社のPC展開を比較した記事](xbox-playstation-pc-strategy-channel-content-selection-2026.md)で扱っている。
 
-- 低スペック向けに視認性を保てるか
-- フレームレート差でゲームバランスが壊れないか
-- マウス操作とパッド操作の両方が快適か
-- UIスケーリングは十分か
-- ロード時間差がマルチプレイに影響しないか
-- Steam Deckの画面サイズでも読めるか
-- 一部エフェクトを切ってもゲーム理解に支障がないか
+***
 
-特にSteam Deck／SteamOSを意識するなら、字の大きさ、消費電力、コントローラー操作、スリープ復帰、クラウドセーブの整合性が重要である。
+## おわりに
 
-### 11.2 家庭用機向けに考えるべきこと
-
-家庭用機では、固定性能を前提に体験を磨き込める。
-
-- 30fps／60fps／120fpsのどれを基準にするか
-- 品質モードと性能モードをどう分けるか
-- ロードをゲームデザインにどう隠すか
-- コントローラー前提のUIにするか
-- テレビ視聴距離で文字が読めるか
-- プラットフォーム機能をどう使うか
-
-家庭用機では、ユーザーが細かく設定をいじる前提にしないほうがよい。選択肢は少なく、意味が明確なほうが喜ばれる。
-
----
-
-## 12. 結論
-
-PCゲームと家庭用ゲーム機ゲームの違いは、単なる「性能差」ではない。
-
-PCは、性能・自由度・拡張性・MOD・配信・長期互換性に優れている。その代わり、汎用OSゆえのバックグラウンド処理、ドライバ差、ランチャー多重化、セキュリティ機構、環境差、QA負荷というコストを抱える。
-
-家庭用機は、ピーク性能ではハイエンドPCに劣る。しかし、固定ハード、専用OS、統合ストア、専用I/O、統一コントローラーにより、実効性能と体験の安定性を高めやすい。開発者にとっても、最適化対象が明確だ。
-
-SteamOSは、この二項対立を少し崩している。SteamOSはPCでありながら、家庭用機のような操作感と統一体験を目指す存在だ。ただし、Proton互換性やアンチチート問題が残るため、現時点ではWindowsの完全代替ではなく、Steam中心のプレイ環境に強い第三の選択肢だ。
-
-2026年のSteam Machineは、その第三の選択肢を携帯機からリビングへ広げる具体的な製品である。固定構成と動作認証によって家庭用機に近い予測可能性を作りながら、価格補助やソフトウェアの囲い込みを避け、PCとしての開放性を残している。
-
-## まとめ
-
-- **最高性能を求めるならPCが有利**
-- **同一価格帯で安定した体験を得やすいのは家庭用機**
-- **Windows PCは互換性と自由度が強いが、OS・常駐ソフト・環境差のコストがある**
-- **SteamOSはPCをゲーム機的に使うための有力な流れ**
-- **Steam Machineは固定構成・統一UI・動作認証と、PCの開放性を組み合わせたリビング向けSteamOS PC**
-- **家庭用機は固定ハードによる最適化とQAのしやすさが最大の武器**
-- **ゲーム設計では、性能そのものより「どの環境で、どの体験を保証するか」が重要**
+街に入るたびに画面が止まると報告されたとき、最初に知りたいのは、誰の、どの環境で、何をした瞬間に止まったかだ。企画書に戻って、そこでプレイヤーに見せたかったものを確かめる。その場面を再現できて初めて、どこに処理時間を使うべきかをチームで話せる。
 
 ***
 
 ## References
 
-<a id="ref-1"></a>1. [Steam Deck :: Software][1] - ValveはSteam Deck上のOSをSteamOSと説明し、SteamOSがLinuxシステムであること、Protonによって移植なしに動くゲームがあることを説明している。
+<a id="ref-1"></a>1. [Sony Interactive Entertainment「Open Source Software used in PlayStation®4」][1] — PlayStation、日付記載なし。FreeBSD Kernelの掲載を参照。
 
-<a id="ref-2"></a>2. [ValveSoftware/Proton - GitHub][2] - ProtonはSteamクライアントでWindows専用ゲームをLinux上で動かすための互換ツールとして公開されている。
+[1]: https://www.playstation.com/en-us/oss/ps4/
 
-<a id="ref-3"></a>3. [Steam Hardware & Software Survey][3] - 2026年4月のSteam調査では、OS全体でWindowsが93.47%、Linuxが4.52%とされている。
+<a id="ref-2"></a>2. [Xbox Wire「Xbox Series X: A Closer Look at the Technology Powering the Next Generation」][2] — Xbox Wire、2020年3月16日。
 
-<a id="ref-4"></a>4. [Open Source Software Used in PlayStation®4][4] - SonyのPS4向けOSS情報にはFreeBSD Kernelなどが掲載されている。
+[2]: https://news.xbox.com/en-us/2020/03/16/xbox-series-x-tech/
 
-<a id="ref-5"></a>5. [Xbox Series X: A Closer Look at the Technology Powering the Next Generation][5] - MicrosoftはXbox Series Xの技術解説でXbox Velocity Architectureを、SSD、専用ハードウェア、DirectStorage APIを含む構成として説明している。
+<a id="ref-3"></a>3. [Microsoft「DirectStorage Overview」][3] — Microsoft Learn、2026年11月13日更新。Xbox向けの読み込み経路と専用回路による展開を参照。
 
-<a id="ref-6"></a>6. [DirectStorage Overview - Microsoft Learn][6] - Xbox Series X｜S向けDirectStorageはOSオーバーヘッド低減、NVMe活用、ハードウェア展開によるCPU負荷低減を目的として説明されている。
+[3]: https://learn.microsoft.com/en-us/gaming/gdk/docs/features/console/storage/directstorage/directstorage-overview
 
-<a id="ref-7"></a>7. [DirectStorage 1.1 Now Available - DirectX Developer Blog][7] - DirectStorage 1.1ではGPU展開とGDeflateが利用可能になり、NVMe SSDと最新ドライバの利用が推奨されている。
+<a id="ref-4"></a>4. [Cassie Hoef、Damyan Pepper「DirectStorage 1.1 Now Available」][4] — DirectX Developer Blog、2022年11月7日。
 
-<a id="ref-8"></a>8. [Steam Deck :: Deck Verified][8] - Deck VerifiedはSteam Deck互換性をVerified、Playable、Unsupported、Unknownの4カテゴリで示す仕組みだ。
+[4]: https://devblogs.microsoft.com/directx/directstorage-1-1-now-available/
 
-<a id="ref-9"></a>9. [Steam Deck Compatibility Review Process - Steamworks Documentation][9] - ValveはProtonを進行中のプロジェクトとし、未実装のWindows機能やミドルウェアが互換性問題になる場合があると説明している。
+<a id="ref-5"></a>5. [Valve「Steam Deck :: Software」][5] — Steam Deck、日付記載なし。
 
-<a id="ref-10"></a>10. [Steam Deck and Proton - Steamworks Documentation][10] - Protonは一部アンチチートをサポートする一方、カーネル空間のアンチチートは現在サポートされず推奨されないと説明されている。
+[5]: https://www.steamdeck.com/en/software
 
-<a id="ref-11"></a>11. [NT synchronization primitive driver - The Linux Kernel documentation][11] - NTSYNCはユーザー空間のNTエミュレータ向けに、NT同期プリミティブをLinux上で扱う互換用ドライバとして説明されている。
+<a id="ref-6"></a>6. [Valve「ValveSoftware/Proton」][6] — GitHub、随時更新。READMEと構成部品を参照。
 
-<a id="ref-12"></a>12. [Wine merge request: Implement in-process synchronization via the Linux "ntsync" driver][12] - Wine側ではNTSYNCドライバを使ったイベント、セマフォ、ミューテックスなどの同期処理実装が提案されている。
+[6]: https://github.com/ValveSoftware/Proton
 
-<a id="ref-13"></a>13. [Steam Machine][13] - Valveの公式製品ページ。Steam Machineの仕様、SteamOS、Steam Machine Verified、PCとしての開放性、SteamOS 3.8の一般PC対応、地域別販売について説明している。
+<a id="ref-7"></a>7. [Valve「Steam Deck :: Deck Verified」][7] — Steam Deck、日付記載なし。
 
-<a id="ref-14"></a>14. [Steam Machine launches today!][14] - Valveは2026年6月22日の発売告知で、価格、予約方式、部品価格と供給不足の影響、コンソールではなくPCゲームの拡張として位置づける方針を説明している。
+[7]: https://www.steamdeck.com/en/verified
 
-[1]: https://www.steamdeck.com/en/software
-[2]: https://github.com/ValveSoftware/Proton
-[3]: https://store.steampowered.com/hwsurvey/
-[4]: https://www.playstation.com/en-us/oss/ps4/
-[5]: https://news.xbox.com/en-us/2020/03/16/xbox-series-x-tech/
-[6]: https://learn.microsoft.com/en-us/gaming/gdk/docs/features/console/storage/directstorage/directstorage-overview
-[7]: https://devblogs.microsoft.com/directx/directstorage-1-1-now-available/
-[8]: https://www.steamdeck.com/en/verified
-[9]: https://partner.steamgames.com/doc/steamdeck/compat
-[10]: https://partner.steamgames.com/doc/steamdeck/proton
-[11]: https://docs.kernel.org/userspace-api/ntsync.html
-[12]: https://gitlab.winehq.org/wine/wine/-/merge_requests/7226
-[13]: https://store.steampowered.com/sale/steammachine
-[14]: https://store.steampowered.com/news/group/45479024/view/685257114654870245
+<a id="ref-8"></a>8. [Valve「Steam Deck and Steam Machine Compatibility Review」][8] — Steamworks Documentation、日付記載なし。
+
+[8]: https://partner.steamgames.com/doc/steamdeck/compat
+
+<a id="ref-9"></a>9. [Valve「Steam Hardware and Proton」][9] — Steamworks Documentation、日付記載なし。Anti-Cheat SupportとKnown Proton Issuesを参照。
+
+[9]: https://partner.steamgames.com/doc/steamdeck/proton
+
+<a id="ref-10"></a>10. [Linuxカーネル開発プロジェクト「NT synchronization primitive driver」][10] — The Linux Kernel documentation、日付記載なし。
+
+[10]: https://docs.kernel.org/userspace-api/ntsync.html
+
+<a id="ref-11"></a>11. [Wineプロジェクト「Implement in-process synchronization via the Linux "ntsync" driver」][11] — WineHQ GitLab、2025年2月投稿のマージリクエスト。
+
+[11]: https://gitlab.winehq.org/wine/wine/-/merge_requests/7226
+
+<a id="ref-12"></a>12. [Wineプロジェクト「Wine 10.16 Released」][12] — WineHQ、2025年10月3日。
+
+[12]: https://www.winehq.org/news/2025100301
+
+<a id="ref-13"></a>13. [Valve「Steam Hardware & Software Survey」][13] — Steam、2026年10月調査。Windows、Mac、Linuxの合算表示を2026年11月29日に確認。
+
+[13]: https://store.steampowered.com/hwsurvey/
+
+<a id="ref-14"></a>14. [Valve「Steam Machine」][14] — Steam、日付記載なし。ストレージ容量の構成、SteamOSの採用、Steam Machine Verifiedを参照。
+
+[14]: https://store.steampowered.com/hardware/steammachine
+
+<a id="ref-15"></a>15. [Valve「Steam Hardware: Launch timing and other FAQs」][15] — Steam News、2026年2月5日（日本時間）。同日の[PC Watchの報道](https://pc.watch.impress.co.jp/docs/news/2083801.html)も参照。
+
+[15]: https://store.steampowered.com/news/group/45479024/view/625565405086220583
+
+<a id="ref-16"></a>16. [Valve「Steam Machine launches today!」][16] — Steam News、2026年6月22日（米国太平洋時間）。[Steam Communityの公式掲載](https://steamcommunity.com/groups/steam_hardware/announcements/detail/685257114654870246?l=malay)にも同文を掲載。
+
+[16]: https://store.steampowered.com/news/group/45479024/view/685257114654870245
+
+<a id="ref-17"></a>17. [Taijiro Yamanaka「Valveの新小型ゲーミングPC『Steam Machine』なんと海外でいきなり販売開始。細かい仕様や価格が明らかに」][17] — AUTOMATON、2026年6月23日。
+
+[17]: https://automaton-media.com/articles/newsjp/20260623-451070/
+
+<a id="ref-18"></a>18. [KOMODO「『STEAM MACHINE』：日本、台湾、香港で本日より販売開始」][18] — KOMODO、2026年6月23日。国内の税込価格を参照。
+
+[18]: https://komodo.jp/ja/news/20260623_steam-machine-launches-today-in-japan-taiwan-and-hong-kong.html
+
+<a id="ref-19"></a>19. [Hideaki Fujiwara「Valveの新ゲーミングPC『Steam Machine』は原価ギリギリまで攻めているが、赤字にはしない価格設定。家庭用ゲーム機のような“逆ザヤ上等販売”はあえてしない」][19] — AUTOMATON、2026年6月23日。
+
+[19]: https://automaton-media.com/articles/newsjp/20260623-451153/
+
+<a id="ref-20"></a>20. [劉 尭「ゲーミングミニPC『Steam Machine』日本で販売開始。すでに注文殺到で順番待ち」][20] — PC Watch、2026年6月23日。販売開始当日のアクセス集中と待機列を参照。
+
+[20]: https://pc.watch.impress.co.jp/docs/news/2119151.html
+
+<a id="ref-21"></a>21. [Valve「Getting your game ready for Steam Deck and Steam Machine」][21] — Steamworks Documentation、日付記載なし。
+
+[21]: https://partner.steamgames.com/doc/steamhardware/recommendations
 
 ----
 
