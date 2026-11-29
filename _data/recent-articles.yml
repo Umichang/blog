@@ -1,5 +1,7 @@
 ---
 articles:
+- path: analog-tools-for-game-planners.md
+  published_at: '2026-11-29T12:13:55Z'
 - path: planner-generative-ai-pair-work.md
   published_at: '2026-11-27T11:46:45Z'
 - path: why-mario-goes-right-history-caution.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-11-23T10:54:41Z'
 - path: nerf-design-what-players-lose-and-keep.md
   published_at: '2026-11-22T13:07:43Z'
-- path: what-is-a-metroidvania.md
-  published_at: '2026-11-21T11:34:14Z'

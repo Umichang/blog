@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 27 Nov 2026 11:46:45 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:13:55 -0000</lastBuildDate>
+    <item>
+      <title>ボードを消す前に、紙を片づける前に――ゲーム企画のアナログ道具と、決めたことの渡し方</title>
+      <link>https://umichang.github.io/blog/analog-tools-for-game-planners.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/analog-tools-for-game-planners.html</guid>
+      <description>ホワイトボード、付箋、方眼紙、紙とカードとダイス、手描きの画面を使い、ゲームの仕様や遊びを実装前に確かめ、打ち合わせで決まったことをWikiや仕様書に残し、操作や判定を動く試作で確かめるところまでを扱う。</description>
+      <pubDate>Sun, 29 Nov 2026 12:13:55 -0000</pubDate>
+    </item>
     <item>
       <title>ペアプランニングのすすめ――プランナーと生成AIが、キーボードを渡し合うとき</title>
       <link>https://umichang.github.io/blog/planner-generative-ai-pair-work.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/nerf-design-what-players-lose-and-keep.html</guid>
       <description>原神、ディアブロ IV、ヘブンバーンズレッド、FF14、ハースストーンの調整をたどり、ナーフで失われる遊び方や育成の時間、購入した価値をどう守り、何を返せるかを考える。</description>
       <pubDate>Sun, 22 Nov 2026 13:07:43 -0000</pubDate>
-    </item>
-    <item>
-      <title>メトロイドヴァニアってなんなのさ？――新しい力で、見慣れた地図を読み直す</title>
-      <link>https://umichang.github.io/blog/what-is-a-metroidvania.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/what-is-a-metroidvania.html</guid>
-      <description>『メトロイド』と『月下の夜想曲』から『Hollow Knight』『Dead Cells』までをたどり、新しい能力が見慣れた地図をどう変えるかを手がかりに、メトロイドヴァニアの芯を考える。</description>
-      <pubDate>Sat, 21 Nov 2026 11:34:14 -0000</pubDate>
     </item>
   </channel>
 </rss>
