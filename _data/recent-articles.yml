@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day01-yume-tairiku-adventure-kojima-debut.md
+  published_at: '2026-11-30T23:21:00Z'
 - path: analog-tools-for-game-planners.md
   published_at: '2026-11-29T12:13:55Z'
 - path: planner-generative-ai-pair-work.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-11-24T11:10:10Z'
 - path: autoplay-qa-agents-capcom-square-enix-mihoyo.md
   published_at: '2026-11-23T10:54:41Z'
-- path: nerf-design-what-players-lose-and-keep.md
-  published_at: '2026-11-22T13:07:43Z'
