@@ -82,6 +82,8 @@ module RecommendationSync
     # シリーズ小見出し（H4）の配下では、行頭に「第N回：」または「番外編：」を置ける。
     LINK = /^- (?:(?<label>第[0-9]+回|番外編)：)?\[(?<title>.+?)\]\((?<path>[^)]+\.md)\)(?:\s+(?<difficulty>🟢|🟡|🔴))?\s*$/.freeze
 
+    ADVENT_CATEGORY_2026 = 'アドベントカレンダー2026'
+
     def initialize(root)
       @root = Pathname(root)
     end
@@ -130,6 +132,14 @@ module RecommendationSync
 
         categories[path] ||= []
         categories[path] << category if in_category && !categories[path].include?(category)
+      end
+
+      # 例外：アドベントカレンダーの記事（2026adv/）は index.md の分類セクションに載せない（入口はカレンダー表と新着欄だけ）。
+      # Notion記事台帳のカテゴリが空にならないよう、固定の名前を入れる（2026年12月1日、うみちゃん決定）。
+      titles.each_key do |path|
+        next unless path.start_with?('2026adv/')
+
+        categories[path] = [ADVENT_CATEGORY_2026] if categories.fetch(path, []).empty?
       end
 
       titles.map do |path, title|
