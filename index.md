@@ -29,7 +29,7 @@
 
 | 日 | 月 | 火 | 水 | 木 | 金 | 土 |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-|  |  | 1 | 2 | 3 | 4 | 5 |
+|  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.md "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
 | 20 | 21 | 22 | 23 | 24 | 25 |  |
@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？](2026adv/day01-yume-tairiku-adventure-kojima-debut.md) 🟢
 - [ボードを消す前に、紙を片づける前に――ゲーム企画のアナログ道具と、決めたことの渡し方](analog-tools-for-game-planners.md) 🟢
 - [ペアプランニングのすすめ――プランナーと生成AIが、キーボードを渡し合うとき](planner-generative-ai-pair-work.md) 🟢
 - [マリオはなぜ右へ進むのか、にどう答えるか――ゲームの歴史を語る難しさ](why-mario-goes-right-history-caution.md) 🟢
 - [画面を見て遊ぶAIは、何をもって「できた」とするのか――3社の自動プレイQA](autoplay-qa-agents-capcom-square-enix-mihoyo.md) 🟡
-- [強さを下げるとき、プレイヤーは何を失うのか――ナーフで守るもの、返すもの](nerf-design-what-players-lose-and-keep.md) 🟡
 
 <!-- recent-articles:end -->
 
