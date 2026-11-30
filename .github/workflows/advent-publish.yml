@@ -139,7 +139,8 @@ jobs:
           if [ -s published.txt ]; then wait=10; fi
           status=0
           ruby scripts/advent-post-x.rb --tweets drafts/tweets-2026adv.md --notion-json x-posts.json --wait-minutes "$wait" || status=$?
-          if ! git diff --quiet -- _data/advent-x-posts.yml; then
+          # 初回は記録ファイルが新規（未追跡）なので、git diff では変更を検知できない。status で見る
+          if [ -n "$(git status --porcelain -- _data/advent-x-posts.yml)" ]; then
             git add _data/advent-x-posts.yml
             git commit -m 'アドベントカレンダーの紹介ポストを記録'
             git push origin HEAD
