@@ -43,7 +43,7 @@ difficulty: yellow
 
 一方、初代のアーケード版は2025年6月5日に、アーケードアーカイブスおよびアーケードアーカイブス2として、Nintendo Switch、Nintendo Switch 2、PS4、PS5、Xbox Series X｜Sの5機種で同時配信された。「RIDGE RACER NIGHT 2025」は『レイブレーサー』の30周年を記念したDJイベントで、開催日は2026年2月21日である。同年2月には『レイブレーサー』のアーケード版も復刻され、9月にはフィーチャーフォン版『リッジレーサー』がNintendo SwitchとSteamに移植された。旧作を遊ぶ機会と音楽を楽しむ機会は、家庭用新作の空白期にも作られている。[[9](#ref-9)][[10](#ref-10)][[11](#ref-11)][[12](#ref-12)]
 
-復刻や再配信を新作の判断材料としてどう読むかは、[F-ZEROに残る23年目の空白から読む、任天堂の休眠IP再起動](nintendo-dormant-ip-revival-f-zero-kirby-star-fox.md) で整理した。
+復刻や再配信を新作の判断材料としてどう読むかは、[F-ZEROに残る23年の空白から読む、任天堂の休眠IP再起動](nintendo-dormant-ip-revival-f-zero-kirby-star-fox.md) で整理した。
 
 ***
 
