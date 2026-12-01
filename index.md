@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [どこまでがギャンブルか――『Balatro』の年齢区分と、オンラインカジノの摘発から考える](where-does-gambling-begin-balatro-online-casino.md) 🟡
 - [1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？](2026adv/day01-yume-tairiku-adventure-kojima-debut.md) 🟢
 - [ボードを消す前に、紙を片づける前に――ゲーム企画のアナログ道具と、決めたことの渡し方](analog-tools-for-game-planners.md) 🟢
 - [ペアプランニングのすすめ――プランナーと生成AIが、キーボードを渡し合うとき](planner-generative-ai-pair-work.md) 🟢
 - [マリオはなぜ右へ進むのか、にどう答えるか――ゲームの歴史を語る難しさ](why-mario-goes-right-history-caution.md) 🟢
-- [画面を見て遊ぶAIは、何をもって「できた」とするのか――3社の自動プレイQA](autoplay-qa-agents-capcom-square-enix-mihoyo.md) 🟡
 
 <!-- recent-articles:end -->
 
@@ -540,6 +540,7 @@
 - [表現の自由がある国で、なぜ使えない表現があるのか——赤十字・鉤十字・レーティングが引く三つの線](restricted-symbols-red-cross-swastika-free-expression.md) 🟡
 - [ゲームプレイの配信と二次創作：ルール設計の実践ガイド](game-streaming-fan-creation-guideline-design.md) 🟡
 - [ゲームの審査は何を見て、何を拒むのか——各国のレーティングが表現から課金と交流の仕組みへ広げた線](game-global-rating-regulations.md) 🟡
+- [どこまでがギャンブルか――『Balatro』の年齢区分と、オンラインカジノの摘発から考える](where-does-gambling-begin-balatro-online-casino.md) 🟡
 - [Steam成人向け規制と国内銀行の入金拒否――インディー開発を止める二重の資金ボトルネック](steam-adult-content-payment-banking-bottlenecks.md) 🔴
 - [Steamのライブ生成AI審査とEpic Games Storeの異なる哲学――『Instantale』が示した配信設計の新条件](instantale-steam-live-generated-ai-review-epic-policy.md) 🔴
 - [通った表現が、次の更新で止まる理由――App Store／Google Playの審査をゲームプランナーが読む](app-store-google-play-game-content-review-guide.md) 🟡
