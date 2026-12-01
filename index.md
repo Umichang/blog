@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [テレポするとギルが減るのはなぜか――FF14に学ぶ、ゲーム内経済の蛇口と排水口](why-teleport-costs-gil-ffxiv-economy-basics.md) 🟢
 - [どこまでがギャンブルか――『Balatro』の年齢区分と、オンラインカジノの摘発から考える](where-does-gambling-begin-balatro-online-casino.md) 🟡
 - [1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？](2026adv/day01-yume-tairiku-adventure-kojima-debut.md) 🟢
 - [ボードを消す前に、紙を片づける前に――ゲーム企画のアナログ道具と、決めたことの渡し方](analog-tools-for-game-planners.md) 🟢
 - [ペアプランニングのすすめ――プランナーと生成AIが、キーボードを渡し合うとき](planner-generative-ai-pair-work.md) 🟢
-- [マリオはなぜ右へ進むのか、にどう答えるか――ゲームの歴史を語る難しさ](why-mario-goes-right-history-caution.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -419,6 +419,7 @@
 - [世界展開するライブサービスゲームの季節イベント設計――宗教・文化の摩擦と訴求力をどう選ぶか](live-service-seasonal-event-cultural-calendar-design.md) 🟡
 - [スタミナ・AP（行動力）システムの設計実務](stamina-energy-system-design-practices.md) 🔴
 - [オートプレイ・周回スキップ機能の設計――プランナーが決めるべき境界線](auto-play-and-skip-boundaries-design.md) 🟡
+- [テレポするとギルが減るのはなぜか――FF14に学ぶ、ゲーム内経済の蛇口と排水口](why-teleport-costs-gil-ffxiv-economy-basics.md) 🟢
 - [ゲーム内経済の設計――通貨とアイテムを壊さず回し続ける実務](in-game-economy-design.md) 🔴
 - [運営公認RMTは機能するのか――Diablo III、WoWトークン、EVE Online、タスクバーヒーローに見る「売るもの」の設計](official-rmt-design-diablo-wow-eve-taskbar-hero.md) 🔴
 - [明日も開く理由をどう作るか――ログインボーナスと、途切れたときに失われるもの](login-bonus-retention-tips.md) 🟡
