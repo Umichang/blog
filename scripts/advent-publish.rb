@@ -106,7 +106,9 @@ published = []
   cell = /\|\s#{n}\s(?=\|)/
   fail!("カレンダー表に #{n} のセルが見つかりません（または既にリンク済み）。") unless section.scan(cell).length == 1
   title = h1.gsub('"', '\"')
-  section = section.sub(cell, "| [#{n}](2026adv/#{file} \"#{title}\") ")
+  # リンク先は .html で書く。GitHub Pages の jekyll-relative-links は、タイトル（ホバー表示）付きの
+  # リンク [n](x.md "…") を .html に変換しないため、.md のままだと本番で404になる（2026年12月1日）。
+  section = section.sub(cell, "| [#{n}](2026adv/#{file.sub(/\.md\z/, '.html')} \"#{title}\") ")
   File.write(index_path, head + sep + section + nxt + tail, encoding: 'UTF-8')
 
   # 新着欄・RSS・掲載日時。Notion同期はここでは省き、公開の成否と切り離して後で行う
