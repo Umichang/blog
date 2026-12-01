@@ -29,7 +29,7 @@
 
 | 日 | 月 | 火 | 水 | 木 | 金 | 土 |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-|  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.html "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | 2 | 3 | 4 | 5 |
+|  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.html "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | [2](2026adv/day02-famicom-blowing-cartridges.html "2日目：ファミコンのカセットは、息を吹きかけると直る？") | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
 | 20 | 21 | 22 | 23 | 24 | 25 |  |
@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [2日目：ファミコンのカセットは、息を吹きかけると直る？](2026adv/day02-famicom-blowing-cartridges.md) 🟢
 - [テレポするとギルが減るのはなぜか――FF14に学ぶ、ゲーム内経済の蛇口と排水口](why-teleport-costs-gil-ffxiv-economy-basics.md) 🟢
 - [どこまでがギャンブルか――『Balatro』の年齢区分と、オンラインカジノの摘発から考える](where-does-gambling-begin-balatro-online-casino.md) 🟡
 - [1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？](2026adv/day01-yume-tairiku-adventure-kojima-debut.md) 🟢
 - [ボードを消す前に、紙を片づける前に――ゲーム企画のアナログ道具と、決めたことの渡し方](analog-tools-for-game-planners.md) 🟢
-- [ペアプランニングのすすめ――プランナーと生成AIが、キーボードを渡し合うとき](planner-generative-ai-pair-work.md) 🟢
 
 <!-- recent-articles:end -->
 
