@@ -8,7 +8,7 @@
 # 使い方:
 #   ruby scripts/advent-publish.rb --drafts 下書きのルート [--date 2026-12-01] [--through N] [--commit]
 #     --drafts   2026adv/ と image/ を持つ下書きフォルダ（例: _adv-drafts、Actionsでは drafts）
-#     --date     日本時間の日付（省略時は現在の日本時間）。その日までの未公開分を古い順に処理する
+#     --date     日本時間の日付（省略時は現在の日本時間。7時より前は前日）。その日までの未公開分を古い順に処理する
 #     --through  日付の代わりに「N日目まで」を指定する（予行演習用）
 #     --commit   1日分ごとに git commit する（push はしない）
 #
@@ -25,6 +25,16 @@ YEAR = 2026
 LAST_DAY = 25
 CALENDAR_HEADING = '## 🎄 アドベントカレンダー2026'
 SHARED_IMAGE = /\Aadv2026-verdict-[a-z]+\.webp\z/
+# この時刻（日本時間）より前に動いた回は、前日までの分だけを公開する。
+# 前日の夜の回がGitHub側で遅れ、日付をまたいで動いたときに、深夜に翌日分を公開しないため
+# （2026年12月2日、前日の夜の回が1時40分に動き、2日目が深夜に公開された）
+EARLIEST_HOUR = 7
+
+# 日付の指定がないときの公開日（日本時間）
+def default_publish_date(now_utc)
+  jst = now_utc + 9 * 3600
+  jst.hour < EARLIEST_HOUR ? jst.to_date - 1 : jst.to_date
+end
 
 def fail!(message)
   warn "公開を中止しました: #{message}"
@@ -51,7 +61,7 @@ through =
   if options[:through]
     options[:through]
   else
-    today = options[:date] || (Time.now.utc + 9 * 3600).to_date
+    today = options[:date] || default_publish_date(Time.now.utc)
     if today < Date.new(YEAR, 12, 1)
       puts "公開期間前です（#{today}）。何もしません。"
       exit 0
