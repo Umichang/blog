@@ -1,18 +1,16 @@
 ---
-description: "2026年7月、任天堂は欧州で販売する一部製品を、ユーザーが交換できる電池を備えた改良版へ段階的に切り替えると告知した。Nintendo Switch 2本体は2026年秋、Joy-Con 2とNintendo Switch 2 Pro Controllerは同年冬が最短の予定である。"
+description: "Nintendo Switch 2の電池交換対応を手がかりに、EU電池規則が筐体設計、地域別の製品仕様、販売終了の判断、修理用部品の供給にどう関わるかを、米国・日本の制度と比べながら読み解く。"
 category: hardware-tech-protection
 difficulty: red
 ---
 
 # Nintendo Switch 2の電池交換対応から読む、EU規制がハードウェア設計を変える仕組み
 
-## エグゼクティブサマリー
+> 2026年12月1日改版：出典を見直し、最新の情報に更新しました。内容の変更はGitの履歴から追えます。
 
-2026年7月、任天堂は欧州で販売する一部製品を、ユーザーが交換できる電池を備えた改良版へ段階的に切り替えると告知した。Nintendo Switch 2本体は2026年秋、Joy-Con 2とNintendo Switch 2 Pro Controllerは同年冬が最短の予定である。本体は約10g重くなり、電池容量は5220mAhから5172mAhへ約1％小さくなる。これは機能を追加する製品改良というより、EUの電池規則が製品の開け方、部品の供給期間、説明書までを市場アクセスの条件にしたことへの対応である。[[1](#ref-1)]
+欧州向けのNintendo Switch 2で、遊べるゲームは同じまま、本体の重さが約10g増える。任天堂が告知した改良版には、使う人が自分で交換できる電池が入る。同じ告知には、交換できる電池を備えた版を作らず、欧州での販売を終える製品も並んでいる。[[1](#ref-1)]
 
-EU電池規則は2027年2月18日から、携帯用電池を製品寿命中いつでもエンドユーザーが取り外し、互換電池に交換できる設計を原則として求める。市販工具で外せること、専用工具なら無償添付すること、最終出荷後少なくとも5年間は交換用電池を合理的かつ非差別的な価格で供給することまで定める。回収箱を置く段階の規制ではなく、筐体、固定方法、部品物流、サポートを先に設計させる規制である。[[2](#ref-2)]
-
-ゲームプランナーが持ち帰るべき要点は、地域規制をローカライズの最終確認に置かないことである。ハードの形状と重量、SKU、部品在庫、修理導線、サービス期間は、企画初期に同じロードマップへ置く必要がある。
+電池を交換できるようにするには、どこまで製品の仕様を見直し、販売後に何を用意する必要があるのか。新しい規制を前に、地域向けの仕様を作るか、世界で仕様をそろえるか、その市場での販売を終えるか。ゲーム機を長く使ってもらうための判断は、筐体の内側から販売と修理の計画にまで及ぶ。
 
 ***
 
@@ -24,27 +22,35 @@ EU電池規則は2027年2月18日から、携帯用電池を製品寿命中い�
 
 出典：Nintendo UK, [Information about upcoming battery-related revisions to some Nintendo products](https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Information-about-upcoming-battery-related-revisions-to-some-Nintendo-products-3132901.html)
 
-| 製品 | 最短の提供予定 | 任天堂が示した主な変更 |
+| 製品 | 欧州のNintendo Storeでの最短の提供予定 | 任天堂が示した主な変更 |
 | --- | --- | --- |
-| Nintendo Switch 2 | 2026年秋 | 電池容量は5220mAhから5172mAhへ約1％減少。約401gから約411gへ約10g増加。付属Joy-Con 2も交換可能電池となる。 |
-| Joy-Con 2（L／R） | 2026年冬 | 電池容量は据え置き。Lは約66gから約68g、Rは約67gから約69gへ、それぞれ約2g増加。 |
-| Nintendo Switch 2 Pro Controller | 2026年冬 | 電池容量は1070mAhから897mAhへ約16％減少。重量は約235gから約228gへ約7g減少。 |
+| Nintendo Switch 2 | 2026年10月 | 電池容量は5,220mAhから5,172mAhへ約1％減少。約401gから約411gへ約10g増加。付属Joy-Con 2も交換可能電池となる。 |
+| Joy-Con 2（L／R） | この冬 | 電池容量は据え置き。Lは約66gから約68g、Rは約67gから約69gへ、それぞれ約2g増加。 |
+| Nintendo Switch 2 Pro Controller | この冬 | 電池容量は1,070mAhから897mAhへ約16％減少。重量は約235gから約228gへ約7g減少。 |
+| N64コントローラー（Nintendo Switch用） | 2027年初頭 | 電池容量は据え置き。約233gから約234gへ増加。 |
+| ゲームキューブコントローラー（Nintendo Switch 2用） | 2027年初頭 | 電池容量は500mAhから525mAhへ増加。重量は210gから215gへ増加。 |
 
-表の数字は、「交換可能」にすることが無コストではないことを具体的に示す。Nintendo Switch 2では重量と容量に、Pro Controllerでは容量に影響が出ている。交換口、固定機構、再組立時の安全性、部品の公差を成立させるために、内部レイアウトを再調整した可能性はある。しかし、任天堂は個別の設計理由を公表していないため、数値から内部構造の因果を断定してはならない。確実に言えるのは、規制適合がプレイ機能とは別の製品トレードオフを可視化したことである。[[1](#ref-1)]
+Nintendo Switch 2本体とPro Controllerでは電池容量が小さくなる一方、ゲームキューブコントローラーでは増える。電池を交換できるようにするという共通の要件でも、内部の配置に関わる制約は製品ごとに異なる。[[1](#ref-1)]
+
+Nintendo Storeでは購入時に版を選べない。製品ごとに現行版の在庫がなくなり次第、改良版に切り替わる。任天堂は各製品向けの交換用電池キットも、欧州のNintendo Storeで後日販売する予定である。発売日と価格は未発表である。[[1](#ref-1)]
 
 ***
 
 ## EU電池規則は、回収制度ではなく設計要件である
 
-対象となるのは Regulation (EU) 2023/1542、通称EU電池規則である。ここでいう「規則（Regulation）」は、EUの加盟国で原則として直接適用される法形式である。加盟国ごとに国内法へ置き換えることを前提とする「指令（Directive）」とは異なる。実際に同規則は、加盟国でそのまま拘束力と直接適用性を持つと定める。[[3](#ref-3)]
+対象となるのは Regulation (EU) 2023/1542、通称EU電池規則である。ここでいう「規則（Regulation）」は、EUの加盟国で原則として直接適用される法形式である。加盟国ごとに国内法へ置き換えることを前提とする「指令（Directive）」とは異なる。実際に同規則の第96条は、加盟国でそのまま拘束力と直接適用性を持つと定める。[[2](#ref-2)]
 
-同規則の第11条は、製品に組み込まれた携帯用電池について、製品寿命の間、エンドユーザーが「容易に」取り外し、交換できるよう市場に出す者へ求める。適用開始は2027年2月18日である。対象は電池パック全体であり、個々のセルをユーザーが扱えるようにする義務ではない。[[2](#ref-2)]
+同規則の第11条は、製品に組み込まれた携帯用電池について、製品寿命の間、エンドユーザーが「容易に」取り外し、交換できるよう市場に出す者へ求める。第96条が定める第11条の適用開始日は2027年2月18日である。対象は電池パック全体であり、個々のセルをユーザーが扱えるようにする義務ではない。[[2](#ref-2)]
 
-「容易に」の定義が設計へ踏み込む。市販され、誰でも制限なく入手できる工具で外せることが原則である。専用工具は原則として認められないが、製品に無償で付属する場合は例外となる。熱や溶剤を必要とする分解も許容されない。さらに、使用・取り外し・交換の手順と安全情報を添付し、分かりやすい形で公開ウェブサイトにも恒久的に載せる必要がある。[[2](#ref-2)][[4](#ref-4)]
+第11条1項の「容易に」の定義が設計へ踏み込む。市販工具と専用工具の扱いは前文38にも記されている。市販され、誰でも制限なく入手できる工具で外せることが原則である。専用工具は原則として認められないが、製品に無償で付属する場合は例外となる。熱や溶剤を必要とする分解も許容されない。さらに、使用・取り外し・交換の手順と安全情報を添付し、分かりやすい形で公開ウェブサイトにも恒久的に載せる必要がある。[[2](#ref-2)]
 
 要件は作り方だけで終わらない。交換後も機能、性能、安全性を損なわない互換電池で置き換えられること、最終ユニットを市場に出してから最低5年間、独立修理業者とエンドユーザーに対して合理的かつ非差別的な価格でスペア電池を用意すること、ソフトウェアで互換電池への交換を妨げないことも定める。つまり、販売後の部品供給とソフトウェア挙動までが適合範囲に入る。[[2](#ref-2)]
 
-例外はある。例えば、安全上、常時の電源連続性と恒久接続が必要な製品、または主機能がデータの収集・供給で、データ完全性のために恒久接続が必要な製品には第11条1項の義務が及ばない。水しぶきや浸水を受け、洗浄を目的とする機器などには、一定の安全条件の下で独立修理業者による交換にとどめる例外がある。ただし、例外があるからといって、一般的な携帯ゲーム機が自動的に対象外になるわけではない。[[2](#ref-2)]
+第11条3項は、安全上、電源の連続供給と電池の恒久接続が不可欠な場合や、データの収集・供給が主な機能で、データの完全性を保つために恒久接続が必要な場合を、第11条1項の義務から除外する。これとは別に、第11条2項は、製品によっては独立した修理業者が電池を取り外し、交換できればよいと定める。[[2](#ref-2)]
+
+欧州委員会は2026年7月14日、電池の取り外しと交換の規定を加盟国で統一的に運用するためのガイドラインを公表した。[[3](#ref-3)]
+
+第11条2項の対象を広げる委任規則（EU）2026/1770は、2026年10月22日にEU官報で公表され、11月11日に発効した。改定後の一覧には、水しぶきや浸水などに日常的にさらされる環境を主な用途とし、水洗いを想定した機器（一部のウェアラブルを含む）、業務用の医療画像診断・放射線治療機器、体外診断用医療機器が含まれる。小型または密閉型のウェアラブルや、充電式電池を内蔵する一部の電動玩具（2030年7月31日まで）も、各区分の条件を満たせば対象となる。ゲーム機とそのコントローラーはこの一覧に含まれていない。[[4](#ref-4)]
 
 この違いを一言でいえば、回収規制は「使い終えた後に、どこへ戻すか」を扱い、EU電池規則第11条は「使い続ける途中に、誰がどう開けるか」を扱う。後者は接着、ねじ、工具、パッキン、電池コネクター、ファームウェア、説明書、在庫までの選択肢を狭める。ここに「設計そのものへの介入」と呼べる理由がある。
 
@@ -54,7 +60,7 @@ EU電池規則は2027年2月18日から、携帯用電池を製品寿命中い�
 
 ### 米国：連邦一律の設計義務ではなく、州法を中心とした修理権
 
-米国では、連邦議会にFair Repair Actの法案が提出されているものの、2026年2月時点では委員会付託段階である。少なくともEU第11条のように、携帯用電池をユーザー交換式にする連邦一律の市場要件は成立していない。FTCも修理制限を問題として調査し、州法・州モデル法を含む複数の立法アプローチを整理している。制度の実態は州ごとの差を伴うパッチワークとして読むのが適切である。[[5](#ref-5)][[6](#ref-6)]
+米国では、連邦議会にFair Repair Actの法案が提出されているものの、2026年12月1日時点でも委員会付託の段階にとどまる。少なくともEU第11条のように、携帯用電池をユーザー交換式にする連邦一律の市場要件は成立していない。FTCも修理制限を問題として調査し、州法・州モデル法を含む複数の立法アプローチを整理している。制度の実態は州ごとの差を伴うパッチワークとして読むのが適切である。[[5](#ref-5)][[6](#ref-6)]
 
 比較対象として分かりやすいのが、2023年10月に成立し、2024年7月に施行されたカリフォルニア州のRight to Repair Act（SB 244）である。同法は対象製品について部品、工具、文書を公正かつ合理的な条件で提供する枠組みを置く。しかし「video game console」は、据置機、携帯機、周辺機器を含む定義のうえで明示的に適用除外である。[[7](#ref-7)]
 
@@ -74,6 +80,8 @@ EUの規則が加盟国を横断して製品要件をそろえるのに対し、
 
 ![EU・米国・日本で電池規制の焦点が異なることを比較した図。EUは設計、米国は州法、日本は回収・再資源化を主に扱う。](image/eu-us-japan-battery-regulation-comparison.webp)
 
+図中の米国の「ゲーム機は除外」は、本文で取り上げたカリフォルニア州法（SB 244）の適用範囲を示す。EUの工具提供は、取り外しに専用工具を用いる場合に製品へ無償で付属させる要件を指す。[[2](#ref-2)][[7](#ref-7)]
+
 ***
 
 ## コラム：USB-Cが先に示した「EU仕様が世界仕様になる」瞬間
@@ -84,7 +92,9 @@ Appleはこの義務の適用に先立つ2023年9月、iPhone 15シリーズでL
 
 この出来事は、読者にとっても身近だろう。Lightningケーブルや周辺機器を持っていた人には買い替えや変換の負担が生じ、USB-C中心の環境を持つ人には充電ケーブルを共通化する利点が生じた。一つの地域の市場要件が、世界共通SKUの判断を通じて日本の利用体験まで変えた例である。EUの規制が「欧州ローカルの話」で終わらないことを示している。
 
-![USB-C共通充電器と電池交換可能設計を、採択・企業の対応・適用開始の三段階で比較した時系列図。電池交換可能設計の世界展開は未確定である。](image/eu-global-specification-timeline.webp)
+![USB-C共通充電器と電池交換可能設計を、採択・企業の対応・適用開始の三段階で比較した段階比較図。電池交換可能設計の世界展開は未確定である。](image/eu-global-specification-timeline.webp)
+
+図は採択・企業の対応・適用開始の段階を並べたもので、横方向の距離は経過時間を表さない。任天堂の改良版の提供予定は製品ごとに異なり、2027年初頭のものも含む。電池交換可能設計の世界展開は未確定である。[[1](#ref-1)]
 
 ***
 
@@ -102,15 +112,19 @@ EUの狙いを単一の電池規則だけで捉えると、なぜ交換可能性
 
 ## 任天堂の対応から読む、地域SKUと修理体制のコスト
 
-地域差に対応する方法は、大きく二つある。EU向けの改良SKUを用意し、他地域は既存設計を継続する方法と、適合設計を世界共通SKUへ広げる方法である。前者は重量、電池容量、価格、製造工程を地域ごとに最適化できる反面、部品表、認証、在庫、修理マニュアル、販売説明、返品判定を分けるコストが発生する。後者は設計・部品・サービスの共通化を期待できる反面、規制がない地域にも同じトレードオフを持ち込む。
+地域による要件の違いに対応し、販売を続ける方法は大きく二つある。EU向けの改良SKUを用意し、他地域は既存設計を継続する方法と、適合設計を世界共通SKUへ広げる方法である。前者は重量、電池容量、価格、製造工程を地域ごとに最適化できる反面、部品表、認証、在庫、修理マニュアル、販売説明、返品判定を分けるコストが発生する。後者は設計・部品・サービスの共通化を期待できる反面、規制がない地域にも同じトレードオフを持ち込む。
 
-任天堂の告知は現時点で「欧州の一部製品」を対象としており、世界展開を約束していない。よって、電池交換可能なNintendo Switch 2が将来世界共通になると断定する根拠はない。ただし、USB-CでAppleが世界共通化を選んだことは、比較対象として有用である。地域SKUの維持費と、共通化により吸収できる設計トレードオフをどう比較するかは、任天堂に限らない経営判断となる。[[1](#ref-1)][[14](#ref-14)]
+USB-Cの例では、Appleは世界共通の仕様を選んだ。地域ごとに仕様を分けて維持する費用と、仕様をそろえた場合の重量や容量への影響を、製品の販売計画と合わせて比較することになる。[[14](#ref-14)]
+
+三つ目の選択肢は、その地域では作り直さずに販売を終えることである。任天堂は初代のNintendo Switch、Nintendo Switch Lite、Nintendo Switch（有機ELモデル）の電池交換に対応した改良版を作らず、2026年中は製造を続ける。2027年2月中旬からは、欧州での小売店向け販売とNintendo Storeでの販売を終える予定である。ファミコン、スーパーファミコン、メガドライブの各コントローラー、Pokémon GO Plus +、初代のNintendo Switch Proコントローラーも、改良版を作らず、同時期に欧州のNintendo Storeでの取り扱いを終える。[[1](#ref-1)]
+
+ニンテンドーeショップやNintendo Switch Onlineなどのサービスは当面続き、2027年2月中旬より前に販売された製品の持ち主に必要な手続きはない。後継機が出て販売末期に入った製品では、残りの販売期間と、設計変更や修理体制の整備にかかる費用を比べると、その地域での販売を終えるほうが合理的な場合もある。販売を終える時期と、すでに買った人が使い続けられる期間は、別々に計画できる。[[1](#ref-1)]
 
 ゲームハードでは、5年間のスペア電池供給を「調達部門の仕事」として後付けにできない。少なくとも次の論点が連動する。
 
 - **ハードウェア設計**：ねじ・工具・開口部・防水性・落下耐性・熱・重量・電池容量を同時に評価する。ユーザー交換の手順が安全に完了することも仕様である。
 - **地域SKU管理**：本体、コントローラー、交換電池、梱包、説明書、オンラインの安全情報を、どの地域でどの版として扱うか決める。販売国をまたぐ流通と中古市場も無関係ではない。
-- **修理と部品物流**：最終出荷日を記録し、そこから5年間の供給を計画する。部品番号、価格原則、互換性、在庫切れ時の代替、独立修理業者・エンドユーザー向けの窓口を一本の運用として設計する。
+- **修理と部品物流**：最後の製品を市場に出した日を記録し、そこから少なくとも5年間の供給を計画する。部品番号、価格原則、互換性、在庫切れ時の代替、独立修理業者・エンドユーザー向けの窓口を一本の運用として設計する。
 - **体験設計**：電池交換後に設定、ペアリング、保証、サポートがどう見えるかを決める。交換を促す説明が難しければ、法適合していてもユーザーは修理を選べない。
 
 ここでプランナーは、電池を直接設計しないから関係がない、と切り離さない方がよい。遊びの想定寿命、携帯モードの利用時間、継続課金やオンラインサービスの提供期間、周辺機器との互換性は、電池の寿命と部品供給の約束に影響される。長く遊ばせたい企画ほど、ハードが長く使えるという前提を明文化する価値がある。
@@ -135,6 +149,7 @@ EUに合わせた設計が他地域にも広がるかは、製品、競争、調
 | --- | --- |
 | EU専用SKU | 仕様差、流通混在、修理・部品在庫を何年維持できるか。 |
 | 世界共通SKU | 規制のない地域にも持ち込む重量・容量・原価の変化を、体験価値で受け止められるか。 |
+| 対象地域での販売終了 | 販売店への供給をいつ終え、既存ユーザーへの修理やサービスをいつまで続けるか。 |
 | 規制追随の早期化 | 他地域がEUへ追随した場合、次のモデルチェンジまで待たずに切り替えられるか。 |
 | 修理期間の長期化 | ハード寿命、オンラインサービス、周辺機器互換性、サポート終了告知を矛盾なく設計できるか。 |
 
@@ -144,59 +159,76 @@ EUに合わせた設計が他地域にも広がるかは、製品、競争、調
 
 ## References
 
-<a id="ref-1"></a>1. [Nintendo UK: Information about upcoming battery-related revisions to some Nintendo products][1] - 欧州向け改良版の時期、容量、重量、機能差がない旨の任天堂告知。
-
-<a id="ref-2"></a>2. [Regulation (EU) 2023/1542, Article 11][2] - 携帯用電池の取り外し・交換、手順情報、スペア部品、ソフトウェアに関する義務。
-
-<a id="ref-3"></a>3. [Regulation (EU) 2023/1542, Article 96][3] - 規則の適用開始日と加盟国での直接適用性。
-
-<a id="ref-4"></a>4. [Regulation (EU) 2023/1542, Recital 38][4] - 市販工具、無償提供される専用工具、熱・溶剤の扱いに関する趣旨。
-
-<a id="ref-5"></a>5. [Fair Repair Act, H.R. 7404][5] - 2026年2月に連邦議会へ提出された修理権法案。
-
-<a id="ref-6"></a>6. [FTC: Nixing the Fix][6] - 米国における修理制限と州法を含む立法アプローチの整理。
-
-<a id="ref-7"></a>7. [California SB 244, Right to Repair Act][7] - ゲーム機を明示的に適用除外とするカリフォルニア州法本文。
-
-<a id="ref-8"></a>8. [California Senate Judiciary analysis of SB 244][8] - ESAの海賊行為懸念とゲーム機除外に至る法案修正の記録。
-
-<a id="ref-9"></a>9. [経済産業省：小型二次電池のリサイクル][9] - 資源有効利用促進法に基づく回収・再資源化の説明。
-
-<a id="ref-10"></a>10. [環境省：改正資源有効利用促進法の説明資料][10] - 2026年4月施行、指定再資源化製品、内蔵電池一体型製品の回収体制に関する資料。
-
-<a id="ref-11"></a>11. [Directive (EU) 2022/2380][11] - 無線機器指令の改正と携帯型ゲーム機を含むUSB-C要件。
-
-<a id="ref-12"></a>12. [Commission guidance on the Common Charger Directive][12] - 2024年12月28日からの対象機器への適用開始日。
-
-<a id="ref-13"></a>13. [Apple: iPhone 15 and iPhone 15 Plus][13] - 2023年9月のiPhone 15シリーズとUSB-C搭載の発表。
-
-<a id="ref-14"></a>14. [Apple: iPhone 15 lineup arrives worldwide][14] - iPhone 15シリーズの世界展開。
-
-<a id="ref-15"></a>15. [European Commission: Circular Economy][15] - 修理、アップグレード、耐久性、再資源化を促す循環型経済政策。
-
-<a id="ref-16"></a>16. [European Commission: The European Green Deal][16] - 修理可能な製品設計を含む製品・廃棄物改革の位置付け。
-
-<a id="ref-17"></a>17. [Regulation (EU) 2024/1781, ESPR][17] - 持続可能な製品のエコデザイン要件を定める枠組み。
-
-<a id="ref-18"></a>18. [European Commission: Directive on repair of goods][18] - Right to Repair Directiveの適用日と、エコデザイン・スペア部品要件との補完関係。
+<a id="ref-1"></a>1. [Nintendo UK「Information about upcoming battery-related revisions to some Nintendo products」][1] — Nintendo UKサポート、日付記載なし。2026年12月1日確認。改良版の提供予定と仕様、交換用電池キット、販売終了の案内。
 
 [1]: https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Information-about-upcoming-battery-related-revisions-to-some-Nintendo-products-3132901.html
+
+<a id="ref-2"></a>2. [欧州議会・EU理事会「Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC」][2] — EU官報（EUR-Lex）、2023年7月28日。第11条、第96条、前文38。
+
 [2]: https://eur-lex.europa.eu/eli/reg/2023/1542/oj
-[3]: https://eur-lex.europa.eu/eli/reg/2023/1542/oj
-[4]: https://eur-lex.europa.eu/eli/reg/2023/1542/oj
+
+<a id="ref-3"></a>3. [欧州委員会環境総局「Guidelines to facilitate the harmonised application of provisions on the removability and replaceability of portable and LMT batteries」][3] — 欧州委員会、2026年7月14日。
+
+[3]: https://environment.ec.europa.eu/publications/guidelines-facilitate-harmonised-application-provisions-removability-and-replaceability-portable-and_en
+
+<a id="ref-4"></a>4. [欧州委員会「Commission Delegated Regulation (EU) 2026/1770 of 14 July 2026 on supplementing Regulation (EU) 2023/1542 of the European Parliament and of the Council as regards derogations for the removability and replaceability of portable batteries」][4] — EU官報（EUR-Lex）、2026年10月22日。第1条はEU電池規則第11条2項の例外一覧、第2条は発効日を定める。
+
+[4]: https://eur-lex.europa.eu/eli/reg_del/2026/1770/oj
+
+<a id="ref-5"></a>5. [米国下院「Fair Repair Act」][5] — Congress.gov、2026年2月5日。H.R. 7404。
+
 [5]: https://www.congress.gov/bill/119th-congress/house-bill/7404/text
+
+<a id="ref-6"></a>6. [Federal Trade Commission「Nixing the Fix: An FTC Report to Congress on Repair Restrictions」][6] — FTC、2021年5月。修理制限と立法アプローチ。
+
 [6]: https://www.ftc.gov/system/files/documents/reports/nixing-fix-ftc-report-congress-repair-restrictions/nixing_the_fix_report_final_5521_630pm-508_002.pdf
+
+<a id="ref-7"></a>7. [カリフォルニア州議会「SB-244 Right to Repair Act.」][7] — California Legislative Information、2023年10月10日。成立法。ゲーム機の適用除外を参照。
+
 [7]: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB244
+
+<a id="ref-8"></a>8. [California Senate Judiciary Committee「Right to Repair Act」][8] — California State Senate、2023年4月11日。ゲーム機の適用除外に至る経緯。
+
 [8]: https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/sb_244_eggman_sjud_analysis.pdf
+
+<a id="ref-9"></a>9. [経済産業省「小型二次電池のリサイクル（資源有効利用促進法）」][9] — 経済産業省、日付記載なし。
+
 [9]: https://www.meti.go.jp/policy/it_policy/kaden/index03.html
+
+<a id="ref-10"></a>10. [経済産業省「資源の有効な利用の促進に関する法律の一部を改正する法律について」][10] — 環境省ウェブサイト掲載、2025年8月。改正資源法と指定再資源化製品の説明資料。
+
 [10]: https://lithium.env.go.jp/recycle/waste/lithium_1/pdf/03_setsumeikai_file.pdf
+
+<a id="ref-11"></a>11. [欧州議会・EU理事会「Directive (EU) 2022/2380 of the European Parliament and of the Council of 23 November 2022 amending Directive 2014/53/EU on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment」][11] — EU官報（EUR-Lex）、2022年12月7日。USB-C要件と対象機器。
+
 [11]: https://eur-lex.europa.eu/eli/dir/2022/2380/oj/eng
+
+<a id="ref-12"></a>12. [欧州委員会「Commission Notice – Guidance for the interpretation of the Common Charger Directive」][12] — EU官報（EUR-Lex）、2024年5月7日。対象機器への適用開始日を参照。
+
 [12]: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402997
+
+<a id="ref-13"></a>13. [Apple「Apple debuts iPhone 15 and iPhone 15 Plus」][13] — Apple Newsroom、2023年9月12日。
+
 [13]: https://www.apple.com/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/
+
+<a id="ref-14"></a>14. [Apple「iPhone 15 lineup and new Apple Watch lineup arrive worldwide」][14] — Apple Newsroom、2023年9月22日。
+
 [14]: https://www.apple.com/newsroom/2023/09/iphone-15-lineup-and-new-apple-watch-lineup-arrive-worldwide/
+
+<a id="ref-15"></a>15. [欧州委員会「HELPING CONSUMERS CHOOSE SUSTAINABLE PRODUCTS AND SERVICES」][15] — 欧州委員会、2015年12月7日。循環型経済政策に関するファクトシート。
+
 [15]: https://commission.europa.eu/document/download/359ef9d3-7888-469b-86c7-24eb9d83c35f_en?filename=circular-economy-factsheet-consumption_en.pdf
+
+<a id="ref-16"></a>16. [欧州委員会「The European Green Deal」][16] — 欧州委員会、日付記載なし。
+
 [16]: https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/european-green-deal_en
+
+<a id="ref-17"></a>17. [欧州議会・EU理事会「Regulation (EU) 2024/1781 of the European Parliament and of the Council of 13 June 2024 establishing a framework for the setting of ecodesign requirements for sustainable products, amending Directive (EU) 2020/1828 and Regulation (EU) 2023/1542 and repealing Directive 2009/125/EC」][17] — EU官報（EUR-Lex）、2024年6月28日。
+
 [17]: https://eur-lex.europa.eu/eli/reg/2024/1781/oj
+
+<a id="ref-18"></a>18. [欧州委員会「Directive on repair of goods」][18] — 欧州委員会、日付記載なし。適用日とエコデザイン要件との関係。
+
 [18]: https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en
 
 ----
