@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [『GTA6』流出ビルドはなぜPCへ向かったのか――無断移植に開発・販売側とAI提供側ができること](gta6-leaked-build-unofficial-pc-port-countermeasures.md) 🟡
 - [眠りをゲームにする――『Pokémon Sleep』と『ドラゴンクエストウォーク』に見る、睡眠と健康データの設計](sleep-as-game-pokemon-sleep-dq-walk-health-data.md) 🟡
 - [2日目：ファミコンのカセットは、息を吹きかけると直る？](2026adv/day02-famicom-blowing-cartridges.md) 🟢
 - [テレポするとギルが減るのはなぜか――FF14に学ぶ、ゲーム内経済の蛇口と排水口](why-teleport-costs-gil-ffxiv-economy-basics.md) 🟢
 - [どこまでがギャンブルか――『Balatro』の年齢区分と、オンラインカジノの摘発から考える](where-does-gambling-begin-balatro-online-casino.md) 🟡
-- [1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？](2026adv/day01-yume-tairiku-adventure-kojima-debut.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -436,6 +436,7 @@
 - [「詫び石」を仕組みで設計する――障害・不具合の補填基準はどう決めるべきか](live-service-game-incident-compensation-framework.md) 🔴
 - [個人情報漏洩・不正アクセスの初動フロー――ゲーム会社が48時間で確定させるべきこと](personal-data-breach-first-48-hours-game-company.md) 🔴
 - [自分のプロジェクトが漏れたとき、プランナーは何をするか――経路と重さで考えるリーク対応](unreleased-game-leak-response-for-planners.md) 🟡
+- [『GTA6』流出ビルドはなぜPCへ向かったのか――無断移植に開発・販売側とAI提供側ができること](gta6-leaked-build-unofficial-pc-port-countermeasures.md) 🟡
 - [ゲームセンターの台はなぜ止まったのか——ALL.Net・Aimeの停止と、店が台を動かし続ける条件](allnet-aime-outage-arcade-operators-network-dependency.md) 🟡
 - [残高がマイナスになる日――ブルーアーカイブ“負債石”事件にみる、誤配布通貨の回収とプレイヤー公平性の衝突](negative-currency-recovery-bluearchive-fgo-case.md) 🟡
 - [期待値が良くても、なぜ燃えるのか――『ブルーアーカイブ』「呼び出しチャージ」への変更を確率と信頼から読む](bluearchive-recruitment-charge-probability-player-trust.md) 🟡
