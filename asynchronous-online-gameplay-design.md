@@ -1,249 +1,210 @@
 ---
-description: "「非同期オンライン要素」とは、 複数のプレイヤーが同じ時間軸にいなくても、互いの行動が影響し合う仕組み のことだ。リアルタイムの対戦や協力プレイ（同期型）と異なり、プレイヤーAのプレイの痕跡をプレイヤーBが数時間後・数日後に発見するような、時間的なズレを前提としたインタラクションである。"
+description: "血痕が伝える危険、誰かが架けた橋、過去の走りを追うゴーストなど、時間をずらして人と遊ぶ仕組みを5つの体験に分け、何を残し、どう届け、次の判断につなげるかを事例から考える。"
 category: online-network
 difficulty: yellow
 ---
 
-# ゲームの非同期オンライン要素：プレイヤー体験視点の分類と設計指針
+# 同じ時間にいなくても、誰かと遊べる――非同期オンライン要素を、プレイヤーの体験から5つに分ける
 
-## はじめに：「非同期」とはなにか
+> 2026年12月2日改版：記事全体を全面的に書き直し、最新の情報に更新しました。内容の変更はGitの履歴から追えます。
 
-「非同期オンライン要素」とは、 **複数のプレイヤーが同じ時間軸にいなくても、互いの行動が影響し合う仕組み** のことだ。リアルタイムの対戦や協力プレイ（同期型）と異なり、プレイヤーAのプレイの痕跡をプレイヤーBが数時間後・数日後に発見するような、時間的なズレを前提としたインタラクションである。[[1](#ref-1)][[2](#ref-2)]
+ボスの前で友人を呼び、二人で攻撃をかわしながら戦う。相手もいま接続して、その場で操作している。オンラインでのこうした協力や対戦が同期型だ。一方、昨夜ここで誰かが倒れ、その血痕に今朝の自分が触れて足を止めるなら、二人は別々の時間に遊んでいる。一人目の行動を、時間をおいて二人目が受け取れる仕組みが非同期型だ。
 
-この概念を現代ゲームに広めた功績の多くはフロム・ソフトウェアにある。宮崎英高氏は、雪の坂道で立ち往生した自分の車を見知らぬ人々が押し上げてくれ、礼を言う間もなく互いに名乗らぬまま去っていった体験を語っている。「困難な場面で見知らぬ者同士が助け合い、そして消えていく」というこの着想が直接結実したのは協力プレイ（召喚）システムだが、同じ「ゆきずりのつながり」という設計哲学は、『デモンズソウル』（2009年）が確立したメッセージ・血痕といった非同期システムにも通底している。これらは以降の『ダークソウル』シリーズや『エルデンリング』へと受け継がれてきた。[[4](#ref-4)][[5](#ref-5)]
+フロム・ソフトウェアの宮崎英高氏は、雪の坂道で車が立ち往生し、見知らぬ人たちに押し上げてもらった経験を語っている。止まればまた動けなくなるため、礼を言う間もなく別れた。この出来事は、見知らぬ相手を呼び、一時的に力を借りる協力プレイ、つまり召喚の着想として紹介されている。[[1](#ref-1)][[2](#ref-2)][[3](#ref-3)]
 
-***
+召喚では二人が同じ時間に居合わせる。血痕やメッセージでは、その場に残ったものが、あとから来た誰かの判断を変える。遊ぶ時間は違っても、名前も知らない相手と一度だけ道が重なる。宮崎氏自身は2010年のインタビューで、この体験を、はかない人どうしの助け合いと表現している。雪の坂道の話とこれらの仕組みをつなげて読むなら、その短いつながりが共通している。[[3](#ref-3)]
 
-## プレイヤー体験視点による5つの分類
-
-非同期要素は「どんな体験をプレイヤーに与えるか」という軸で整理すると、設計の本質が見えやすくなる。以下の5分類は互いに重複することもあるが、設計時の目的意識を明確にする枠組みとして有効だ。
+以下の5つは、機能の名前ではなく、受け取った人が何を感じ、何をするかで分けている。同じ機能でも、何に目を向けるかで置き場所は変わる。
 
 ***
 
-### 分類①「痕跡と気配」体験：孤独の中に人の息吹を感じる
+## ① 痕跡と気配――ここを通った人がいる
 
-**キーワード：世界の生きてる感、孤独感の緩和、間接的な共存**
+『エルデンリング』で足元の血痕に触れると、そこで別のプレイヤーが死んだときのリプレイが流れる。足場の端で急に転がる姿を見れば、先へ進む前に周囲を見回したくなる。一方、道中でふっと現れる幻影は、同じ場所でいまプレイしている人の姿だ。うっすら見えるだけで、互いに干渉できない。ダークソウルシリーズの『DARK SOULS III』にも血痕と幻影がある。幻影は同時刻の存在を映す仕組みだが、血痕と同じく、ひとりで歩く場所に他人の気配を加える。[[4](#ref-4)][[5](#ref-5)]
 
-ソロプレイ中に「誰かがここにいた」という感覚を生む体験カテゴリ。プレイヤーは直接会話することなく、他者の存在を感じる。
-
-**主な事例**
-
-| ゲーム | 要素 | 体験の内容 |
-|--------|------|------------|
-| エルデンリング / ダークソウルシリーズ | 血痕 | 他プレイヤーの死に様の幻影が再生される。危険地帯の予兆になる[[6](#ref-6)][[3](#ref-3)] |
-| エルデンリング | 幻影（ゴースト） | 他プレイヤーの行動の残影が半透明で見える。世界に人の気配が漂う[[6](#ref-6)] |
-| DEATH STRANDING | 足跡・休憩の痕跡 | 他プレイヤーが通過・休憩した場所が世界に記録される[[7](#ref-7)] |
-| 『スカイリム SE』向けMod「LUMIS」 | 魔法の灯明ゴースト | 最大8人の他プレイヤーがリアルタイムで灯明型ゴーストとして視認できる[[8](#ref-8)] |
-
-**設計の核心**：この体験は「生きた世界」への没入感を高める。プレイヤーは自分が唯一の探索者ではないことを感じつつも、他者との直接衝突を避けられる。リソースや開発コストが低いわりに、世界の「密度」が劇的に増すため、コストパフォーマンスが高い非同期手法だ。[[9](#ref-9)]
+『DEATH STRANDING』では、先に歩いた人の足跡が残る。休憩した場所にも、ケルンと呼ばれる積み石のホログラムが現れる。ひと続きの足跡を見つけるだけでも、その先を歩いてみる理由が一つ増える。足元の痕跡を目立たせすぎると、道そのものを観察する余地が狭まる。どれくらいの間隔で人の気配に出会うかが、ひとり旅の調子を決める。[[6](#ref-6)][[7](#ref-7)]
 
 ***
 
-### 分類②「知恵の継承」体験：他者の発見が自分を助ける
+## ② 知恵の継承――先を歩いた人から、判断の手がかりをもらう
 
-**キーワード：情報共有、コミュニティの知恵、信頼と裏切り**
+崖の縁にメッセージがある。下に降りられると教えてくれているようにも、飛び降りさせようとしているようにも読める。『エルデンリング』では、定型文と単語の組み合わせでメッセージを書く。他のプレイヤーがそのメッセージを評価すると、書き手のHPが回復する。書けることに限りがあるからこそ、読み手は崖の形や周囲の血痕を見て、本物のヒントか罠かを考える。[[4](#ref-4)][[8](#ref-8)]
 
-他のプレイヤーが残したヒントや情報を受け取ることで、プレイが変化する体験。「助けてもらった」「騙された」という感情的な振れ幅が設計の醍醐味になる。
+『DEATH STRANDING』のサインも、危険や進む方向を記号で伝える。Wordleは、答えの文字を伏せたまま、正誤や位置を表す色付きのマス目で結果を共有できる。マス目を見れば、相手が早く手がかりをつかんだのか、終盤まで苦戦したのかが分かる。ここで渡るのは攻略の答えというより、解く過程の輪郭だ。[[9](#ref-9)][[10](#ref-10)]
 
-**主な事例**
-
-| ゲーム | 要素 | 体験の内容 |
-|--------|------|------------|
-| エルデンリング / ダークソウルシリーズ | メッセージ | 定型文の組み合わせで攻略ヒントや嘘メッセージを残せる。評価（称賛）で書いた人の体力が回復する[[6](#ref-6)][[10](#ref-10)] |
-| DEATH STRANDING | サイン | 危険・おすすめルートなどを示す記号を設置し、他プレイヤーにヒントを残せる[[11](#ref-11)] |
-| FEZ | 隠し文字の解読 | 難解な暗号パズルをコミュニティ全体で解読する文化が生まれた[[12](#ref-12)] |
-| Wordle | 共通パズルの共有 | 世界中が毎日同じ問題に挑む。絵文字グリッドのSNSシェアが「知恵の見せ合い」になる[[13](#ref-13)][[14](#ref-14)] |
-
-**設計の核心**：メッセージシステムの絶妙な点は、 **完全な文章が書けない制約** にある。定型文の組み合わせしか使えないため、情報の信頼性が常に曖昧になり、「本物のヒント」か「罠」かをプレイヤー自身が判断する読解ゲームが生まれる。Wordleはこれを逆方向に使い、「自分のスコアをシェアしたい」という欲求がそのままバイラル伝播の燃料になった。[[13](#ref-13)][[3](#ref-3)]
+初代『ドラゴンズドグマ』では、リフトを介して他プレイヤーのポーンを借り、自分のメインポーンも他者の世界へ送り出せる。ポーンは帰還すると、旅先で得た知識を持ち帰る。知恵を運ぶのは書き置きだけとは限らない。同行者として知識を届ける仕組みは、[『ドラゴンズドグマ』の核設計を扱った記事](dragons-dogma-core-design-friction-pawns-vocations.md)で詳しく扱っている。[[11](#ref-11)][[12](#ref-12)]
 
 ***
 
-### 分類③「インフラ共同構築」体験：見知らぬ誰かと世界を作る
+## ③ インフラ共同構築――誰かが通れる道を残す
 
-**キーワード：共同作業、付与と受容、ゲーム世界への貢献感**
+谷の手前に、誰かが置いた梯子がある。足跡が「ここを通った」と伝えるなら、梯子は「ここを渡れる」という状態を残す。『DEATH STRANDING』では、他のプレイヤーが残した梯子や橋などの構造物を使える。構造物の復旧には資材を持ち寄れ、使った人は構造物などに「いいね」を送れる。道ができるまでに全員がそろう必要はなく、次の配達でその道を使う人も、造った人と居合わせる必要はない。[[13](#ref-13)][[14](#ref-14)]
 
-プレイヤーが建造物や構造物を世界に残し、他のプレイヤーがそれを利用できる体験。「誰かの役に立っている」という実感が特徴。
+No Man's Skyでは、アップロードされた他プレイヤーの基地を訪ねられる。惑星や星系、生物などの発見もアップロードを通じて共有される。誰かの建設や探索が、後から来た人の旅程に入り込む仕組みだ。発売時の経緯は[No Man's Skyの期待値管理を扱った記事](no-mans-sky-expectation-management-case-study.md)を参照してほしい。[[15](#ref-15)]
 
-**主な事例**
-
-| ゲーム | 要素 | 体験の内容 |
-|--------|------|------------|
-| DEATH STRANDING | ラダー・ロープ・橋・道路などの構造物 | 自分が設置した構造物が他のプレイヤーの世界に出現し、使われると「いいね！」が届く。資材を寄付して、他者の世界を含む構造物の再建・強化にも参加できる[[15](#ref-15)][[16](#ref-16)] |
-| どうぶつの森シリーズ | マイデザイン共有・島の共有 | セーブデータ単位の共有型世界。複数プレイヤーの行動が同じ島に蓄積される[[17](#ref-17)] |
-| No Man's Sky | 基地の共有・発見のシェア | 他プレイヤーの基地を訪問できる。惑星の命名・発見がサーバーに共有される[[18](#ref-18)] |
-
-**設計の核心**：DEATH STRANDINGの「いいね！」システムは、非同期でありながら **感謝のフィードバックループ** を実現した点が革新的だ。プレイヤーは報酬を期待せずに構造物を建てるが、後から「いいね」が届くことで、他者への貢献行為が時差を超えて完結する。このメカニクスはSNSの「いいね」と本質的に同じ心理的報酬設計だ。[[19](#ref-19)]
-
-どうぶつの森の開発者・野上恒氏は初代から「非同期コミュニケーション」をコアバリューとして位置付けており、「インターネットを使わないオンラインゲーム」として設計していたと語っている。[[17](#ref-17)]
+同じ世界を時間差で使うだけなら、通信回線も必須ではない。初代『どうぶつの森』は、複数人が一つのセーブデータを共有し、別々の時間に同じ村で暮らす作りだった。野上恒氏はCEDEC 2020で、これを「非同期コミュニケーション」と位置づけ、「インターネットを使わないオンラインゲーム」と呼んだ。ここで注目したいのは、村という共通の場所に前の人の行動が蓄積することだ。手紙と掲示板については[コミュニケーションゲームの設計を扱った記事](communication-game-life-sim-design-for-planners.md)に譲る。[[16](#ref-16)]
 
 ***
 
-### 分類④「共通体験と競争」体験：同じ問題に挑む仲間意識
+## ④ 共通体験と競争――別々の時間に、同じ条件で挑む
 
-**キーワード：公平な競争、達成感の共有、コミュニティ形成**
+『Spelunky』のデイリーチャレンジでは、その日の参加者が同じシードで生成されたダンジョンに挑む。シードとは、地形や配置を生成する際の元になる値だ。挑戦は1日1回で、結果はランキングで比べられる。同じ仕掛けに出会った相手だからこそ、点差を見たときに「あの場面をどう抜けたのか」が気になる。[[17](#ref-17)]
 
-全プレイヤーが同じ条件・同じ問題に挑むことで、「結果の比較」と「体験の共有」が生まれる体験カテゴリ。
+Wordleの日替わり問題も、別々の時間に遊ぶ人に同じお題を渡す。5文字の単語を最大6回の入力で当てるので、朝に解いた人と夜に解いた人が、同じ日の問題について話せる。②で見た色付きのマス目は攻略過程を伝える道具だが、日替わりのお題はその結果を比べられるようにする土台である。[[10](#ref-10)][[18](#ref-18)]
 
-**主な事例**
-
-| ゲーム | 要素 | 体験の内容 |
-|--------|------|------------|
-| スペランキー HD / スペランキー2 | デイリーチャレンジ | 全プレイヤーが毎日同一シードのコースに1回だけ挑戦。死んだら再試行不可。スコアをリーダーボードで競う[[20](#ref-20)] |
-| Wordle | 日替わりワード | 全世界が同じ5文字の単語を毎日一度だけ推測する。結果のシェアが共感を生む[[13](#ref-13)] |
-| レーシングゲーム各種（ホットラップリーグなど） | ゴーストラップ | 過去の自己ベストや他プレイヤーの最速ラップが半透明の車（ゴースト）として並走する[[21](#ref-21)] |
-
-**設計の核心**：スペランキーのデイリーチャレンジは「**無作為性の統制**」という独特な設計だ。通常のローグライクは毎プレイでランダム生成されるが、デイリーだけは全プレイヤーが同一の条件に挑む。これにより「運の差」が消え、純粋な技術の比較が可能になる。「再試行できない」制約が緊張感を高め、ミスを1回のドラマとして昇華させる。[[20](#ref-20)]
-
-ゴーストシステムはタイムラグのある「並走体験」を実現する。物理的に同じ時間に遊んでいなくても、相手の最善の走りと競えるため、モチベーション維持のループが生まれやすい。[[1](#ref-1)]
+Wii U版『マリオカート８』のタイムアタックでは、自己ベストの走りがゴーストとして保存され、その走りを見たり、いっしょに走ったりできる。オンラインサービスの提供中は、他のプレイヤーのゴーストもダウンロードできた。順位表では分からない差も、コーナーの手前で相手が先に減速するのを見れば、次の周回で試すことが見つかる。[[19](#ref-19)]
 
 ***
 
-### 分類⑤「非対称の攻防」体験：自分のいない間に世界が動く
+## ⑤ 非対称の攻防――留守中の自分に代わって、配置や記録が戦う
 
-**キーワード：準備と結果、戦略の永続性、防衛設計の楽しさ**
+Clash of Clansでは、他のプレイヤーが村に攻め込んでくるとき、守り手がその場で操作して応戦することはない。攻め手は部隊を出し、守り手があらかじめ置いた防衛施設が自動で応戦する。守り手は、次にゲームを開いたときに防衛ログで結果を確かめる。村が攻撃を受けると、一定時間はシールドで守られる。2025年10月の改修では、資源を大きく奪った相手に仕返しする「リベンジ」で、相手の村の写しである「シャドウベース」と戦う仕組みも加わった。相手の村そのものは攻撃されず、ここでも相手がその場にいる必要はない。留守中の勝敗を次の遊びにつなげるには、何が起きたかを振り返り、配置を変えて試せることが大切だ。[[20](#ref-20)][[21](#ref-21)]
 
-攻撃側と防衛側が非同期で対立する体験。プレイヤーは「自分がオフラインの間も世界で何かが起きている」感覚を得る。
-
-**主な事例**
-
-| ゲーム | 要素 | 体験の内容 |
-|--------|------|------------|
-| Clash of Clans | オフライン防衛（AI制御） | オフライン中に他プレイヤーに攻撃され、設置した防衛施設がAI制御で自動的に応戦する。プレイヤーは「守りの設計」を考える[[22](#ref-22)] |
-| エルデンリング | 侵入システム（準同期） | 他プレイヤーの世界に侵入者として現れる。侵入された側にとっては「突然の非同期的脅威」[[23](#ref-23)] |
-| レット・イット・ダイ | ヘイターシステム | 死亡したプレイヤーのデータが「ヘイター」として他プレイヤーのゲームに出現する[[24](#ref-24)] |
-| どうぶつの森 | 島の共有 | 自分がいない間に別の住人がプレイし、島の状態が変化している[[17](#ref-17)] |
-
-**設計の核心**：Clash of Clansの防衛設計は、 **プレイヤーがオフライン中にも継続するゲームプレイ** を生み出した。攻撃は完全に非同期で行われ（攻撃側はAIが守る村を攻める）、プレイヤーは自分が不在の時間も戦略的に関与し続ける感覚を得る。これはモバイルゲームの特性と非常に相性が良い。[[22](#ref-22)]
-
-レット・イット・ダイの「ヘイター」は、死というネガティブなイベントを **他者のゲームへのコントリビューション** に転換した点が秀逸だ。失敗が他者の世界を豊かにするという逆転の発想は、ダークソウルの血痕と同じ哲学を持つ。[[24](#ref-24)]
+『LET IT DIE』では、死亡したファイターのデータから「ヘイター」が生まれ、他のプレイヤーのゲームに敵として現れる。目の前の敵を動かすのはゲーム側だが、その姿には別のプレイヤーがここまで遊んできた結果が載っている。血痕を見た人は危険を察する。ヘイターに出会った人は、その記録と戦うことになる。[[22](#ref-22)][[23](#ref-23)]
 
 ***
 
-## 体験分類の全体マップ
+## 体験マップ――何が渡り、どんな気持ちが残るか
 
-![非同期オンライン要素の体験分類マップ](image/async-multiplayer-experience-map.webp)
+横軸は、他人が残したものを「受け取る」体験から、プレイヤー同士で「与えあう」体験までを示している。縦軸は、「孤独感の緩和・帰属感」に寄るか、「競争心・緊張感」に寄るかを示す。たとえば、置かれた梯子に気づくだけなら人の気配を受け取る体験に近い。そこを渡り、その先で自分も道具を置けば、与えあう体験に近づく。図の位置は、それぞれの体験が主にどちらへ寄るかの目安だ。
+
+![横軸を受け取る体験から与えあう体験、縦軸を帰属感から競争心・緊張感として、痕跡と気配、知恵の継承、インフラ共同構築、共通体験と競争、非対称の攻防を配置した体験マップ](image/async-multiplayer-experience-map.webp)
+
+[すれちがい通信を含む家庭用ゲーム機の通信の歴史](console-online-gaming-history.md)にも、プレイする時間の違う相手へデータを渡す事例がある。
 
 ***
 
-## 体験分類別の設計チェックリスト
-
-### ゲームプランナーへの実装ヒント
+## 体験ごとに、仕様書で決めること
 
 | 分類 | 実装上の核心 | よくある落とし穴 | 向いているジャンル |
-|------|-------------|-----------------|------------------|
-| ①痕跡と気配 | 痕跡の密度調整（多すぎると情報過多） | ゴーストが「邪魔なUI」になる | オープンワールド、ホラー、探索系 |
-| ②知恵の継承 | 情報の信憑性を完全にしない制約設計 | 正確すぎて攻略サイト化する | RPG、謎解き、ローグライク |
-| ③インフラ共同構築 | 貢献に対するフィードバックループ設計 | 一部プレイヤーによる独占・破壊 | サンドボックス、配達・建設系 |
-| ④共通体験と競争 | 全員同一条件の保証と1日1回の制約 | 再試行可能で緊張感が消える | ローグライク、パズル、レーシング |
-| ⑤非対称の攻防 | オフライン時でも意味を持つ防衛設計 | 不在時の大敗が離脱の原因になる | ストラテジー、タワーディフェンス |
+| --- | --- | --- | --- |
+| ① 痕跡と気配 | 痕跡を出す場所、頻度、同時に見せる数を決める | 痕跡が密集し、足場や敵を見づらくする | オープンワールド、ホラー、探索 |
+| ② 知恵の継承 | 何を伝えられ、何を読み手の判断に残すか決める | 答えが直接伝わり、探索や謎解きの余地が減る | RPG、謎解き、ローグライク |
+| ③ インフラ共同構築 | 貢献を反映する範囲と、貢献者への反応の返し方を決める | 一部の人が場所を占有したり、他人の成果を壊したりする | サンドボックス、配達、建設 |
+| ④ 共通体験と競争 | 比較条件をそろえ、挑戦回数と記録の扱いを決める | 一度きりの勝負を想定したのに、再試行した記録が混ざる | ローグライク、パズル、レース |
+| ⑤ 非対称の攻防 | 不在中も働く防衛と、敗北後に見直す手段を用意する | 留守中の損失が大きく、再開する意欲を削ぐ | ストラテジー、タワーディフェンス |
 
 ***
 
-## 設計原則：4つのデザイン指針
+## 4つの設計指針
 
-### 1. 完全性を奪う制約が体験を深める
+### 制約が体験を深める
 
-メッセージ機能もデイリーチャレンジも、 **完全な自由を与えない制約** がゲームの深みを生む。定型文のみ・1日1回・再試行不可という制約は一見不便だが、プレイヤーの想像力と感情を刺激する。設計者はどの自由を意図的に制限するかを問うべきだ。[[3](#ref-3)][[20](#ref-20)]
+『エルデンリング』の定型文は、読み手にその場をよく見る理由を与える。『Spelunky』の1日1回は、練習の量よりも、その一走で下した判断に重みを置く。どちらも制約があることで、プレイヤーが気にするものが変わる。企画では、入力や挑戦回数を絞ったあとに、どんな判断が残るかまで考えたい。
 
-### 2. 「失敗」を他者への贈り物にする
+### 失敗を他者への贈り物にする
 
-ダークソウルの血痕、レット・イット・ダイのヘイターはいずれも、 **死というネガティブな体験を他者への貢献へと転換** している。非同期設計の最も創造的な応用の一つは、失敗イベントを世界の豊かさに変換することだ。[[24](#ref-24)][[3](#ref-3)]
+落下して終わった一回の挑戦が、次に来た人にとっては足を止める手がかりになる。血痕を残すために、倒れた人が説明文を書く必要はない。『LET IT DIE』なら、同じ死の記録から別の人の戦闘が始まる。自分のゲームで失敗を渡すなら、結果だけで十分か、直前の動きまで見えて初めて面白いのかを考えると、保存すべき情報が見えてくる。
 
-### 3. フィードバックは時間差でも機能する
+### フィードバックは時間差でも機能する
 
-DEATH STRANDINGの「いいね！」は、同時接続を要求せずに **感謝を届けるフィードバックループ** を実現した。非同期でも報酬が届くと分かれば、プレイヤーは他者のために行動する動機を持ち続ける。[[15](#ref-15)][[19](#ref-19)]
+『DEATH STRANDING』で置いてきた梯子に「いいね」が届けば、離れた場所で誰かの役に立ったと分かる。SNSの反応と似た手軽さがあり、ゲームの中では何に対する反応かを、置いた場所や越えた地形と結びつけて思い出せる。『エルデンリング』ではメッセージへの評価が書き手のHP回復に結びつく。数字や報酬の量を決める前に、何への反応が、いつ、どんな形で届けば書き手に伝わるかを考えたい。
 
-### 4. ナラティブと整合させる
+### 物語と整合させる
 
-DEATH STRANDINGの「つながりを取り戻す」という物語テーマと、ソーシャル・ストランド・システムは完全に一致している。非同期要素が「なぜこの世界に存在するか」をゲームの設定やテーマと繋げると、プレイヤーはシステムをゲームの一部として自然に受け入れる。[[25](#ref-25)][[15](#ref-15)]
+『DEATH STRANDING』のサムは、分断された人々をつなぎ直すために各地を歩く。自分が助けられた場所を越え、次はその先に梯子を置く。そうした小さな行動でも、物語が描くつながりをプレイヤー自身が作れる。[[13](#ref-13)] 物語に合わせるとは、機能の名前を作中用語に変えるだけでなく、他者と関わる一回の行動に、その作品で旅をする理由を通すことだ。
 
 ***
 
-## まとめ：非同期はゲームを「生きた世界」にする
+## 次に来た人に、何が届くか
 
-非同期オンライン要素の本質は、「常時接続しなくても、世界が他者の存在で満たされている」感覚の創出だ。宮崎英高氏が雪嵐の夜に感じた「助けてもらったが相手は消えた」という体験の本質が、そのままゲームのデザイン原理になっている。[[5](#ref-5)][[9](#ref-9)]
-
-現代においてこの手法は、モバイルゲームのセッション設計、SNSとの連携設計、オープンワールドの密度向上など、多様な文脈で応用されている。新しいゲームを設計するとき、「このゲームで他者とどんな体験を共有させたいか」という問いから非同期要素を逆算することが、最も確実な設計アプローチと言えるだろう。[[15](#ref-15)][[22](#ref-22)][[13](#ref-13)]
+企画中のゲームで、プレイヤーが立ち止まりそうな場面を一つ選んでみる。道に迷う分岐、何度も落ちる足場、あと一秒が縮まらないコーナー。その少し前に別の人が遊んでいたら、何を残せるだろうか。それを受け取った人は、どんな判断をするだろうか。そして、残した人には、翌日どんな反応が返ってくると嬉しいだろうか。
 
 ***
 
 ## References
 
-<a id="ref-1"></a>1. [What I've learned about designing multiplayer games so far][1] - A retail game like Dark Souls assume very low concurrency and plays almost entirely as a single play...
+<a id="ref-1"></a>1. [Simon Parkin「Hidetaka Miyazaki Sees Death as a Feature, Not a Bug」][1] — The New Yorker、2022年2月25日。宮崎英高氏への取材。
 
-<a id="ref-2"></a>2. [An async multiplayer question : r/gamedesign - Reddit][2] - Anything that involves multiple players not needing to be present in real time at the same time is a...
+[1]: https://www.newyorker.com/culture/persons-of-interest/hidetaka-miyazaki-sees-death-as-a-feature-not-a-bug
 
-<a id="ref-3"></a>3. [『ELDEN RING』ネットワークテスト先行レビュー！ 探索・戦闘の ...][3] - ネットワークテストで体験できた範囲ではあるが、探索や戦闘など本作のゲームプレイ要素についてご紹介していこう。 ... 他のプレイヤーの死に様やメモなど ...
+<a id="ref-2"></a>2. [Hirun Cryer「Elden Ring and Dark Souls' summoning system was inspired by Miyazaki's car breaking down」][2] — GamesRadar+、2022年3月10日。The New Yorkerのインタビューのうち、召喚の着想に関する箇所を紹介。
 
-<a id="ref-4"></a>4. [Demon's Souls - Wikipedia][4] - Demon's Souls makes use of asynchronous multiplayer for those connected to the PlayStation Network. ...
+[2]: https://www.gamesradar.com/elden-ring-and-dark-souls-summoning-system-was-inspired-by-miyazakis-car-breaking-down/
 
-<a id="ref-5"></a>5. [The story of how a car breakdown led Hidetaka Miyazaki to create ...][5] - The father of soulslike games revealed that his famous multiplayer system was born out of a mishap h...
+<a id="ref-3"></a>3. [Keza MacDonald「Souls Survivor」][3] — Eurogamer、2010年5月27日。宮崎英高氏への取材。『Demon's Souls』のオンライン要素の着想となった雪の坂道の体験。
 
-<a id="ref-6"></a>6. [【エルデンリング】マルチプレイ(オンライン)のやり方 - ゲームウィズ][6] - 非同期マルチ要素 ... オンライン可能な状態だと、他プレイヤーのメッセージや痕跡、幻影を見る場合がある。これらはゲームプレイに直接的な影響はないが、 ...
+[3]: https://www.eurogamer.net/souls-survivor
 
-<a id="ref-7"></a>7. [「Death Stranding」はMMOの煩わしい部分を排除した非同期型の ...][7] - Death Strandingは、他のプレイヤーと同じ世界を共有することはしないが、間接的に影響を与えることができる「非同期型のMMOゲーム」だと考えられる。
+<a id="ref-4"></a>4. [フロム・ソフトウェア「ネットワークプレイ１」][4] — ELDEN RING ONLINE MANUAL、日付記載なし。幻影、血痕、メッセージの各節。
 
-<a id="ref-8"></a>8. [『スカイリム SE』向け非同期型マルチプレイModリリース間もなく ...][8] - 「LUMIS」とは、『No Man's Sky』初期のような要素を備えたパッシブなマルチプレイヤー体験ができるModです。 ... 国内外、様々なジャンルのゲームを分け ...
+[4]: https://www.fromsoftware.jp/manual/eldenring/ps5/networkplay1.html
 
-<a id="ref-9"></a>9. [Why "single player" games are secretly becoming multiplayer. - Reddit][9] - The Loneliness myth: Why "single player" games are secretly becoming multiplayer. ... In design, thi...
+<a id="ref-5"></a>5. [フロム・ソフトウェア「DARK SOULS Ⅲ WEB MANUAL」][5] — フロム・ソフトウェア公式サイト、日付記載なし。ネットワークプレイの「幻影」「血痕」。
 
-<a id="ref-10"></a>10. [The Joy of Player Generated Messages in Elden Ring][10] - Players are able to leave cryptic messages scattered across the game world that rival the ambiguity ...
+[5]: https://www.fromsoftware.jp/manual/darksouls3/win/network1.html
 
-<a id="ref-11"></a>11. [How to place signs in Death Stranding][11] - In this guide we’ll show you how to place signs in Death Stranding, so that you can start leaving your own messages for other players.
+<a id="ref-6"></a>6. [遠藤浩之「これまでにない、新時代のゲーム体感！ 『DEATH STRANDING』先行レポート」][6] — GAME Watch、2019年11月1日。カイラル通信で接続した場所に残る足跡。
 
-<a id="ref-12"></a>12. [Fez (video game) - Wikipedia][12] - The player rotates between these four 2D views to realign platforms and solve puzzles. The objective...
+[6]: https://game.watch.impress.co.jp/docs/kikaku/1215588.html
 
-<a id="ref-13"></a>13. [Wordle: Why a Simple Word Game Went Viral, According to Experts][13] - Wordle has become the first viral game of 2022, with millions of players sharing their daily scores....
+<a id="ref-7"></a>7. [コジマプロダクション「『DEATH STRANDING』 序盤Tips：東部エリアを繋ごう」][7] — コジマプロダクション公式サイト。休憩地点に現れるケルン。
 
-<a id="ref-14"></a>14. [The Wordle Phenomenon: A Deep Dive into the Daily Delight][14] - Wordle, a daily word puzzle that asks players to guess a five-letter word in six attempts, emerged f...
+[7]: https://www.kojimaproductions.jp/ja/DSTips
 
-<a id="ref-15"></a>15. [DEATH STRANDING DIRECTOR'S CUT: Beginner's Guide][15] - In your mission to reconnect America, you will also build connections with other players from all over the world via DEATH STRANDING’s unique game system, the “Social Strand System”.
+<a id="ref-8"></a>8. [フロム・ソフトウェア「メインメニュー２」][8] — ELDEN RING ONLINE MANUAL、日付記載なし。「メッセージ作成」。
 
-<a id="ref-16"></a>16. [Death Stranding - PS5 and PS4 Games][16] - Donate valuable resources to rebuild structures in your world and others, and offer likes in support of player structures that appear in yours.
+[8]: https://www.fromsoftware.jp/manual/eldenring/ps5/mainmenu2.html
 
-<a id="ref-17"></a>17. [「どうぶつの森」は第3世代へ！ 世界が認めるコミュニケーション ...][17] - 今回のセッションで語られたのは、「ゲームデザインの変遷」、「開発体制の変遷」の2つ。野上氏が最初に携わったNINTENDO64「あつまれ どうぶつの森」から ...
+<a id="ref-9"></a>9. [Josh Hawkins「How to place signs in Death Stranding」][9] — Shacknews、2019年11月7日。
 
-<a id="ref-18"></a>18. [Multiplayer and Crossplay Explained 2023 - No Man's Sky Beginner ...][18] - ... community-focused journeys with shared objectives. Player Interaction: When playing in Online Mu...
+[9]: https://www.shacknews.com/article/114823/how-to-place-signs-in-death-stranding
 
-<a id="ref-19"></a>19. [【デススト】人類はやさしさでいいね！を回すことが出来るのか ...][19] - お使いゲーではありますがその道のりを、快適に効率よく最適化するためにインフラを整備していくシミュレーション要素や、道中のストーリー、難所を ...
+<a id="ref-10"></a>10. [Margaret Osborne「Why the Online Game Wordle Went Viral, According to Psychology」][10] — Smithsonian Magazine、2022年1月21日。
 
-<a id="ref-20"></a>20. [The understated genius of the Spelunky Daily Challenge][20] - Players are swapping Steam friend details to get their daily leaderboards filled up, and subscribing...
+[10]: https://www.smithsonianmag.com/smart-news/heres-why-the-word-game-wordle-went-viral-180979439/
 
-<a id="ref-21"></a>21. [Hot Lap League: Deluxe Edition on Steam - Racing Games][21] - Competitive time trial racing action · Daily events and challenges for rewards · Visual customisatio...
+<a id="ref-11"></a>11. [4Gamer.net「ポーンを使った遊びこそが『Dragon's Dogma』の原点であり一番表現したかったこと――ディレクター 伊津野英昭氏へのインタビューを掲載」][11] — 4Gamer.net、2012年7月7日。インタビュアーは鈴の木美和。初代のポーンの設計とネットワークを介した貸し借り。
 
-<a id="ref-22"></a>22. [Multiplayer On Mobile: 3 Approaches][22] - Faked Synchronous; Simultaneous Multiplayer; Asymmetrical Asynchronous. Each can create strong sessi...
+[11]: https://www.4gamer.net/games/131/G013151/20120706059/
 
-<a id="ref-23"></a>23. [ネットワークプレイ2 - ELDEN RING ｜ エルデンリング][23] - プレイヤー同士で協力して攻略することができます。一度に召喚できる協力ゲストは2人までです。 ホストがエリアボスを倒すことで目的を達成し協力プレイが終了し ...
+<a id="ref-12"></a>12. [Alessandro Fillari「The 'Pawns' of Dragon's Dogma 2 are the tip of an emergent iceberg」][12] — Game Developer、2024年3月5日。初代を振り返る箇所。
 
-<a id="ref-24"></a>24. [Let It Die (video game) - Wikipedia][24] - Let It Die is a free-to-play online hack and slash video game developed by Grasshopper Manufacture a...
+[12]: https://www.gamedeveloper.com/design/the-pawns-of-dragon-s-dogma-2-are-the-tip-of-an-emergent-iceberg
 
-<a id="ref-25"></a>25. [システムで人々を魅了したゲームたち：『デス・ストランディング ...][25] - 本稿では、小島秀夫監督が独立後に初めて手がけたゲーム『DEATH STRANDING（デス・ストランディング）』を取り上げ、本作に実装されている“ソーシャル・ ...
+<a id="ref-13"></a>13. [コジマプロダクション「DEATH STRANDING DIRECTOR'S CUT: Beginner's Guide」][13] — コジマプロダクション公式サイト、2022年3月31日。導入とソーシャル・ストランド・システム。
 
-[1]: https://www.gamedeveloper.com/design/what-i-ve-learned-about-designing-multiplayer-games-so-far
-[2]: https://www.reddit.com/r/gamedesign/comments/197396a/an_async_multiplayer_question/
-[3]: https://blog.ja.playstation.com/2021/11/11/20211111-eldenring/
-[4]: https://en.wikipedia.org/wiki/Demon's_Souls
-[5]: https://en.as.com/meristation/news/the-story-of-how-a-car-breakdown-led-hidetaka-miyazaki-to-create-the-dark-souls-summoning-system-f202603-n/
-[6]: https://gamewith.jp/eldenring/320654
-[7]: https://kultur.jp/oldpost-4550/
-[8]: https://www.gamespark.jp/article/2026/01/19/161755.html
-[9]: https://www.reddit.com/r/ItsAllAboutGames/comments/1sz86vm/the_loneliness_myth_why_single_player_games_are/
-[10]: https://frostilyte.ca/2022/08/11/the-joy-of-player-generated-messages-in-elden-ring/
-[11]: https://www.shacknews.com/article/114823/how-to-place-signs-in-death-stranding
-[12]: https://en.wikipedia.org/wiki/Fez_(video_game)
-[13]: https://www.businessinsider.com/wordle-game-viral-experts-psychology-sharing-twitter-2022-1
-[14]: https://factspark.blog/posts/the-wordle-phenomenon-a-deep-dive-into-the-daily-delight
-[15]: https://www.kojimaproductions.jp/en/death-stranding-directors-cut-beginners-guide
-[16]: https://www.playstation.com/en-us/games/death-stranding-ps4/
-[17]: https://game.watch.impress.co.jp/docs/kikaku/1275162.html
-[18]: https://www.youtube.com/watch?v=weSHtGhL5Ic
-[19]: https://www.underpolar.com/entry/2019/11/17/143000
-[20]: https://www.gamedeveloper.com/design/the-understated-genius-of-the-i-spelunky-i-daily-challenge
-[21]: https://store.steampowered.com/app/2068710/
-[22]: https://mobilefreetoplay.com/multiplayer-on-mobile-3-approaches/
-[23]: https://www.fromsoftware.jp/manual/eldenring/ps5/networkplay2.html
-[24]: https://en.wikipedia.org/wiki/Let_It_Die_(video_game)
-[25]: https://realsound.jp/tech/2022/10/post-1145218.html
+[13]: https://www.kojimaproductions.jp/en/death-stranding-directors-cut-beginners-guide
+
+<a id="ref-14"></a>14. [Sony Interactive Entertainment「DEATH STRANDING DIRECTOR'S CUT」][14] — PlayStation公式サイト、日付記載なし。資材の寄付と「いいね」。
+
+[14]: https://www.playstation.com/en-us/games/death-stranding/
+
+<a id="ref-15"></a>15. [Hello Games「Expeditions Update」][15] — No Man's Sky公式サイト、2021年3月。基地と発見のプラットフォーム横断共有。
+
+[15]: https://www.nomanssky.com/expeditions-update/
+
+<a id="ref-16"></a>16. [中村聖司「『どうぶつの森』は第3世代へ！　世界が認めるコミュニケーションツール『あつまれ どうぶつの森』に込めた“伝統と革新”」][16] — GAME Watch、2020年9月4日。CEDEC 2020での野上恒氏の講演。
+
+[16]: https://game.watch.impress.co.jp/docs/kikaku/1275162.html
+
+<a id="ref-17"></a>17. [Mike Rose「The understated genius of the Spelunky Daily Challenge」][17] — Game Developer、2013年8月29日。
+
+[17]: https://www.gamedeveloper.com/design/the-understated-genius-of-the-i-spelunky-i-daily-challenge
+
+<a id="ref-18"></a>18. [The New York Times Company「NYT Games: Wordle & Crossword」][18] — App Store、日付記載なし。運営元によるアプリ紹介の「WORDLE」。
+
+[18]: https://apps.apple.com/us/app/nyt-games-wordle-crossword/id307569751
+
+<a id="ref-19"></a>19. [任天堂「マリオカート８」][19] — Wii U電子説明書、2014年。「12 タイムアタック／VSレース」。発売時のオンライン機能の説明。
+
+[19]: https://www.nintendo.co.jp/wiiu/amkj/man_amkj_02.pdf#page=24
+
+<a id="ref-20"></a>20. [Supercell「ランクバトル開幕準備! - アップデート情報」][20] — Clash of Clans公式ブログ、2025年10月6日。マジックシールド、防衛ログ、リベンジとシャドウベース。
+
+[20]: https://supercell.com/en/games/clashofclans/ja/blog/release-notes/%E3%83%A9%E3%83%B3%E3%82%AF-%E3%83%90%E3%83%88%E3%83%AB-%E9%96%8B%E5%B9%95-%E6%BA%96%E5%82%99-%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%E6%83%85%E5%A0%B1/
+
+<a id="ref-21"></a>21. [Supercell「Shields」][21] — Supercell Support Portal、日付記載なし。シールドと防衛ログ。
+
+[21]: https://support.supercell.com/clash-of-clans/en/articles/multiplayer-attacking-defending-3.html
+
+<a id="ref-22"></a>22. [ガンホー・オンライン・エンターテイメント「よくある質問」][22] — LET IT DIE公式サイト、日付記載なし。死亡したファイターのヘイター化。
+
+[22]: https://letitdie.jp/notice/faq.html
+
+<a id="ref-23"></a>23. [Antonio Cara「Let It Die: Your Guide to Apocalyptic PVP」][23] — PlayStation.Blog、2016年11月17日。他プレイヤーの死亡データから生成されるヘイター。
+
+[23]: https://blog.playstation.com/2016/11/17/let-it-die-your-guide-to-apocalyptic-pvp/
 
 ----
 
