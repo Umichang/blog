@@ -358,7 +358,7 @@
 - [プレイテストの設計・運用方法論](playtest-design-and-operation-methodology-for-planners.md) 🟡
 - [バグなのか仕様なのか——「グレーゾーン」の判断プロセス](bug-or-spec-gray-zone-decision-process.md) 🟡
 - [物理シミュレーションの不具合はなぜ根絶しにくいのか――プランナーが仕様書でつくる安全域](physics-simulation-bug-prevention-spec-writing-for-planners.md) 🔴
-- [Cyberpunk 2077 崩壊の構造](cyberpunk-2077-anatomy-of-a-collapse.md) 🟢
+- [Cyberpunk 2077は、なぜ崩れ、どう立て直したのか――発売の失敗から5年の回復まで](cyberpunk-2077-anatomy-of-a-collapse.md) 🟢
 - [FF14旧版（1.0）はなぜ崩壊したのか――大型タイトルが開発で破綻する構造](ffxiv-1-0-failure-anatomy.md) 🟢
 
 #### 📐 読める仕様書
