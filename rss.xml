@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:41:17 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:42:53 -0000</lastBuildDate>
+    <item>
+      <title>眠りをゲームにする――『Pokémon Sleep』と『ドラゴンクエストウォーク』に見る、睡眠と健康データの設計</title>
+      <link>https://umichang.github.io/blog/sleep-as-game-pokemon-sleep-dq-walk-health-data.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/sleep-as-game-pokemon-sleep-dq-walk-health-data.html</guid>
+      <description>カビゴンの寝顔研究と勇者スライムの夢冒険を比べ、眠った時間を朝の楽しみに変える仕組みと、健康データを報酬につなぐときの設計判断を考える。</description>
+      <pubDate>Wed, 02 Dec 2026 03:42:53 -0000</pubDate>
+    </item>
     <item>
       <title>2日目：ファミコンのカセットは、息を吹きかけると直る？</title>
       <link>https://umichang.github.io/blog/2026adv/day02-famicom-blowing-cartridges.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day01-yume-tairiku-adventure-kojima-debut.html</guid>
       <description>『夢大陸アドベンチャー』は小島秀夫監督のデビュー作なのか。編者とガウディが本人の発言から噂を確かめ、ポーズ回数で結末が変わるという話にも触れる。</description>
       <pubDate>Mon, 30 Nov 2026 23:21:00 -0000</pubDate>
-    </item>
-    <item>
-      <title>ボードを消す前に、紙を片づける前に――ゲーム企画のアナログ道具と、決めたことの渡し方</title>
-      <link>https://umichang.github.io/blog/analog-tools-for-game-planners.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/analog-tools-for-game-planners.html</guid>
-      <description>ホワイトボード、付箋、方眼紙、紙とカードとダイス、手描きの画面を使い、ゲームの仕様や遊びを実装前に確かめ、打ち合わせで決まったことをWikiや仕様書に残し、操作や判定を動く試作で確かめるところまでを扱う。</description>
-      <pubDate>Sun, 29 Nov 2026 12:13:55 -0000</pubDate>
     </item>
   </channel>
 </rss>
