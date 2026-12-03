@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:12:51 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:56:30 -0000</lastBuildDate>
+    <item>
+      <title>審査待ちで、発売日はどうずれるのか――Steamの審査遅延とNextフェス中止から考えるリリース日程</title>
+      <link>https://umichang.github.io/blog/steam-review-backlog-next-fest-release-schedule.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/steam-review-backlog-next-fest-release-schedule.html</guid>
+      <description>Steamの審査の長期化とSteam Nextフェスの中止を手がかりに、再審査や発売直前の延期が告知に及ぼす影響と、提出日から逆算するリリース計画を解説する。</description>
+      <pubDate>Thu, 03 Dec 2026 23:56:30 -0000</pubDate>
+    </item>
     <item>
       <title>『GTA6』流出ビルドはなぜPCへ向かったのか――無断移植に開発・販売側とAI提供側ができること</title>
       <link>https://umichang.github.io/blog/gta6-leaked-build-unofficial-pc-port-countermeasures.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/why-teleport-costs-gil-ffxiv-economy-basics.html</guid>
       <description>FF14のテレポ代を手がかりに、ゲーム内通貨がどこで生まれ、どこで回収されるかをたどり、料金を払う理由と、割引や無料の経路を用意する意味から、ゲーム内経済の基礎を考える。</description>
       <pubDate>Tue, 01 Dec 2026 15:17:37 -0000</pubDate>
-    </item>
-    <item>
-      <title>どこまでがギャンブルか――『Balatro』の年齢区分と、オンラインカジノの摘発から考える</title>
-      <link>https://umichang.github.io/blog/where-does-gambling-begin-balatro-online-casino.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/where-does-gambling-begin-balatro-online-casino.html</guid>
-      <description>『Balatro』の年齢区分と配信停止、日本のオンラインカジノ対策を手がかりに、法律・年齢区分の審査・ストアがギャンブル表現に引く線を比べる。</description>
-      <pubDate>Tue, 01 Dec 2026 10:37:29 -0000</pubDate>
     </item>
   </channel>
 </rss>

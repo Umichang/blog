@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [審査待ちで、発売日はどうずれるのか――Steamの審査遅延とNextフェス中止から考えるリリース日程](steam-review-backlog-next-fest-release-schedule.md) 🟡
 - [『GTA6』流出ビルドはなぜPCへ向かったのか――無断移植に開発・販売側とAI提供側ができること](gta6-leaked-build-unofficial-pc-port-countermeasures.md) 🟡
 - [眠りをゲームにする――『Pokémon Sleep』と『ドラゴンクエストウォーク』に見る、睡眠と健康データの設計](sleep-as-game-pokemon-sleep-dq-walk-health-data.md) 🟡
 - [2日目：ファミコンのカセットは、息を吹きかけると直る？](2026adv/day02-famicom-blowing-cartridges.md) 🟢
 - [テレポするとギルが減るのはなぜか――FF14に学ぶ、ゲーム内経済の蛇口と排水口](why-teleport-costs-gil-ffxiv-economy-basics.md) 🟢
-- [どこまでがギャンブルか――『Balatro』の年齢区分と、オンラインカジノの摘発から考える](where-does-gambling-begin-balatro-online-casino.md) 🟡
 
 <!-- recent-articles:end -->
 
@@ -509,6 +509,7 @@
 - [AI需要による半導体価格高騰がコンソールゲーム業界に与える影響](ai-demand-semiconductor-price-surge-console-industry-impact.md) 🟡
 - [フアン氏が去ったNVIDIAと、ゲームの行方——GeForceの会社がAIの会社になったあとで](nvidia-ceo-transition-2026-gaming-impact.md) 🟡
 - [GTA6再延期はなぜ海外を揺らし、日本では温度差が見えるのか――メガタイトルの「重力圏」と発売時期の設計](gta6-delay-japan-overseas-perception-gap.md) 🟢
+- [審査待ちで、発売日はどうずれるのか――Steamの審査遅延とNextフェス中止から考えるリリース日程](steam-review-backlog-next-fest-release-schedule.md) 🟡
 - [体験版戦略の功罪——コンソールゲームとSteam早期アクセスから考える](game-demo-strategy-console-vs-early-access.md) 🟢
 - [「その国のスポーツ人気」だけでスポーツゲームの売上は語れるか](sports-game-localization-national-popularity-myth.md) 🟡
 - [アタリショックとは何だったのか——1983年の北米ゲーム市場の崩壊と、任天堂の答え](atari-shock-market-structure-history.md) 🟢
