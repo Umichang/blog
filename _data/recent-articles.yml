@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day04-slack-flickr-started-as-games.md
+  published_at: '2026-12-03T22:20:25Z'
 - path: 2026adv/day03-discord-started-as-game-studio.md
   published_at: '2026-12-03T02:18:12Z'
 - path: gta6-leaked-build-unofficial-pc-port-countermeasures.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-02T03:42:53Z'
 - path: 2026adv/day02-famicom-blowing-cartridges.md
   published_at: '2026-12-01T16:41:17Z'
-- path: why-teleport-costs-gil-ffxiv-economy-basics.md
-  published_at: '2026-12-01T15:17:37Z'

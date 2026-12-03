@@ -29,7 +29,7 @@
 
 | 日 | 月 | 火 | 水 | 木 | 金 | 土 |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-|  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.html "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | [2](2026adv/day02-famicom-blowing-cartridges.html "2日目：ファミコンのカセットは、息を吹きかけると直る？") | [3](2026adv/day03-discord-started-as-game-studio.html "3日目：Discordは、ゲームを作る会社から始まった") | 4 | 5 |
+|  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.html "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | [2](2026adv/day02-famicom-blowing-cartridges.html "2日目：ファミコンのカセットは、息を吹きかけると直る？") | [3](2026adv/day03-discord-started-as-game-studio.html "3日目：Discordは、ゲームを作る会社から始まった") | [4](2026adv/day04-slack-flickr-started-as-games.html "4日目：SlackもFlickrも、ゲームを作る途中で生まれた") | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
 | 20 | 21 | 22 | 23 | 24 | 25 |  |
@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [4日目：SlackもFlickrも、ゲームを作る途中で生まれた](2026adv/day04-slack-flickr-started-as-games.md) 🟢
 - [3日目：Discordは、ゲームを作る会社から始まった](2026adv/day03-discord-started-as-game-studio.md) 🟢
 - [『GTA6』流出ビルドはなぜPCへ向かったのか――無断移植に開発・販売側とAI提供側ができること](gta6-leaked-build-unofficial-pc-port-countermeasures.md) 🟡
 - [眠りをゲームにする――『Pokémon Sleep』と『ドラゴンクエストウォーク』に見る、睡眠と健康データの設計](sleep-as-game-pokemon-sleep-dq-walk-health-data.md) 🟡
 - [2日目：ファミコンのカセットは、息を吹きかけると直る？](2026adv/day02-famicom-blowing-cartridges.md) 🟢
-- [テレポするとギルが減るのはなぜか――FF14に学ぶ、ゲーム内経済の蛇口と排水口](why-teleport-costs-gil-ffxiv-economy-basics.md) 🟢
 
 <!-- recent-articles:end -->
 
