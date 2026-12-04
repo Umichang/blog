@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [%とポイントを使い分け、倍率の重ね方を仕様書に書く――ゲームプランナーが知っておくべき数学②](game-math-02-additive-vs-multiplicative.md) 🟢
 - [何発で倒せるか、端数が決める一発の差――ゲームプランナーが知っておくべき数学①](game-math-01-hits-to-defeat-rounding.md) 🟢
 - [審査待ちで、発売日はどうずれるのか――Steamの審査遅延とNextフェス中止から考えるリリース日程](steam-review-backlog-next-fest-release-schedule.md) 🟡
 - [4日目：SlackもFlickrも、ゲームを作る途中で生まれた](2026adv/day04-slack-flickr-started-as-games.md) 🟢
 - [3日目：Discordは、ゲームを作る会社から始まった](2026adv/day03-discord-started-as-game-studio.md) 🟢
-- [『GTA6』流出ビルドはなぜPCへ向かったのか――無断移植に開発・販売側とAI提供側ができること](gta6-leaked-build-unofficial-pc-port-countermeasures.md) 🟡
 
 <!-- recent-articles:end -->
 
@@ -398,6 +398,7 @@
 #### 🧮 ゲームプランナーが知っておくべき数学
 
 - 第1回：[何発で倒せるか、端数が決める一発の差――ゲームプランナーが知っておくべき数学①](game-math-01-hits-to-defeat-rounding.md) 🟢
+- 第2回：[%とポイントを使い分け、倍率の重ね方を仕様書に書く――ゲームプランナーが知っておくべき数学②](game-math-02-additive-vs-multiplicative.md) 🟢
 
 ### 🧪 品質保証・デバッグ・リリース
 

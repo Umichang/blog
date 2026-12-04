@@ -1,0 +1,322 @@
+<!doctype html>
+<!-- 対応する記事: game-math-02-additive-vs-multiplicative.md
+この文書は、Perplexity、Claude、ChatGPT の3つのAIの支援を受けて著述されたものです。MIT License にて提供されています。 -->
+<html lang="ja" data-theme="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>効果の重ね掛けと割合の計算機</title>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 1rem/1.55 var(--font-body); color: var(--color-text); background: var(--color-bg); }
+  main { max-width: 54rem; margin-inline: auto; padding: 1rem; display: grid; gap: 1rem; }
+  section { min-width: 0; padding: 1rem; background: var(--color-surface); border: 1px solid var(--color-divider); }
+  h1, h2, h3, p, dl, figure { margin: 0; }
+  h1 { font-size: 1.45rem; }
+  h2 { font-size: 1.2rem; }
+  h3 { font-size: 1rem; }
+  section > * + *, figure > * + * { margin-top: .65rem; }
+  label { display: block; }
+  input, select, button {
+    max-width: 100%; min-height: 2.75rem; font: inherit; color: inherit;
+    background: var(--color-bg); border: 1px solid var(--color-divider); padding: .3rem .4rem;
+  }
+  input { width: 9rem; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .6; cursor: default; }
+  :focus-visible { outline: 2px solid var(--color-accent-700); outline-offset: 2px; }
+  .effect { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) auto; gap: .45rem; align-items: end; }
+  .effect + .effect { margin-top: .5rem; }
+  .effect input, .effect select { width: 100%; }
+  .pair { display: flex; flex-wrap: wrap; gap: .75rem; }
+  dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .5rem; }
+  dl div { padding: .4rem .6rem; background: var(--color-bg); }
+  dd { margin: 0; font-weight: bold; overflow-wrap: anywhere; }
+  code { overflow-wrap: anywhere; }
+  svg { display: block; width: 100%; max-width: 35rem; height: auto; }
+  svg text { fill: var(--color-text); font-size: 13px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .9rem; }
+  .legend span::before { content: ""; display: inline-block; width: 1.5rem; margin-right: .35rem; vertical-align: middle; border-top: 3px solid var(--color-accent-700); }
+  .legend span:first-child::before { border-top: 3px dashed var(--color-text); }
+  .note { font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>効果の重ね掛けと割合の計算機</h1>
+  <section aria-labelledby="stack-heading">
+    <h2 id="stack-heading">重ね掛け</h2>
+    <p>効果を%で入力する。軽減はマイナスで入力できる。</p>
+    <label for="base">基本値</label>
+    <input id="base" type="number" min="0" step="any" value="100" required>
+    <div id="effects"></div>
+    <button type="button" id="add-effect">効果を追加（最大8行）</button>
+    <p class="note">加算枠は合計に1を足して倍率にする。倍率が負になる効果の組み合わせは入力を見直す。倍率の上限やゲーム内の丸めは適用しない。</p>
+    <div role="status">
+      <p id="stack-error" hidden></p>
+      <dl>
+        <div><dt>最終値</dt><dd id="final-value"></dd></div>
+        <div><dt>全体の倍率</dt><dd id="total-factor"></dd></div>
+        <div><dt>加算枠の合計</dt><dd id="sum"></dd></div>
+        <div><dt>乗算枠の積</dt><dd id="product"></dd></div>
+      </dl>
+      <h3>次の+20%を入れたときの伸び</h3>
+      <dl>
+        <div><dt>加算の枠に追加</dt><dd id="next-add"></dd></div>
+        <div><dt>乗算の枠に追加</dt><dd id="next-multiply"></dd></div>
+      </dl>
+    </div>
+    <p class="note">ExcelではA2に基本値、B2:B9に加算、C2:C9に乗算の効果を百分率で入力する。各枠の空きセルは空欄か0%にする。乗算側は配列計算。</p>
+    <p><code>=A2*(1+SUM(B2:B9))*PRODUCT(1+C2:C9)</code></p>
+    <figure>
+      <h3>同じ+20%を1〜10個重ねたとき</h3>
+      <div class="legend" aria-hidden="true"><span>加算</span><span>乗算</span></div>
+      <svg id="chart" viewBox="0 0 340 205" role="img" aria-labelledby="chart-title chart-description">
+        <title id="chart-title">効果の個数と倍率</title>
+        <desc id="chart-description">1個では両方1.2倍。2個では加算1.4倍、乗算1.44倍。10個では加算3倍、乗算約6.19倍。</desc>
+      </svg>
+      <figcaption class="note">10個では加算が3倍、乗算が約6.19倍。Excelでは個数をD2に入れ、加算は <code>=1+20%*D2</code>、乗算は <code>=(1+20%)^D2</code>。</figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="points-heading">
+    <h2 id="points-heading">%とポイントの変換</h2>
+    <div class="pair">
+      <div><label for="before">変更前（%）</label><input id="before" type="number" min="0" max="100" step="any" value="2" required></div>
+      <div><label for="after">変更後（%）</label><input id="after" type="number" min="0" max="100" step="any" value="3" required></div>
+    </div>
+    <dl role="status">
+      <div><dt>差</dt><dd id="point-difference"></dd></div>
+      <div><dt>変化率</dt><dd id="relative-change"></dd></div>
+    </dl>
+    <p class="note">ExcelでA2に変更前、B2に変更後を百分率で入力する。差（ポイント）は <code>=(B2-A2)*100</code>、変化率は <code>=IF(A2=0,"算出不可",B2/A2-1)</code>（結果を%表示）。</p>
+  </section>
+
+  <section aria-labelledby="recovery-heading">
+    <h2 id="recovery-heading">増減の往復</h2>
+    <label for="reduction">減らす割合（%）</label>
+    <input id="reduction" type="number" min="0" max="100" step="any" value="50" required>
+    <dl role="status">
+      <div><dt>元に戻すための増加率</dt><dd id="recovery-rate"></dd></div>
+      <div><dt>同じ割合を増やした後</dt><dd id="same-rate"></dd></div>
+    </dl>
+    <p class="note">ExcelでA2に減らす割合を百分率で入力する。元に戻す増加率は <code>=IF(A2=100%,"復元不可",A2/(1-A2))</code>、同じ割合を増やした後は <code>=(1-A2)*(1+A2)</code>（結果を%表示）。</p>
+  </section>
+</main>
+
+<template id="effect-template">
+  <div class="effect">
+    <div><label class="rate-label"></label><input class="rate" type="number" min="-100" step="any" required></div>
+    <div>
+      <label class="bucket-label"></label>
+      <select class="bucket">
+        <option value="add">加算の枠</option>
+        <option value="multiply">乗算の枠</option>
+      </select>
+    </div>
+    <button type="button" class="remove">削除</button>
+  </div>
+</template>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  function updateTheme() {
+    let preference;
+    try {
+      preference = localStorage.getItem('theme-preference');
+    } catch {
+      preference = 'system';
+    }
+    root.dataset.theme = ['light', 'dark'].includes(preference) ? preference : 'system';
+  }
+  updateTheme();
+  window.addEventListener('storage', event => {
+    if (event.key === 'theme-preference' || event.key === null) updateTheme();
+  });
+
+  const get = id => document.getElementById(id);
+  const set = (id, value) => { get(id).textContent = value; };
+  const format = new Intl.NumberFormat('ja-JP', { maximumFractionDigits: 4 });
+  const signedFormat = new Intl.NumberFormat('ja-JP', { maximumFractionDigits: 4, signDisplay: 'exceptZero' });
+  const effects = get('effects');
+  const addButton = get('add-effect');
+  const nextRate = 20;
+  let effectId = 0;
+
+  function read(input) {
+    return input.validity.valid ? input.valueAsNumber : NaN;
+  }
+
+  function showStackError(message) {
+    get('stack-error').hidden = !message;
+    set('stack-error', message);
+    if (message) {
+      for (const id of ['final-value', 'total-factor', 'sum', 'product', 'next-add', 'next-multiply']) {
+        set(id, '—');
+      }
+    }
+  }
+
+  function updateStack() {
+    const base = read(get('base'));
+    let sum = 0;
+    let product = 1;
+    for (const row of effects.children) {
+      const rate = read(row.querySelector('.rate'));
+      if (row.querySelector('.bucket').value === 'add') {
+        sum += rate;
+      } else {
+        product *= 1 + rate / 100;
+      }
+    }
+    const addFactor = 1 + sum / 100;
+    const totalFactor = addFactor * product;
+    const finalValue = base * totalFactor;
+    if (![base, sum, product].every(value => !Number.isNaN(value))) {
+      showStackError('基本値は0以上、各効果は−100%以上の数値を入力する。');
+      return;
+    }
+    if (addFactor < 0) {
+      showStackError('加算枠の合計が−100%を下回っている。');
+      return;
+    }
+    if (!Number.isFinite(finalValue)) {
+      showStackError('計算できる範囲を超えている。');
+      return;
+    }
+    showStackError('');
+    set('final-value', format.format(finalValue));
+    set('total-factor', format.format(totalFactor) + '倍');
+    set('sum', signedFormat.format(sum) + '%');
+    set('product', format.format(product) + '倍');
+    set('next-add', finalValue === 0 ? '最終値が0のため算出不可' : signedFormat.format(nextRate / addFactor) + '%');
+    set('next-multiply', finalValue === 0 ? '最終値が0のため算出不可' : '+' + nextRate + '%');
+  }
+
+  function numberRows() {
+    for (const [index, row] of Array.from(effects.children).entries()) {
+      const number = index + 1;
+      row.querySelector('.rate-label').textContent = `効果${number}（%）`;
+      row.querySelector('.bucket-label').textContent = `効果${number}の枠`;
+      row.querySelector('.remove').setAttribute('aria-label', `効果${number}を削除`);
+    }
+    addButton.disabled = effects.children.length >= 8;
+    updateStack();
+  }
+
+  function addEffect(focus = false) {
+    if (effects.children.length >= 8) return;
+    const row = get('effect-template').content.firstElementChild.cloneNode(true);
+    const rate = row.querySelector('.rate');
+    const bucket = row.querySelector('.bucket');
+    effectId += 1;
+    rate.id = `rate-${effectId}`;
+    rate.value = nextRate;
+    bucket.id = `bucket-${effectId}`;
+    row.querySelector('.rate-label').htmlFor = rate.id;
+    row.querySelector('.bucket-label').htmlFor = bucket.id;
+    row.querySelector('.remove').addEventListener('click', () => {
+      const neighbor = row.nextElementSibling || row.previousElementSibling;
+      row.remove();
+      numberRows();
+      (neighbor?.querySelector('.remove') || addButton).focus();
+    });
+    effects.append(row);
+    numberRows();
+    if (focus) rate.focus();
+  }
+
+  function updatePoints() {
+    const before = read(get('before'));
+    const after = read(get('after'));
+    if (!Number.isFinite(before) || !Number.isFinite(after)) {
+      set('point-difference', '0〜100%を入力');
+      set('relative-change', '—');
+      return;
+    }
+    set('point-difference', signedFormat.format(after - before) + 'ポイント');
+    set('relative-change', before === 0 ? '変更前が0%のため算出不可' : signedFormat.format((after - before) / before * 100) + '%');
+  }
+
+  function updateRecovery() {
+    const percent = read(get('reduction'));
+    if (!Number.isFinite(percent)) {
+      set('recovery-rate', '0〜100%を入力');
+      set('same-rate', '—');
+      return;
+    }
+    const remaining = (100 - percent) / 100;
+    set('recovery-rate', percent === 100 ? '残りが0のため復元不可' : signedFormat.format(percent / remaining) + '%');
+    set('same-rate', '元の' + format.format(remaining * (1 + percent / 100) * 100) + '%');
+  }
+
+  function drawChart() {
+    const chart = get('chart');
+    function mark(tag, attributes, caption) {
+      const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
+      for (const [name, value] of Object.entries(attributes)) element.setAttribute(name, value);
+      if (caption !== undefined) element.textContent = caption;
+      chart.append(element);
+    }
+    const x = count => 35 + (count - 1) * 31;
+    const y = factor => 163 - factor * 21;
+    const counts = Array.from({ length: 10 }, (_, index) => index + 1);
+    for (const tick of [0, 1, 2, 3, 4, 5, 6, 7]) {
+      mark('line', { x1: x(1), x2: x(10), y1: y(tick), y2: y(tick), stroke: 'var(--color-divider)' });
+      mark('text', { x: 28, y: y(tick) + 4, 'text-anchor': 'end' }, tick + '倍');
+    }
+    for (const count of counts) {
+      mark('text', { x: x(count), y: 181, 'text-anchor': 'middle' }, count);
+    }
+    mark('text', { x: 175, y: 201, 'text-anchor': 'middle' }, '効果の個数');
+    const rate = nextRate / 100;
+    for (const series of [
+      { factor: count => 1 + rate * count, color: 'var(--color-text)', dash: '5 4' },
+      { factor: count => (1 + rate) ** count, color: 'var(--color-accent-700)', dash: 'none' }
+    ]) {
+      const points = counts.map(count => `${x(count)},${y(series.factor(count))}`);
+      mark('polyline', { points: points.join(' '), fill: 'none', stroke: series.color, 'stroke-width': 2.5, 'stroke-dasharray': series.dash });
+      for (const count of counts) {
+        mark('circle', { cx: x(count), cy: y(series.factor(count)), r: 2.2, fill: series.color });
+      }
+    }
+  }
+
+  function fitEmbedding() {
+    let frame;
+    try {
+      frame = window.frameElement;
+    } catch {
+      return;
+    }
+    if (!frame || typeof ResizeObserver === 'undefined') return;
+    const main = document.querySelector('main');
+    const resize = () => {
+      const contentHeight = Math.ceil(main.getBoundingClientRect().height);
+      // scrollHeightには表示枠の高さも含まれるため、縮むときは先に枠を詰める。
+      if (contentHeight < window.innerHeight) frame.style.height = contentHeight + 'px';
+      const height = root.scrollHeight + 'px';
+      if (frame.style.height !== height) frame.style.height = height;
+    };
+    new ResizeObserver(resize).observe(main);
+    resize();
+  }
+
+  get('base').addEventListener('input', updateStack);
+  effects.addEventListener('input', updateStack);
+  addButton.addEventListener('click', () => addEffect(true));
+  get('before').addEventListener('input', updatePoints);
+  get('after').addEventListener('input', updatePoints);
+  get('reduction').addEventListener('input', updateRecovery);
+  addEffect();
+  addEffect();
+  updatePoints();
+  updateRecovery();
+  drawChart();
+  fitEmbedding();
+})();
+</script>
+</body>
+</html>

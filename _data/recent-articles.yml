@@ -1,5 +1,7 @@
 ---
 articles:
+- path: game-math-02-additive-vs-multiplicative.md
+  published_at: '2026-12-04T08:13:09Z'
 - path: game-math-01-hits-to-defeat-rounding.md
   published_at: '2026-12-04T03:22:06Z'
 - path: steam-review-backlog-next-fest-release-schedule.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-03T22:20:25Z'
 - path: 2026adv/day03-discord-started-as-game-studio.md
   published_at: '2026-12-03T02:18:12Z'
-- path: gta6-leaked-build-unofficial-pc-port-countermeasures.md
-  published_at: '2026-12-02T06:12:51Z'
