@@ -23,6 +23,10 @@ defaults:
       alt: ゲームの企画、プレイヤー体験、運営、データを結ぶ設計図
 # jekyll-sitemap は静的ファイルも対象にするため、検索結果へ出すページ以外を除外する。
 - scope:
+    path: "apps"
+  values:
+    sitemap: false
+- scope:
     path: "image"
   values:
     sitemap: false

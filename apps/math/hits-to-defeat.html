@@ -1,0 +1,424 @@
+<!--
+対応記事: game-math-01-hits-to-defeat-rounding.md
+この文書は、Perplexity、Claude、ChatGPT の3つのAIの支援を受けて著述されたものです。MIT License にて提供されています。
+-->
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>確定数と撃破時間の計算機</title>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--color-bg); color: var(--color-text); font: 1rem/1.5 var(--font-body); }
+    main { max-width: 66rem; margin: auto; padding: clamp(12px, 3vw, 24px); }
+    h1, h2 { line-height: 1.35; margin: 0 0 12px; }
+    h1 { font-size: clamp(1.35rem, 4vw, 1.9rem); }
+    h2 { font-size: 1.15rem; }
+    p { margin: 0 0 12px; }
+    section, form { margin-top: 18px; }
+    .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.75rem), 1fr)); gap: 10px; }
+    .fields + .fields, .fields + div, div + .fields { margin-top: 10px; }
+    label { display: block; min-width: 0; font-size: .9rem; font-weight: bold; }
+    input, select { display: block; width: 100%; margin-top: 4px; min-height: 44px; padding: 6px 8px;
+      font: inherit; color: inherit; background: var(--color-surface); border: 1px solid var(--color-divider); }
+    :focus-visible { outline: 2px solid var(--color-accent-700); outline-offset: 2px; }
+    [hidden] { display: none !important; }
+    .hint, summary { font-size: .87rem; }
+    .hint { margin: 8px 0 0; }
+    #error { color: var(--color-accent-700); }
+    dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: 8px; margin: 0; }
+    dl div { padding: 10px; background: var(--color-surface); border-top: 2px solid var(--color-accent); }
+    dt { font-size: .85rem; }
+    dd { margin: 3px 0 0; font-size: 1.23rem; font-weight: bold; overflow-wrap: anywhere; }
+    details { margin-top: 8px; }
+    summary { cursor: pointer; padding: 6px 0; }
+    code { font-size: .85rem; overflow-wrap: anywhere; }
+    ul { padding-inline-start: 1.25rem; }
+    figure { margin: 0; }
+    svg { display: block; width: 100%; max-width: 600px; background: var(--color-surface); }
+    svg text { fill: var(--color-text); font: 10.5px var(--font-body); }
+    .gridline { stroke: var(--color-divider); }
+    .stairs { fill: none; stroke: var(--color-accent-700); stroke-width: 2; }
+    .point { fill: var(--color-text); }
+    table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+    th, td { padding: 5px 6px; border-bottom: 1px solid var(--color-divider); text-align: left; overflow-wrap: anywhere; }
+    th { background: var(--color-surface); }
+    .formula-label { display: none; }
+    th[scope="row"] { overflow-wrap: normal; }
+    @media (width < 480px) {
+      table, thead, tbody { display: block; }
+      tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      thead th:last-child { display: none; }
+      tbody td:last-child { grid-column: 1 / -1; }
+      .formula-label { display: block; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>確定数と撃破時間の計算機</h1>
+  <form id="settings">
+    <div class="fields">
+      <label for="hp">敵のHP<input id="hp" type="number" required min="1" max="100000" value="1000"></label>
+      <label for="interval">攻撃間隔（秒）<input id="interval" type="number" required min="0" max="60" step="0.001" value="0.5"></label>
+      <label for="mode">ダメージの決め方
+        <select id="mode">
+          <option value="direct">直接入力</option>
+          <option value="scaled">攻撃力 × 倍率2段</option>
+        </select>
+      </label>
+    </div>
+    <div id="direct" class="fields">
+      <label for="damage">1発のダメージ<input id="damage" type="number" required min="0" max="100000" value="111"></label>
+    </div>
+    <div id="scaled" hidden>
+      <div class="fields">
+        <label for="power">攻撃力<input id="power" type="number" required min="0" max="100000" value="15"></label>
+        <label for="first">倍率1<input id="first" type="number" required min="0" max="10" step="0.001" value="0.9"></label>
+        <label for="second">倍率2<input id="second" type="number" required min="0" max="10" step="0.001" value="1.5"></label>
+      </div>
+      <div class="fields">
+        <label for="timing">丸める時点
+          <select id="timing">
+            <option value="each">倍率を掛けるたび</option>
+            <option value="final">最後にまとめて</option>
+          </select>
+        </label>
+        <label for="rounding">整数への丸め方
+          <select id="rounding">
+            <option value="down">切り捨て</option>
+            <option value="up">切り上げ</option>
+            <option value="nearest">四捨五入（.5は0から遠くへ）</option>
+            <option value="even">偶数丸め</option>
+          </select>
+        </label>
+      </div>
+      <p class="hint">本文の例：HP100、攻撃力15、倍率0.9と1.5</p>
+    </div>
+    <p class="hint">初弾は0秒。HP・ダメージ・攻撃力は整数、倍率と攻撃間隔は小数第3位まで。</p>
+    <p id="error" role="status" hidden></p>
+  </form>
+
+  <div id="results">
+    <section aria-labelledby="result-heading">
+      <h2 id="result-heading">計算結果</h2>
+      <dl aria-live="polite" aria-atomic="true">
+        <div><dt>1発のダメージ</dt><dd id="final-damage"></dd></div>
+        <div><dt>確定数</dt><dd id="hits"></dd></div>
+        <div><dt>撃破時間</dt><dd id="time"></dd></div>
+        <div><dt>オーバーキル</dt><dd id="overkill"></dd></div>
+        <div><dt>次の境目まで（1発のダメージ）</dt><dd id="gap"></dd></div>
+      </dl>
+      <details>
+        <summary>計算結果に対応するExcelの式</summary>
+        <ul id="formulas"></ul>
+      </details>
+    </section>
+
+    <section aria-labelledby="chart-heading">
+      <h2 id="chart-heading">確定数の階段</h2>
+      <figure>
+        <svg id="chart" viewBox="0 0 360 158" role="img" aria-labelledby="chart-title chart-desc">
+          <title id="chart-title">攻撃力と確定数の階段グラフ</title>
+          <desc id="chart-desc"></desc>
+          <g id="plot" aria-hidden="true"></g>
+        </svg>
+        <figcaption class="hint" id="chart-caption"></figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading">丸め方を比べる</h2>
+      <p id="comparison-note" class="hint"></p>
+      <table role="table">
+        <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">丸め方</th><th scope="col" role="columnheader" id="comparison-input"></th><th scope="col" role="columnheader">Excelでの式</th></tr></thead>
+        <tbody id="comparison" role="rowgroup"></tbody>
+      </table>
+    </section>
+  </div>
+</main>
+<script>
+  const byId = id => document.getElementById(id);
+  const settings = byId('settings');
+  const format = new Intl.NumberFormat('ja-JP', { maximumFractionDigits: 6 });
+  const number = id => byId(id).valueAsNumber;
+
+  function updateTheme() {
+    let preference;
+    try {
+      preference = localStorage.getItem('theme-preference');
+    } catch {
+      preference = 'system';
+    }
+    document.documentElement.dataset.theme = ['light', 'dark'].includes(preference) ? preference : 'system';
+  }
+
+  updateTheme();
+  window.addEventListener('storage', event => {
+    if (event.key === 'theme-preference' || event.key === null) updateTheme();
+  });
+
+  function fitEmbedding() {
+    let frame;
+    try {
+      frame = window.frameElement;
+    } catch {
+      return;
+    }
+    if (!frame || typeof ResizeObserver === 'undefined') return;
+
+    const root = document.documentElement;
+    const content = document.querySelector('main');
+    const resize = () => {
+      const contentHeight = Math.ceil(content.getBoundingClientRect().height);
+      // scrollHeightにはビューポートの高さも含まれるため、縮むときは先に枠を詰める。
+      if (contentHeight < window.innerHeight) frame.style.height = `${contentHeight}px`;
+      const height = `${root.scrollHeight}px`;
+      if (frame.style.height !== height) frame.style.height = height;
+    };
+    // mainを監視すると、枠を縮める前でも詳細欄などによる高さの減少を検知できる。
+    new ResizeObserver(resize).observe(content);
+    resize();
+  }
+
+  function roundEven(value) {
+    const lower = Math.floor(value);
+    return value - lower === 0.5 ? lower + Math.abs(lower % 2) : Math.round(value);
+  }
+
+  const rounding = {
+    down: { apply: Math.trunc, excel: value => `ROUNDDOWN(${value},0)` },
+    up: { apply: Math.ceil, excel: value => `ROUNDUP(${value},0)` },
+    nearest: { apply: Math.round, excel: value => `ROUND(${value},0)` },
+    even: {
+      apply: roundEven,
+      excel: value => `LET(v,${value},IF(MOD(v,1)=0.5,2*ROUND(v/2,0),ROUND(v,0)))`
+    }
+  };
+
+  // 倍率を千分率の整数で持ち、丸める直前まで乗算で生じる誤差を避ける。
+  function damageStages(power, first, second, each, round) {
+    if (each) {
+      const stage = power * first / 1000;
+      const final = round(stage) * second / 1000;
+      return [stage, final];
+    }
+    return [power * first * second / 1000000];
+  }
+
+  function defeat(hp, damage, interval) {
+    if (damage === 0) return null;
+    const hits = Math.ceil(hp / damage);
+    return {
+      hits,
+      time: (hits - 1) * interval,
+      overkill: hits * damage - hp,
+      gap: hits > 1 ? Math.ceil(hp / (hits - 1)) - damage : null
+    };
+  }
+
+  function svgElement(name, attributes, label = '') {
+    const element = document.createElementNS('http://www.w3.org/2000/svg', name);
+    for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+    if (label) element.textContent = label;
+    return element;
+  }
+
+  function drawChart(power, damageAt, hp, scaled) {
+    let start = Math.max(1, Math.floor(power / 2));
+    let end = Math.ceil(power * 1.5);
+    if (end - start < 4) {
+      start = 1;
+      end = 5;
+    }
+    const hitsAt = attack => {
+      const damage = damageAt(attack);
+      return damage > 0 ? Math.ceil(hp / damage) : Infinity;
+    };
+    const low = hitsAt(end);
+    const steps = [];
+    if (Number.isFinite(low)) {
+      // 同じ発数が続く区間を二分探索で飛ばし、段差の位置を整数単位で求める。
+      let attack = start;
+      while (attack <= end) {
+        const hits = hitsAt(attack);
+        if (Number.isFinite(hits)) steps.push([attack, hits]);
+        if (hits === low) break;
+        let left = attack + 1;
+        let right = end;
+        while (left < right) {
+          const middle = Math.floor((left + right) / 2);
+          if (hitsAt(middle) === hits) left = middle + 1;
+          else right = middle;
+        }
+        attack = left;
+      }
+    }
+    const high = steps.length ? steps[0][1] : low;
+    const x = value => 57 + (value - start) * 282 / (end - start);
+    const y = value => high === low ? 76 : 122 - (value - low) * 92 / (high - low);
+    const axis = scaled ? '攻撃力' : '1発のダメージ（攻撃力）';
+    const plot = byId('plot');
+    plot.replaceChildren(
+      svgElement('text', { x: 8, y: 16 }, '確定数（発）'),
+      svgElement('path', { d: 'M57 24V122H339', class: 'gridline', fill: 'none' }),
+      svgElement('text', { x: 198, y: 154, 'text-anchor': 'middle' }, axis)
+    );
+    for (const value of [start, Math.floor((start + end) / 2), end]) {
+      plot.append(svgElement('text', { x: x(value), y: 137, 'text-anchor': 'middle' }, format.format(value)));
+    }
+
+    if (steps.length === 0) {
+      plot.append(svgElement('text', { x: 198, y: 76, 'text-anchor': 'middle' }, 'この範囲では撃破できない'));
+    } else {
+      const ticks = new Set([low, Math.round((low + high) / 2), high]);
+      for (const value of ticks) {
+        plot.append(
+          svgElement('line', { x1: 57, y1: y(value), x2: 339, y2: y(value), class: 'gridline' }),
+          svgElement('text', { x: 52, y: y(value) + 4, 'text-anchor': 'end' }, format.format(value))
+        );
+      }
+      const [firstAttack, firstHits] = steps[0];
+      let path = `M${x(firstAttack)},${y(firstHits)}`;
+      for (const [attack, hits] of steps.slice(1)) {
+        path += `H${x(attack)}V${y(hits)}`;
+      }
+      plot.append(svgElement('path', { d: path + `H${x(end)}`, class: 'stairs' }));
+      if (firstAttack === end) {
+        plot.append(svgElement('circle', { cx: x(end), cy: y(low), r: 2, class: 'point' }));
+      }
+      const current = hitsAt(power);
+      if (power >= start && Number.isFinite(current)) {
+        plot.append(svgElement('circle', { cx: x(power), cy: y(current), r: 4, class: 'point' }));
+      }
+    }
+
+    const caption = `${axis} ${format.format(start)}〜${format.format(end)}。点は現在値、線の空白は撃破不可。`;
+    byId('chart-caption').textContent = caption;
+    byId('chart-desc').textContent = caption + (steps.length
+      ? `この範囲で撃破できる場合の確定数は${format.format(low)}〜${format.format(high)}発。`
+      : 'この範囲では撃破できない。');
+  }
+
+  function showFormulas(damageFormula, hp, damage, interval, result) {
+    const formulas = [['1発のダメージ', damageFormula]];
+    if (result) {
+      const hits = `ROUNDUP(${hp}/${damage},0)`;
+      formulas.push(
+        ['確定数', hits],
+        ['撃破時間（秒）', `(${hits}-1)*${interval}`],
+        ['オーバーキル', `${hits}*${damage}-${hp}`]
+      );
+      if (result.gap !== null) {
+        formulas.push(['次の境目まで（1発のダメージ）', `ROUNDUP(${hp}/(${hits}-1),0)-${damage}`]);
+      }
+    }
+    byId('formulas').replaceChildren(...formulas.map(([label, formula]) => {
+      const item = document.createElement('li');
+      const code = document.createElement('code');
+      code.textContent = `=${formula}`;
+      item.append(label + ' ', code);
+      return item;
+    }));
+  }
+
+  function showComparison(stages, each, scaled) {
+    byId('comparison-input').textContent = stages.map(value => format.format(value)).join(' → ');
+    byId('comparison-note').textContent = each
+      ? '第1段と第2段の丸め直前の値を、列の左と右に示す。各方式は表示された値を個別に丸める。'
+      : scaled ? '倍率をすべて掛けた値を整数に丸める。' : '直接入力では整数を比較する。倍率2段に切り替えると端数を試せる。';
+    byId('comparison-note').textContent += ' Unityは入力を単精度（float）に変換してから丸める。';
+    const rows = [
+      ['Excel ROUND', Math.round, rounding.nearest.excel],
+      ['Unity Mathf.Round', roundEven, rounding.even.excel, Math.fround],
+      ['JavaScript Math.round', Math.round, value => `INT(${value}+0.5)`],
+      ['切り捨て', Math.trunc, rounding.down.excel]
+    ];
+    byId('comparison').replaceChildren(...rows.map(([label, round, formula, prepare = value => value]) => {
+      const row = document.createElement('tr');
+      row.setAttribute('role', 'row');
+      const name = document.createElement('th');
+      name.setAttribute('role', 'rowheader');
+      name.scope = 'row';
+      name.textContent = label;
+      const values = document.createElement('td');
+      values.textContent = stages.map(value => format.format(round(prepare(value)))).join(' → ');
+      values.setAttribute('role', 'cell');
+      const excel = document.createElement('td');
+      excel.setAttribute('role', 'cell');
+      const formulaLabel = document.createElement('span');
+      formulaLabel.className = 'formula-label';
+      formulaLabel.textContent = 'Excelでの式';
+      excel.append(formulaLabel);
+      for (const [index, value] of stages.entries()) {
+        if (index > 0) excel.append(document.createElement('br'));
+        const code = document.createElement('code');
+        // Unityの比較式には、floatへ変換した後の値を渡す。
+        const input = prepare(value);
+        code.textContent = `=${formula(input)}`;
+        excel.append(code);
+      }
+      row.append(name, values, excel);
+      return row;
+    }));
+  }
+
+  function render() {
+    const scaled = byId('mode').value === 'scaled';
+    byId('direct').hidden = scaled;
+    byId('scaled').hidden = !scaled;
+    byId('damage').disabled = scaled;
+    for (const input of byId('scaled').querySelectorAll('input, select')) input.disabled = !scaled;
+    const invalid = [...settings.elements].find(input => input.willValidate && !input.validity.valid);
+    byId('results').hidden = Boolean(invalid);
+    byId('error').hidden = !invalid;
+    if (invalid) {
+      byId('error').textContent = invalid.labels[0].textContent.trim() + 'の入力を確認してください。' + invalid.validationMessage;
+      return;
+    }
+
+    const hp = number('hp');
+    const interval = number('interval');
+    const power = number(scaled ? 'power' : 'damage');
+    const each = scaled && byId('timing').value === 'each';
+    const round = rounding[byId('rounding').value];
+    const first = Math.round(number('first') * 1000);
+    const second = Math.round(number('second') * 1000);
+    const stagesAt = value => scaled ? damageStages(value, first, second, each, round.apply) : [value];
+    const damageAt = value => scaled ? round.apply(stagesAt(value).at(-1)) : value;
+    const damage = damageAt(power);
+    const result = defeat(hp, damage, interval);
+    byId('final-damage').textContent = format.format(damage);
+    byId('hits').textContent = result ? format.format(result.hits) + '発' : '撃破できない';
+    byId('time').textContent = result ? format.format(result.time) + '秒' : '—';
+    byId('overkill').textContent = result ? format.format(result.overkill) : '—';
+    byId('gap').textContent = !result ? 'まず1ダメージ必要' : result.gap === null
+      ? '1発で撃破' : 'あと' + format.format(result.gap) + 'ダメージ';
+
+    let damageFormula = String(damage);
+    if (scaled) {
+      const firstProduct = `${power}*${byId('first').value}`;
+      const intermediate = each ? round.excel(firstProduct) : firstProduct;
+      damageFormula = round.excel(`${intermediate}*${byId('second').value}`);
+    }
+    showFormulas(damageFormula, hp, damage, interval, result);
+    drawChart(power, damageAt, hp, scaled);
+    showComparison(stagesAt(power), each, scaled);
+  }
+
+  let hpEdited = false;
+  settings.addEventListener('input', event => {
+    if (event.target === byId('hp')) hpEdited = true;
+    if (event.target === byId('mode') && !hpEdited) {
+      byId('hp').value = byId('mode').value === 'scaled' ? '100' : '1000';
+    }
+    render();
+  });
+  settings.addEventListener('submit', event => event.preventDefault());
+  render();
+  fitEmbedding();
+</script>
+</body>
+</html>
