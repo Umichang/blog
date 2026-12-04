@@ -47,7 +47,7 @@ difficulty: green
     src="apps/math/stacking-modifiers.html"
     title="効果の重ね掛けと割合の計算機"
     loading="lazy"
-    height="1850"
+    height="2050"
     style="display: block; width: 100%; border: 0;">
   </iframe>
 </div>

@@ -69,14 +69,20 @@
     </div>
     <p class="note">ExcelではA2に基本値、B2:B9に加算、C2:C9に乗算の効果を百分率で入力する。各枠の空きセルは空欄か0%にする。乗算側は配列計算。</p>
     <p><code>=A2*(1+SUM(B2:B9))*PRODUCT(1+C2:C9)</code></p>
+  </section>
+
+  <section aria-labelledby="growth-heading">
+    <h2 id="growth-heading">同じ効果を1〜10個重ねたとき</h2>
+    <p class="note">この図は上の「重ね掛け」の入力とは連動しない。1つの効果の大きさを決め、同じ効果を加算で重ねた場合と乗算で重ねた場合の倍率の開き方を比べる。</p>
+    <label for="chart-rate">1つの効果（%）</label>
+    <input id="chart-rate" type="number" min="1" max="50" step="any" value="20" required>
     <figure>
-      <h3>同じ+20%を1〜10個重ねたとき</h3>
       <div class="legend" aria-hidden="true"><span>加算</span><span>乗算</span></div>
       <svg id="chart" viewBox="0 0 340 205" role="img" aria-labelledby="chart-title chart-description">
         <title id="chart-title">効果の個数と倍率</title>
-        <desc id="chart-description">1個では両方1.2倍。2個では加算1.4倍、乗算1.44倍。10個では加算3倍、乗算約6.19倍。</desc>
+        <desc id="chart-description"></desc>
       </svg>
-      <figcaption class="note">10個では加算が3倍、乗算が約6.19倍。Excelでは個数をD2に入れ、加算は <code>=1+20%*D2</code>、乗算は <code>=(1+20%)^D2</code>。</figcaption>
+      <figcaption class="note" id="chart-caption"></figcaption>
     </figure>
   </section>
 
@@ -254,16 +260,31 @@
 
   function drawChart() {
     const chart = get('chart');
+    const percent = read(get('chart-rate'));
+    for (const node of Array.from(chart.children)) {
+      if (node.tagName !== 'title' && node.tagName !== 'desc') node.remove();
+    }
+    if (!Number.isFinite(percent)) {
+      set('chart-caption', '1つの効果は1〜50%で入力する。');
+      set('chart-description', '入力が範囲外のため図を描いていない。');
+      return;
+    }
     function mark(tag, attributes, caption) {
       const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
       for (const [name, value] of Object.entries(attributes)) element.setAttribute(name, value);
       if (caption !== undefined) element.textContent = caption;
       chart.append(element);
     }
-    const x = count => 35 + (count - 1) * 31;
-    const y = factor => 163 - factor * 21;
+    const rate = percent / 100;
     const counts = Array.from({ length: 10 }, (_, index) => index + 1);
-    for (const tick of [0, 1, 2, 3, 4, 5, 6, 7]) {
+    const additive = count => 1 + rate * count;
+    const multiplicative = count => (1 + rate) ** count;
+    const top = multiplicative(10);
+    const step = [1, 2, 5, 10, 20, 50].find(value => top / value <= 7) || 100;
+    const maxTick = Math.ceil(top / step) * step;
+    const x = count => 35 + (count - 1) * 31;
+    const y = factor => 163 - factor * 147 / maxTick;
+    for (let tick = 0; tick <= maxTick; tick += step) {
       mark('line', { x1: x(1), x2: x(10), y1: y(tick), y2: y(tick), stroke: 'var(--color-divider)' });
       mark('text', { x: 28, y: y(tick) + 4, 'text-anchor': 'end' }, tick + '倍');
     }
@@ -271,10 +292,9 @@
       mark('text', { x: x(count), y: 181, 'text-anchor': 'middle' }, count);
     }
     mark('text', { x: 175, y: 201, 'text-anchor': 'middle' }, '効果の個数');
-    const rate = nextRate / 100;
     for (const series of [
-      { factor: count => 1 + rate * count, color: 'var(--color-text)', dash: '5 4' },
-      { factor: count => (1 + rate) ** count, color: 'var(--color-accent-700)', dash: 'none' }
+      { factor: additive, color: 'var(--color-text)', dash: '5 4' },
+      { factor: multiplicative, color: 'var(--color-accent-700)', dash: 'none' }
     ]) {
       const points = counts.map(count => `${x(count)},${y(series.factor(count))}`);
       mark('polyline', { points: points.join(' '), fill: 'none', stroke: series.color, 'stroke-width': 2.5, 'stroke-dasharray': series.dash });
@@ -282,6 +302,16 @@
         mark('circle', { cx: x(count), cy: y(series.factor(count)), r: 2.2, fill: series.color });
       }
     }
+    const shown = format.format(percent);
+    const summary = `+${shown}%を2個では加算${format.format(additive(2))}倍、乗算${format.format(multiplicative(2))}倍。10個では加算${format.format(additive(10))}倍、乗算約${format.format(Math.round(multiplicative(10) * 100) / 100)}倍。`;
+    set('chart-description', summary);
+    get('chart-caption').replaceChildren(
+      summary + 'Excelでは個数をD2に入れ、加算は ',
+      Object.assign(document.createElement('code'), { textContent: `=1+${shown}%*D2` }),
+      '、乗算は ',
+      Object.assign(document.createElement('code'), { textContent: `=(1+${shown}%)^D2` }),
+      '。'
+    );
   }
 
   function fitEmbedding() {
@@ -310,6 +340,7 @@
   get('before').addEventListener('input', updatePoints);
   get('after').addEventListener('input', updatePoints);
   get('reduction').addEventListener('input', updateRecovery);
+  get('chart-rate').addEventListener('input', drawChart);
   addEffect();
   addEffect();
   updatePoints();
