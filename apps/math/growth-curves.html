@@ -1,0 +1,414 @@
+<!--
+対応記事: game-math-03-growth-curves-shapes.md
+この文書は、Perplexity、Claude、ChatGPT の3つのAIの支援を受けて著述されたものです。MIT License にて提供されています。
+-->
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>増え方の比べ機</title>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  [hidden] { display: none; }
+  body { margin: 0; background: var(--color-bg); color: var(--color-text); font: 1rem/1.6 var(--font-body); }
+  main { display: grid; gap: 16px; padding: 12px; max-width: 1100px; margin: auto; }
+  section { min-width: 0; padding: clamp(12px, 3vw, 24px); border: 1px solid var(--color-divider); }
+  h1, h2 { font-size: 1.35rem; margin: 0; }
+  h3 { font-size: 1rem; margin: 1rem 0 0; }
+  p { margin: .45rem 0 .8rem; }
+  .controls, .series { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr)); }
+  .series { margin-top: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); }
+  label { display: block; font-size: .875rem; }
+  input, select { display: block; margin: 3px 0 6px; width: 100%; min-height: 42px; padding: 4px 6px; font: inherit; color: inherit; background: var(--color-bg); border: 1px solid var(--color-divider); }
+  :focus-visible { outline: 2px solid var(--color-accent-700); outline-offset: 2px; }
+  fieldset { min-width: 0; margin: 0; padding: 6px 10px; border: 1px solid var(--color-divider); background: var(--color-surface); }
+  legend { font-size: .85rem; font-weight: bold; }
+  .chart { margin-top: 12px; }
+  svg { display: block; width: 100%; height: auto; max-height: 325px; color: var(--color-text); }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .85rem; }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .legend svg { width: 25px; height: 10px; }
+  .table-wrap { overflow-x: auto; margin-top: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: .85rem; font-variant-numeric: tabular-nums; }
+  caption { text-align: left; font-weight: bold; }
+  th, td { border-bottom: 1px solid var(--color-divider); padding: 4px 8px; white-space: nowrap; text-align: right; }
+  thead, tbody tr:nth-child(even) { background: var(--color-surface); }
+  code { overflow-wrap: anywhere; }
+  .note { font-size: .875rem; }
+  .status:empty { display: none; }
+  summary { cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+  <section aria-labelledby="growth-title">
+    <h1 id="growth-title">増え方の比べ機</h1>
+    <p>最大4本の形を比べる。差は前の段を引いた値、比は前の段で割った値。</p>
+    <div class="controls" id="growth-controls">
+      <label>段数（10〜30）<input id="steps" type="number" min="10" max="30" step="1" value="10"></label>
+      <label>集計<select id="aggregation"><option value="single">1回分</option><option value="total">累計</option></select></label>
+      <label>縦軸<select id="axis"><option value="linear">普通</option><option value="log">対数</option></select></label>
+    </div>
+    <div id="series" class="series"></div>
+    <p id="growth-status" class="status note" role="status"></p>
+    <div id="growth-chart" class="chart"></div>
+    <p class="note">表は横にスクロールできる。差と比は丸める前の値で計算する。</p>
+    <div id="growth-table" class="table-wrap" tabindex="0" role="region" aria-label="段ごとの比較表"></div>
+    <h3>Excelの式</h3>
+    <p class="note">A列の2行目から段番号を入れ、1回分の式を各列の2行目から下へコピーする。累計はF〜I列に入れる。</p>
+    <ul id="growth-excel"></ul>
+  </section>
+  <section aria-labelledby="idle-title">
+    <h2 id="idle-title">放置ゲームのコストと生産</h2>
+    <p>この枠は上の比べ機の入力とは連動しない。</p>
+    <p class="note">初期値は『AdVenture Capitalist』のレモネードスタンドの概算。1台を所有した状態から、強化倍率を1、購入前の貯金をゼロとして計算する。</p>
+    <div id="idle-controls" class="controls">
+      <label>基本コスト<input id="cost" type="number" min="0" max="1000000000" step="any" value="4"></label>
+      <label>成長率（倍率）<input id="rate" type="number" min="1" max="100" step="any" value="1.07"></label>
+      <label>1台の生産量（毎秒）<input id="production" type="number" min="0" max="1000000000" step="any" value="1.67"></label>
+    </div>
+    <p id="idle-status" class="status note" role="status"></p>
+    <h3>次の購入コストと1秒分の生産額</h3>
+    <div id="idle-money-chart" class="chart"></div>
+    <h3>次の購入までの待ち時間</h3>
+    <div id="idle-wait-chart" class="chart"></div>
+    <details open>
+      <summary>台数ごとの計算表</summary>
+      <label>表示する行<select id="idle-rows"><option value="sample">代表行</option><option value="all">1〜100台すべて</option></select></label>
+      <div id="idle-table" class="table-wrap" tabindex="0" role="region" aria-label="放置ゲームの計算表"></div>
+    </details>
+    <h3>Excelの式</h3>
+    <p class="note">A列の2行目から現在の所有数を入れる。B列は購入コスト、C列は毎秒の生産量、D列は待ち時間。</p>
+    <ul id="idle-excel"></ul>
+  </section>
+</main>
+<script>
+  const root = document.documentElement;
+  const get = id => document.getElementById(id);
+
+  function applyTheme() {
+    let preference;
+    try {
+      preference = localStorage.getItem('theme-preference');
+    } catch {
+      preference = 'system';
+    }
+    root.dataset.theme = ['light', 'dark', 'system'].includes(preference) ? preference : 'system';
+  }
+  applyTheme();
+  window.addEventListener('storage', event => {
+    if (event.key === 'theme-preference' || event.key === null) applyTheme();
+  });
+
+  const shapes = {
+    linear: { name: '一次', label: '1段ごとの増分', start: 50,
+      value: (a, b, n) => a + b * (n - 1), excel: (a, b) => a + '+(' + b + ')*($A2-1)' },
+    quadratic: { name: '二次', label: '二乗に掛ける値', start: 10,
+      value: (a, b, n) => a + b * (n - 1) ** 2, excel: (a, b) => a + '+(' + b + ')*($A2-1)^2' },
+    exponential: { name: '指数', label: '1段ごとの倍率', start: 1.2, min: .001, max: 100,
+      value: (a, r, n) => a * r ** (n - 1), excel: (a, r) => a + '*' + r + '^($A2-1)' },
+    logarithmic: { name: '対数', label: '段番号が2倍のときの増分', start: 150,
+      value: (a, b, n) => a + b * Math.log2(n), excel: (a, b) => a + '+(' + b + ')*LOG($A2,2)' },
+    power: { name: '累乗', label: '段番号に掛かる指数', start: 1.5, min: -10, max: 10,
+      value: (a, p, n) => a * n ** p, excel: (a, p) => a + '*$A2^(' + p + ')' }
+  };
+
+  function element(tag, content) {
+    const node = document.createElement(tag);
+    if (content !== undefined) node.textContent = content;
+    return node;
+  }
+
+  function numberInput(label, value, min, max) {
+    const wrapper = element('label', label);
+    const input = element('input');
+    Object.assign(input, { type: 'number', step: 'any', min, max, value });
+    wrapper.append(input);
+    return { wrapper, input };
+  }
+
+  const slots = Object.keys(shapes).slice(0, 4).map((initial, index) => {
+    const field = element('fieldset');
+    field.append(element('legend', '系列 ' + (index + 1)));
+    const label = element('label', '形');
+    const select = element('select');
+    select.add(new Option('表示しない', ''));
+    for (const [key, shape] of Object.entries(shapes)) select.add(new Option(shape.name, key));
+    select.value = initial;
+    label.append(select);
+
+    const first = numberInput('初期値', 100, -1e9, 1e9);
+    const parameter = numberInput('', 0, 0, 0);
+    const parameterLabel = document.createTextNode('');
+    parameter.wrapper.prepend(parameterLabel);
+    function configure() {
+      const shape = shapes[select.value];
+      first.wrapper.hidden = parameter.wrapper.hidden = !shape;
+      if (!shape) return;
+      parameterLabel.textContent = shape.label;
+      Object.assign(parameter.input, { value: shape.start, min: shape.min ?? -1e9, max: shape.max ?? 1e9 });
+    }
+    configure();
+    select.addEventListener('input', configure);
+    field.append(label, first.wrapper, parameter.wrapper);
+    get('series').append(field);
+    return { select, first: first.input, parameter: parameter.input };
+  });
+
+  const decimal = new Intl.NumberFormat('ja-JP', { maximumFractionDigits: 3 });
+  function format(value) {
+    if (!Number.isFinite(value)) return '—';
+    const magnitude = Math.abs(value);
+    if (magnitude >= 1e9 || (magnitude > 0 && magnitude < .001)) return value.toExponential(2);
+    return decimal.format(Object.is(value, -0) ? 0 : value);
+  }
+
+  function valid(input) {
+    return Number.isFinite(input.valueAsNumber) && input.validity.valid;
+  }
+
+  function renderTable(target, caption, groups, rows) {
+    const table = element('table');
+    table.append(element('caption', caption));
+    const head = table.createTHead();
+    const groupRow = head.insertRow();
+    const indexHeader = element('th', groups[0].label);
+    indexHeader.scope = 'col';
+    groupRow.append(indexHeader);
+    const hasGroups = groups.slice(1).some(group => group.columns);
+    const columns = hasGroups ? head.insertRow() : groupRow;
+    if (hasGroups) {
+      indexHeader.rowSpan = 2;
+      table.insertBefore(element('colgroup'), head);
+    }
+    groups.slice(1).forEach(group => {
+      const heading = element('th', group.label);
+      heading.scope = group.columns ? 'colgroup' : 'col';
+      if (group.columns) {
+        const colgroup = element('colgroup');
+        colgroup.span = group.columns.length;
+        table.insertBefore(colgroup, head);
+        heading.colSpan = group.columns.length;
+        group.columns.forEach(name => {
+          const column = element('th', name);
+          column.scope = 'col';
+          columns.append(column);
+        });
+      }
+      groupRow.append(heading);
+    });
+    const body = table.createTBody();
+    rows.forEach(([index, ...values]) => {
+      const row = body.insertRow();
+      const header = element('th', index);
+      header.scope = 'row';
+      row.append(header);
+      values.forEach(value => row.insertCell().textContent = format(value));
+    });
+    target.replaceChildren(table);
+  }
+
+  const styles = [
+    ['var(--color-accent-700)', ''],
+    ['var(--color-text)', '7 3'],
+    ['var(--color-accent-700)', '2 3'],
+    ['var(--color-text)', '9 3 2 3']
+  ];
+
+  function svgNode(tag, attributes, label) {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+    if (label !== undefined) node.textContent = label;
+    return node;
+  }
+
+  function chart(target, series, { log = false, xLabel, yLabel }) {
+    const values = series.flatMap(line => line.values).filter(value => Number.isFinite(value) && (!log || value > 0));
+    if (!values.length) {
+      target.replaceChildren(element('p', log ? '対数軸に描ける正の値がない。' : '描画できる値がない。'));
+      return;
+    }
+    const width = Math.max(290, Math.round(target.clientWidth));
+    const left = 73, right = width - 16, top = 27, bottom = 214;
+    const low = Math.min(...values), high = Math.max(...values);
+    const lower = log ? Math.floor(Math.log10(low)) : Math.min(0, low);
+    const upper = log ? Math.max(lower + 1, Math.ceil(Math.log10(high))) : Math.max(lower + 1, high);
+    const y = value => bottom - (value - lower) / (upper - lower) * (bottom - top);
+    const count = series[0].values.length;
+    const x = index => left + index / Math.max(count - 1, 1) * (right - left);
+    const svg = svgNode('svg', { viewBox: '0 0 ' + width + ' 256', role: 'img',
+      'aria-label': yLabel + 'の推移。横軸は' + xLabel + '、縦軸は' + (log ? '対数' : '普通') + '。数値は表を参照。' });
+    const tick = (x, y, text, anchor = 'start') => svgNode('text',
+      { x, y, fill: 'currentColor', 'font-size': 11, 'text-anchor': anchor }, text);
+    const grid = (x1, y1, x2, y2) => svgNode('line',
+      { x1, y1, x2, y2, stroke: 'var(--color-divider)' });
+
+    const interval = log ? Math.ceil((upper - lower) / 5) : (upper - lower) / 5;
+    const ticks = Array.from({ length: 6 }, (_, index) => lower + interval * index)
+      .filter(value => value <= upper);
+    if (!ticks.includes(upper)) ticks.push(upper);
+    ticks.forEach(value => {
+      const position = y(value);
+      svg.append(grid(left, position, right, position), tick(left - 6, position + 4, format(log ? 10 ** value : value), 'end'));
+    });
+    svg.append(grid(left, top, left, bottom), grid(left, bottom, right, bottom), tick(0, 13, yLabel));
+    const xTicks = new Set([0, Math.floor((count - 1) / 3), Math.floor((count - 1) * 2 / 3), count - 1]);
+    xTicks.forEach(index => svg.append(tick(x(index), bottom + 15, index + 1, 'middle')));
+    svg.append(tick((left + right) / 2, 250, xLabel, 'middle'));
+
+    const legend = element('div');
+    legend.className = 'legend';
+    series.forEach(line => {
+      const [stroke, dash] = styles[line.style];
+      const segments = [];
+      let continueLine = false;
+      line.values.forEach((value, index) => {
+        if (!Number.isFinite(value) || (log && value <= 0)) {
+          continueLine = false;
+          return;
+        }
+        const position = y(log ? Math.log10(value) : value);
+        segments.push((continueLine ? 'L' : 'M') + x(index) + ',' + position);
+        svg.append(svgNode('circle', { cx: x(index), cy: position, r: count > 30 ? 1 : 2, fill: stroke }));
+        continueLine = true;
+      });
+      svg.append(svgNode('path', { d: segments.join(' '), stroke, 'stroke-width': 2,
+        'stroke-dasharray': dash || 'none', fill: 'none' }));
+      const entry = element('span');
+      const sample = svgNode('svg', { viewBox: '0 0 25 10', 'aria-hidden': 'true' });
+      sample.append(svgNode('line', { x1: 0, x2: 25, y1: 5, y2: 5, stroke, 'stroke-width': 2, 'stroke-dasharray': dash || 'none' }));
+      entry.append(sample, line.label);
+      legend.append(entry);
+    });
+    target.replaceChildren(svg, legend);
+  }
+
+  function formula(label, calculation) {
+    const row = element('li');
+    row.append(label + ' ', element('code', calculation));
+    return row;
+  }
+
+  function updateGrowth() {
+    const stepInput = get('steps');
+    const cumulative = get('aggregation').value === 'total';
+    const log = get('axis').value === 'log';
+    const status = get('growth-status');
+    const graph = get('growth-chart');
+    const table = get('growth-table');
+    const excel = get('growth-excel');
+    const selected = slots.map((slot, index) => ({ ...slot, index })).filter(slot => slot.select.value);
+    graph.replaceChildren();
+    table.replaceChildren();
+    excel.replaceChildren();
+    if (!valid(stepInput) || !selected.length || selected.some(slot => !valid(slot.first) || !valid(slot.parameter))) {
+      status.textContent = '段数は10〜30の整数。形を1本以上選び、表示する系列の入力欄を指定範囲内で埋める。';
+      return;
+    }
+
+    const count = stepInput.valueAsNumber;
+    const series = selected.map(slot => {
+      const shape = shapes[slot.select.value];
+      const a = slot.first.valueAsNumber;
+      const b = slot.parameter.valueAsNumber;
+      const label = '系列' + (slot.index + 1) + ' ' + shape.name;
+      let total = 0;
+      const values = Array.from({ length: count }, (_, index) => {
+        const value = shape.value(a, b, index + 1);
+        total += value;
+        return cumulative ? total : value;
+      });
+      const inputColumn = 'BCDE'[slot.index];
+      const totalColumn = 'FGHI'[slot.index];
+      excel.append(formula(label + '（' + inputColumn + '2）', '=' + shape.excel(a, b)));
+      if (cumulative) excel.append(formula(label + 'の累計（' + totalColumn + '2）', '=SUM($' + inputColumn + '$2:' + inputColumn + '2)'));
+      return { label, style: slot.index, values };
+    });
+    const rows = Array.from({ length: count }, (_, index) => [
+      index + 1, ...series.flatMap(({ values }) => {
+        const previous = values[index - 1];
+        return [values[index], index ? values[index] - previous : NaN, index && previous !== 0 ? values[index] / previous : NaN];
+      })
+    ]);
+    status.textContent = log && series.some(line => line.values.some(value => value <= 0))
+      ? '対数のグラフでは0以下の点を省く。表にはすべての値を表示する。' : '';
+    const yLabel = cumulative ? '累計' : '1回分';
+    chart(graph, series, { log, xLabel: '段', yLabel });
+    renderTable(table, '段ごとの値・差・比（' + yLabel + '）',
+      [{ label: '段' }, ...series.map(line => ({ label: line.label, columns: ['値', '差', '比'] }))], rows);
+  }
+
+  function updateIdle() {
+    const cost = get('cost'), rate = get('rate'), production = get('production');
+    const moneyChart = get('idle-money-chart'), waitChart = get('idle-wait-chart');
+    const table = get('idle-table'), excel = get('idle-excel'), status = get('idle-status');
+    table.replaceChildren();
+    excel.replaceChildren();
+    if (![cost, rate, production].every(valid) || cost.valueAsNumber <= 0 || production.valueAsNumber <= 0) {
+      moneyChart.replaceChildren();
+      waitChart.replaceChildren();
+      status.textContent = '基本コストと生産量は正の値、成長率は1〜100を入力する。';
+      return;
+    }
+
+    const base = cost.valueAsNumber, growth = rate.valueAsNumber, perUnit = production.valueAsNumber;
+    const rows = Array.from({ length: 100 }, (_, index) => {
+      const owned = index + 1;
+      const nextCost = base * growth ** owned;
+      const income = perUnit * owned;
+      return [owned, owned + 1, nextCost, income, nextCost / income];
+    });
+    status.textContent = rows.some(row => !Number.isFinite(row[4])) ? '表示できる数値の範囲を超えた待ち時間は省略する。' : '';
+    chart(moneyChart, [
+      { label: '次のコスト', style: 0, values: rows.map(row => row[2]) },
+      { label: '1秒分の生産額', style: 1, values: rows.map(row => row[3]) }
+    ], { log: true, xLabel: '現在の所有数（台）', yLabel: '通貨（対数軸）' });
+    chart(waitChart, [
+      { label: '待ち時間', style: 0, values: rows.map(row => row[4]) }
+    ], { log: true, xLabel: '現在の所有数（台）', yLabel: '待ち時間（秒・対数軸）' });
+    const sample = [1, 2, 5, 10, 15, 25, 50, 75, 100].map(owned => rows[owned - 1]);
+    renderTable(table, '現在の生産で次の1台を買うまで',
+      ['所有数', '次は何台目', 'コスト', '生産量／秒', '待ち時間（秒）'].map(label => ({ label })), get('idle-rows').value === 'all' ? rows : sample);
+    excel.append(formula('次のコスト（B2）', '=' + base + '*' + growth + '^A2'),
+      formula('生産量（C2）', '=' + perUnit + '*A2'), formula('待ち時間（D2）', '=B2/C2'));
+  }
+
+  get('growth-controls').addEventListener('input', updateGrowth);
+  get('series').addEventListener('input', updateGrowth);
+  get('idle-controls').addEventListener('input', updateIdle);
+  get('idle-rows').addEventListener('input', updateIdle);
+  updateGrowth();
+  updateIdle();
+
+  function fitEmbedding() {
+    try {
+      const frame = window.frameElement;
+      if (!frame || typeof ResizeObserver === 'undefined') return;
+      const main = document.querySelector('main');
+      const resize = () => {
+        // scrollHeight includes the viewport, so shrink the frame before measuring.
+        const contentHeight = Math.ceil(main.getBoundingClientRect().height);
+        if (contentHeight < window.innerHeight) frame.style.height = contentHeight + 'px';
+        const height = root.scrollHeight + 'px';
+        if (frame.style.height !== height) frame.style.height = height;
+      };
+      new ResizeObserver(resize).observe(main);
+      resize();
+    } catch {
+      // Standalone or inaccessible frame.
+    }
+  }
+
+  let lastWidth = root.clientWidth;
+  window.addEventListener('resize', () => {
+    if (root.clientWidth === lastWidth) return;
+    lastWidth = root.clientWidth;
+    updateGrowth();
+    updateIdle();
+  });
+  fitEmbedding();
+</script>
+</body>
+</html>

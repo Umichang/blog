@@ -1,5 +1,7 @@
 ---
 articles:
+- path: game-math-03-growth-curves-shapes.md
+  published_at: '2026-12-05T07:09:22Z'
 - path: 2026adv/day05-nintendo-hanafuda-company.md
   published_at: '2026-12-05T00:03:37Z'
 - path: game-math-02-additive-vs-multiplicative.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-04T03:22:06Z'
 - path: steam-review-backlog-next-fest-release-schedule.md
   published_at: '2026-12-04T00:08:48Z'
-- path: 2026adv/day04-slack-flickr-started-as-games.md
-  published_at: '2026-12-03T22:20:25Z'

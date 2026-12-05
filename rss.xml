@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:03:37 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:09:22 -0000</lastBuildDate>
+    <item>
+      <title>一次・二次・指数・対数を、差と比で見分ける――ゲームプランナーが知っておくべき数学③</title>
+      <link>https://umichang.github.io/blog/game-math-03-growth-curves-shapes.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-math-03-growth-curves-shapes.html</guid>
+      <description>同じ100から始まる一次・二次・指数・対数を、隣どうしの差と比から見分ける。放置ゲームの購入コストを例に、式を使う範囲まで仕様書に書く理由を考える。「ゲームプランナーが知っておくべき数学」第3回。</description>
+      <pubDate>Sat, 05 Dec 2026 07:09:22 -0000</pubDate>
+    </item>
     <item>
       <title>5日目：任天堂は花札の会社から始まった。そして、今も作っている</title>
       <link>https://umichang.github.io/blog/2026adv/day05-nintendo-hanafuda-company.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/steam-review-backlog-next-fest-release-schedule.html</guid>
       <description>Steamの審査の長期化とSteam Nextフェスの中止を手がかりに、再審査や発売直前の延期が告知に及ぼす影響と、提出日から逆算するリリース計画を解説する。</description>
       <pubDate>Fri, 04 Dec 2026 00:08:48 -0000</pubDate>
-    </item>
-    <item>
-      <title>4日目：SlackもFlickrも、ゲームを作る途中で生まれた</title>
-      <link>https://umichang.github.io/blog/2026adv/day04-slack-flickr-started-as-games.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day04-slack-flickr-started-as-games.html</guid>
-      <description>SlackもFlickrも、ゲーム開発から生まれた。編者とガウディが、Stewart Butterfield氏の二度の挑戦と、途中で生まれた道具の転身をたどる。</description>
-      <pubDate>Thu, 03 Dec 2026 22:20:25 -0000</pubDate>
     </item>
   </channel>
 </rss>
