@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day05-nintendo-hanafuda-company.md
+  published_at: '2026-12-05T00:03:37Z'
 - path: game-math-02-additive-vs-multiplicative.md
   published_at: '2026-12-04T08:13:09Z'
 - path: game-math-01-hits-to-defeat-rounding.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-04T00:08:48Z'
 - path: 2026adv/day04-slack-flickr-started-as-games.md
   published_at: '2026-12-03T22:20:25Z'
-- path: 2026adv/day03-discord-started-as-game-studio.md
-  published_at: '2026-12-03T02:18:12Z'

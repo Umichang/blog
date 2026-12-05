@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:13:09 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:03:37 -0000</lastBuildDate>
+    <item>
+      <title>5日目：任天堂は花札の会社から始まった。そして、今も作っている</title>
+      <link>https://umichang.github.io/blog/2026adv/day05-nintendo-hanafuda-company.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day05-nintendo-hanafuda-company.html</guid>
+      <description>任天堂は花札の会社から始まり、今も花札を作っている。編者とガウディが、創業の歴史と2026年の価格変更をたどる。おまけは麻雀牌の話。</description>
+      <pubDate>Sat, 05 Dec 2026 00:03:37 -0000</pubDate>
+    </item>
     <item>
       <title>%とポイントを使い分け、倍率の重ね方を仕様書に書く――ゲームプランナーが知っておくべき数学②</title>
       <link>https://umichang.github.io/blog/game-math-02-additive-vs-multiplicative.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day04-slack-flickr-started-as-games.html</guid>
       <description>SlackもFlickrも、ゲーム開発から生まれた。編者とガウディが、Stewart Butterfield氏の二度の挑戦と、途中で生まれた道具の転身をたどる。</description>
       <pubDate>Thu, 03 Dec 2026 22:20:25 -0000</pubDate>
-    </item>
-    <item>
-      <title>3日目：Discordは、ゲームを作る会社から始まった</title>
-      <link>https://umichang.github.io/blog/2026adv/day03-discord-started-as-game-studio.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day03-discord-started-as-game-studio.html</guid>
-      <description>Discordは、もともとゲームを作る会社だった。編者とガウディが、iPad向けMOBA『Fates Forever』からチャットサービスへの転換をたどる。</description>
-      <pubDate>Thu, 03 Dec 2026 02:18:12 -0000</pubDate>
     </item>
   </channel>
 </rss>
