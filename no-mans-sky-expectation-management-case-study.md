@@ -1,128 +1,132 @@
 ---
-description: "2016年8月9日、イギリスのインディースタジオHello Gamesが4人から始めた開発チームの作品、『No Man's Sky』がPS4向けにリリースされた（北米8月9日・欧州8月10日、PC版は8月12日）。"
+description: "『No Man's Sky』の発売前に膨らんだ期待と、無料アップデートを重ねた10年をたどり、発売時の仕様の伝え方と信頼を立て直す条件を考える。"
 category: market-industry-release
 difficulty: green
 ---
 
 # No Man's Skyの炎上と復活――期待値管理と運営立て直しの事例
 
+> 2026年12月5日改版：出典を見直し、最新の情報に更新しました。内容の変更はGitの履歴から追えます。
+
 ***
 
 ## はじめに
 
-2016年8月9日、イギリスのインディースタジオHello Gamesが4人から始めた開発チームの作品、『No Man's Sky』がPS4向けにリリースされた（北米8月9日・欧州8月10日、PC版は8月12日）。全宇宙に約1844京（18 quintillion、＝2の64乗）を超える惑星が存在し、そのすべてを自由に探索できるというコンセプトは、ゲーム史上類を見ないスケールの約束だった。しかし発売直後の反応は激烈な批判で、Steamのレビューは「ほとんど不評」（直近レビューは一時「圧倒的不評」）にまで落ち込み、英国広告標準局（ASA）が調査に乗り出す事態にまで発展した。[[1](#ref-1)][[2](#ref-2)][[3](#ref-3)]
+イギリスの小さなスタジオHello Gamesが手がけた『No Man's Sky』は、2016年にPS4向けに北米で8月9日、欧州で8月10日、PCで8月12日に発売された。約1,844京の惑星を自由に訪ねられるという構想に注目が集まった。ところが発売後は批判が相次ぎ、同年10月にはSteamの総合レビューが「ほとんど不評」、直近30日間のレビューが「圧倒的不評」と報じられた。広告の苦情を審査するASA（英国広告基準協議会）も、Steamストアの広告の調査に乗り出した。[[1](#ref-1)][[2](#ref-2)][[3](#ref-3)][[4](#ref-4)][[5](#ref-5)]
 
-しかしこの記事の主題は「失敗した」ことではない。Hello Gamesはその後9年以上にわたって無料アップデートを40本以上リリースし続け、2025年9月にはSteamの同時接続プレイヤー数が98,285人を記録——ローンチ時のピーク（21万人超）には及ばないものの、発売後9年間で最高の数字だ。業界で「史上最大の復活劇」と呼ばれるこのプロセスを分解すると、新米ゲームプランナーが学ぶべき期待値管理の教訓が凝縮されている。[[4](#ref-4)][[5](#ref-5)][[6](#ref-6)]
+Hello Gamesはその後も無料アップデートを重ねた。2025年9月には「Voyagers」の配信後、Steamの同時接続数（同じ時間帯に遊んでいる人数）が110,429人に達し、発売月を除く最高値を記録した。発売10周年を迎えた2026年も大型アップデートが続いた。発売前に広がった期待と、遊べる内容を一つずつ増やしてきた10年をたどると、信頼を取り戻すために必要だったものが見えてくる。[[6](#ref-6)][[7](#ref-7)][[8](#ref-8)][[9](#ref-9)]
 
-![『No Man's Sky』のゲーム中スクリーンショット](image/open-world-no-mans-sky.webp)
+![『No Man's Sky』で、手持ちの道具で岩を浮かせている場面。地上には大型の車両が並ぶ](image/open-world-no-mans-sky.webp)
 *画像引用: [Steam - No Man's Sky](https://store.steampowered.com/app/275850/No_Mans_Sky/)（公式ストア掲載スクリーンショット, © Hello Games。本文中の作品紹介・実ゲーム画面の説明に必要な範囲で引用）*
 
 ***
 
-## 第1章：なぜ期待値はここまで膨れ上がったのか
+## なぜ期待値はここまで膨れ上がったのか
 
-### 1-1. 小さなチームが世界規模の夢を語り続けた
+### 小さなチームが世界規模の夢を語り続けた
 
-Hello Gamesはもともと4人のスタジオだ。前作『Joe Danger』で成功を収めた後、Sean Murrayは「宇宙全体を舞台にしたゲーム」というアイデアに取り憑かれ、2013年12月のVGX授賞式で初公開した。[[7](#ref-7)][[8](#ref-8)]
+Hello Gamesは4人で始まったスタジオだ。前作『Joe Danger』を手がけたチームは、宇宙全体を舞台にした『No Man's Sky』を2013年12月のゲーム授賞式VGXで初公開した。[[10](#ref-10)][[11](#ref-11)][[12](#ref-12)]
 
-公開直後の2013年12月24日、スタジオのオフィスが近くの川の氾濫で浸水するという不運に見舞われた。MacBookやハードウェアの大部分が水没し、コードのバックアップから開発を再スタートしなければならなかった。この逆境のエピソードは当時の記事で広く紹介され、「小さなチームが何倍もの夢に向かっている」というナラティブをさらに強化した。[[9](#ref-9)][[7](#ref-7)]
+公開から間もない2013年12月24日、川の氾濫でスタジオのオフィスが浸水し、開発機材も被害を受けた。小さなチームが大きな構想を掲げた矢先の出来事だった。[[12](#ref-12)][[13](#ref-13)][[14](#ref-14)]
 
-Sonyがパブリッシャーとして名乗りを上げ、E3の基調講演という最も注目される舞台にNo Man's Skyが登場すると、メディアとファンの熱狂は完全に制御不能なレベルに達した。「ゲームの期待値は、開発者自身では制御できなくなっていた」とMurray自身が後年のインタビューで述懐している。[[10](#ref-10)][[11](#ref-11)][[7](#ref-7)]
+やがてソニーのE3基調講演に登場すると、作品はさらに広く知られるようになった。ショーン・マレー氏は2018年の取材で、期待が開発者自身では制御できないところまで膨らんだ当時を振り返っている。[[11](#ref-11)][[15](#ref-15)]
 
-### 1-2. 曖昧な発言が積み重なった結果
+### 曖昧な発言が積み重なった結果
 
-Murrayの発言に「嘘をついた」という確定的な事実はなく、彼自身も後に「意図的な欺きではなく、ナイーブだった」と語った。しかし問題は、 **「開発中に実現したい理想」と「発売時に入っている機能」を曖昧に混同した発言を繰り返した** ことにある。[[10](#ref-10)]
+マレー氏は、当時の発信を振り返り、自分たちも取材する側もゲームに夢中になり、開発中のデモから細部が変わると観客にも伝わっていると思い込んでいたと語った。意図的な欺きというより、見通しが甘かったという本人の振り返りである。開発中に実現したいことが、聞き手には発売日に遊べる機能として伝わっていった。[[15](#ref-15)]
 
-最も批判を集めたのはマルチプレイヤーに関する発言だ。Murrayは複数のインタビューで「同じ宇宙を他のプレイヤーと共有できる」と示唆し続けた。実際、ゲームは全プレイヤーが同一の宇宙を共有するサーバーを使っていたが、 **リリース時には他のプレイヤーを画面上で視認することもインタラクトすることもできなかった**。[[12](#ref-12)][[13](#ref-13)]
+最も批判を集めたのはマルチプレイに関する発言だ。2014年の取材でマレー氏は、他のプレイヤーを互いに視認できると説明していた。発売前日の2016年8月8日には「No Man's Sky is not a multiplayer game」（『No Man's Sky』はマルチプレイゲームではない）と念を押した。発売日にPS4版で2人が同じ惑星の同じ地点にたどり着いたものの、互いの姿は見えなかった。[[16](#ref-16)][[17](#ref-17)]
 
-発売直後に2人のプレイヤーが同じ惑星の同じ地点に立ったにもかかわらず、互いの姿が見えなかったという動画が拡散し、「マルチプレイヤーは嘘だった」という批判が爆発した。英国ASAはSteamストアページの広告に対する調査を開始し、結果的に「規制違反なし」という裁定を下したが、これはゲームが「手続き生成であるため、広告映像と完全に同一のシーンが再現されないことは消費者も理解できる」という論理による部分が大きかった。[[14](#ref-14)][[12](#ref-12)]
+ASAはSteamストアの映像や画像などを調査し、広告は消費者を誤認させるものではないと裁定した。ゲームの仕組みが地形や生物を自動生成するため、広告と同じ場面に出会うとは限らないことも判断の理由に含まれた。[[5](#ref-5)][[18](#ref-18)][[19](#ref-19)]
 
 ***
 
-## 第2章：炎上後に何が起きたか
+## 炎上後に何が起きたか
 
-### 2-1. 沈黙という選択
+### 沈黙という選択
 
-発売から約3ヵ月間、Sean Murrayは公的なコミュニケーションをほぼ完全に停止した。Twitterには沈黙が続き、メディアの取材にも応じなかった。後にMurrayは「脅迫を受け、精神的に追い詰められていた」と語っている。さかのぼれば発売の約2か月半前、発売延期（6月21日→8月9日）を発表した直後の2016年5月にも、Murrayは殺害予告を「大量に受けた」とTwitterに投稿しており、スタジオへの反応が発売前から苛烈だったことを示している。[[15](#ref-15)][[16](#ref-16)][[17](#ref-17)][[27](#ref-27)]
+発売直後はマレー氏もTwitterで発信していたが、批判が強まるにつれてコミュニティへの発信が約3か月にわたって途絶えた。マレー氏は2019年の講演で、開発や今後の予定を説明する記事を何度も書こうとしたが、当時の状況では信用してもらえないと考えたと語っている。発売前の2016年5月、6月21日から8月9日への延期が発表された際にも、本人は殺害予告を多数受けたと明かしていた。[[20](#ref-20)][[21](#ref-21)]
 
-この沈黙は当時のコミュニティから「不誠実の証拠」として批判された。しかし後から振り返れば、 **沈黙の裏でHello Gamesは最初の大型アップデートを黙々と開発していた**。発売から3ヵ月後の2016年11月、告知からリリースまでほぼ同時に「Foundationアップデート」を公開し、初めて公式コミュニケーションを再開した。[[18](#ref-18)][[19](#ref-19)][[20](#ref-20)]
+沈黙の間、Hello Gamesは最初の大型アップデートを開発していた。2016年11月、Foundationの予告に続いてアップデートが配信され、プレイヤーは拠点建設などの新機能を実際に試せるようになった。[[22](#ref-22)][[23](#ref-23)]
 
-### 2-2. 炎上後のプレイヤー推移
+[『Hollow Knight: Silksong』の長い沈黙](hollow-knight-silksong-long-silence-launch-anticipation.md)が続いたのは、プレイヤーが発売を待つ間だった。本作で説明を待っていたのは、すでにゲームを手にしたプレイヤーである。発売後の危機対応は、[プレイヤーと開発元のコミュニケーション](player-developer-communication-crisis-response.md)で扱っている。
 
-Steamでの同時接続プレイヤー数の推移は、問題の深刻さを数字で示している：[[21](#ref-21)][[1](#ref-1)]
+### 炎上後のプレイヤー推移
+
+Steam Chartsの月別の同時接続ピークを並べると、発売後の落ち込みと、大型アップデートの時期にどこまで人数が戻ったかが見える。[[6](#ref-6)]
 
 | 時期 | Steam同時接続ピーク | 出来事 |
 |---|---|---|
-| 2016年8月（発売時） | 212,133人 | 発売[[22](#ref-22)] |
-| 発売1週間後 | 約46,000人（−78%） | 批判が本格化[[1](#ref-1)] |
-| 発売2ヵ月後 | 約2,000人（−99%） | プレイヤー離脱が止まらず[[26](#ref-26)] |
-| 2016年11月（Foundation） | 約8,000人 | 大型アップデートで一時回復[[1](#ref-1)] |
-| 2017年3月（Pathfinder） | 約7,000人 | 再び下落[[1](#ref-1)] |
-| 2018年7月（NEXT） | 約97,000人 | 初のフルマルチプレイヤー実装[[26](#ref-26)] |
-| 2025年9月（Voyagers） | 98,285人 | 発売後最高値を更新[[5](#ref-5)] |
+| 2016年8月（発売時） | 212,321人 | 発売 |
+| 2016年9月 | 9,254人 | ピークが1万人を下回る |
+| 2016年10月 | 2,172人 | 発売月から約99%減 |
+| 2016年11月（Foundation） | 8,090人 | 最初の大型アップデートで回復[[23](#ref-23)] |
+| 2017年3月（Pathfinder） | 7,023人 | 探索車両などを追加[[24](#ref-24)] |
+| 2018年7月（NEXT） | 96,954人 | 本格的なマルチプレイを実装[[25](#ref-25)] |
+| 2025年9月（Voyagers） | 110,429人 | 発売月を除く最高値を更新[[7](#ref-7)] |
 
-発売直後の99%超のプレイヤー離脱という数字の深刻さと、9年間の積み重ねが発売後最高のプレイヤー数をつくり出した逆転劇の対比が、この表に凝縮されている。
-
-***
-
-## 第3章：復活を可能にした意思決定の構造
-
-### 3-1. 「謝罪より行動」という戦略の成否
-
-Hello Gamesは発売直後の炎上に対して、公式の謝罪声明をほとんど出さなかった。代わりに **「まず動いてから話す」というアプローチを一貫した**。Foundationアップデートの告知はリリースとほぼ同時で、「近いうちに改善します」という宣言ではなく「今日から使えます」という形で届けられた。[[18](#ref-18)]
-
-この戦略には賛否がある。「もっと早く謝罪と説明をすべきだった」という批判は今も残る。しかし一方で、「空手形の約束ではなく動作するものを見せる」という姿勢が、コミュニティの中に「Hello Gamesを信じ続ける人々」を残したことも確かだ。[[20](#ref-20)]
-
-### 3-2. 40本以上の無料アップデートが語るもの
-
-2026年4月時点で、No Man's Skyは **名前のついた大型アップデートを44本以上、中規模パッチを5本リリースしている**。すべて無料だ。主な追加機能を時系列で見ると：[[4](#ref-4)]
-
-- **Foundation（2016年11月）**：拠点建設、貨物船の所有、サバイバル・クリエイティブモード[[2](#ref-2)]
-- **Pathfinder（2017年3月）**：エクソクラフト（探索車両）、パーマデスモード[[2](#ref-2)]
-- **Atlas Rises（2017年8月）**：30時間のストーリーコンテンツ、最大16人の共同探索[[23](#ref-23)]
-- **NEXT（2018年7月）**：フルマルチプレイヤー実装、Xbox One対応、三人称視点[[24](#ref-24)][[2](#ref-2)]
-- **Beyond（2019年8月）**：VRサポート、大型コミュニティ機能[[20](#ref-20)]
-- **Worlds Part II（2025年1月）**：ガスジャイアント、深海惑星などの新惑星タイプ[[2](#ref-2)]
-- **Remnant（2026年2月）**：重力銃（Gravitino Coil）による大型物体の把持・運搬[[2](#ref-2)]
-- **Xeno Arena（2026年4月）**：エイリアン生物を捕獲して戦わせるポケモン的コンテンツ[[2](#ref-2)]
-
-発売時に「約束されていたが存在しなかった」機能の多くが、時間をかけて実装されていった。 **「嘘をついた」と批判された内容が、アップデートという形で後付けで実現されていく** という逆説的なプロセスが、コミュニティの信頼を少しずつ回復させた。
-
-### 3-3. Hello Gamesを支えた経済的構造
-
-なぜこれだけの規模の無料アップデートを長期間続けられたのか。Hello GamesはイギリスのCompanies Houseに財務諸表を提出している。それによれば2023年度（2023年10月期）の税引前利益は2,160万ポンド（前年は4,060万ポンド）で、2022年時点の総資産は約1億4,500万ポンドに達していた。発売時の大量販売が生み出したキャッシュが、9年間の継続開発を支えた構造だ。[[25](#ref-25)]
-
-同時に、チームが「プライベートで独立したスタジオ」であったことが **「株主の要求に左右されず、長期的にゲームをよくする判断を続ける」自由を確保した**。上場企業であれば、発売3ヵ月後に99%のプレイヤーが離脱した時点で投資家圧力により方針変更を迫られていた可能性が高い。[[25](#ref-25)]
+発売2か月後には月のピークが約100分の1に落ち込んだ。それから更新が積み重なり、Voyagersでは再び10万人を超えた。2026年はCosmosが配信された9月の55,623人が改版時点で最も多く、Voyagers後の記録が引き続き残っている。[[6](#ref-6)]
 
 ***
 
-## コラム：「期待値の過剰管理」と「ゲームジャーナリズムの役割」
+## 復活を可能にした意思決定の構造
 
-No Man's Skyのケースには、もうひとつの視点がある。Murrayが「ナイーブに夢を語り続けた」一方で、 **大手メディアもその夢を増幅させることに加担した** という問題だ。
+### 「謝罪より行動」という戦略の成否
 
-E3の大舞台での登場、Sonyの後ろ盾、「史上最大のゲーム」という枕詞——これらはHello Gamesではなくメディアが生み出した表現だった。Ars Technicaの記事は「Murray自身もコントロールできなくなった期待値の嵐が形成された」と表現している。Polygonも「ゲームはPRの大失敗だったが、売上は大成功だった」と分析しており、その矛盾が批判の温床になったと指摘した。[[11](#ref-11)][[15](#ref-15)]
+Hello Gamesは発売後、長い説明を公表するより、遊べる形で改善を届けることを優先した。Foundationの予告は配信の直前だったため、プレイヤーは間を置かずに追加された機能を確かめられた。[[20](#ref-20)][[22](#ref-22)][[23](#ref-23)]
 
-インディースタジオの創設者が広報の専門家なしにメディアに向けて「夢」を語り続けたとき、何が起きるか——この問いは、マーケティング担当者だけでなくプランナーにとっても他人事ではない。 **「面白いと思っているコンセプト」と「確約できる機能」を同じ文脈で語ることは、ユーザーの期待値を管理不能にするリスクを孕んでいる。**
+この対応には賛否がある。当時のPC Gamerは、プレイヤーの疑問が残るなか、開発元に対話を再開するよう求めていた。アップデートが届けば改善を実感できる一方、それまで購入者の疑問に答える機会は限られた。[[26](#ref-26)]
+
+### 40本以上の無料アップデートが語るもの
+
+公式の更新履歴には、最初のFoundationから10周年のForsakenまで、40本を超える無料の大型アップデートが並ぶ。主な追加機能を時系列で見ていこう。[[27](#ref-27)][[28](#ref-28)]
+
+- **Foundation（2016年11月）**：拠点建設、貨物船の所有、サバイバル・クリエイティブモード[[23](#ref-23)]
+- **Pathfinder（2017年3月）**：エクソクラフト（探索車両）、死亡するとそのセーブでのプレイが終わるパーマデスモード[[24](#ref-24)]
+- **Atlas Rises（2017年8月）**：約30時間のストーリーと、最大16人が光の球として姿を見せる共同探索[[29](#ref-29)]
+- **NEXT（2018年7月）**：本格的なマルチプレイ、Xbox One対応、三人称視点[[25](#ref-25)]
+- **Beyond（2019年8月）**：VR対応、マルチプレイの拡張[[30](#ref-30)]
+- **Worlds Part II（2025年1月）**：巨大ガス惑星や深い海を持つ惑星の追加[[31](#ref-31)]
+- **Remnant（2026年2月）**：重力を利用する道具Gravitino Coilで廃材をつかみ、車両で運搬する遊び[[32](#ref-32)]
+- **Xeno Arena（2026年4月）**：仲間にした生物を育て、アリーナで戦わせる遊び[[33](#ref-33)]
+- **Cosmos（2026年9月、バージョン7.0）**：宇宙ステーションの運営や宇宙基地の建設、10周年記念の共同探検[[8](#ref-8)]
+- **Forsaken（2026年10月28日）**：配達ミッションや近隣の恒星へのシームレスなワープを追加。同日にiPhone・iPad版も配信された。マレー氏によると、2026年の大型アップデートでは5本目にあたる。[[9](#ref-9)]
+
+発売前から関心を集めていた機能も、時間をかけて形になった。たとえば他のプレイヤーと出会う体験は、Atlas Risesで相手の存在が見える段階を経て、NEXTで一緒に探索や建設を楽しめるようになった。改善が積み重なるたび、プレイヤーには戻って試す理由が増えた。[[29](#ref-29)][[25](#ref-25)]
+
+### Hello Gamesを支えた経済的構造
+
+なぜこれだけの規模の無料アップデートを長期間続けられたのか。英国の会社登記機関Companies Houseに2026年1月9日に提出されたHello Games Ltdの決算書によれば、2024年10月期の税引前損益は236万7,000ポンドの赤字だった。前年は2,155万7,000ポンドの黒字で、2024年10月末の手元資金は3,219万2,000ポンドだった。同じ決算書によれば、この期の売上高は前年の3,265万ポンドから5,597万ポンドに増えており、同社はNo Man's Skyの更新を続けながら新作『Light No Fire』を開発していた。発売時の大きな売上に加え、この決算からも、赤字の期に開発を続けられるだけの手元資金があったことがうかがえる。[[34](#ref-34)][[35](#ref-35)]
+
+Hello Gamesは自社を独立系の開発会社兼パブリッシャーと位置づけている。Companies Houseの記録では、2024年10月25日からHello Games Holdings LimitedがHello Games Ltdを支配する主体となっている。編者は、上場企業で同じように発売後の同時接続数が急落していれば、株主への説明や投資の見直しが早い段階で求められ、長期の改善に資金を振り向ける判断は難しくなり得たと考える。[[10](#ref-10)][[34](#ref-34)]
 
 ***
 
-## 第4章：分岐点——何が変えられたか
+## コラム　期待値の過剰管理とゲームジャーナリズムの役割
 
-### 分岐点①：発売前の「現在の状態」の明示
+ソニーのE3基調講演に登場し、開発中の映像やインタビューが広まるなかで、映像に映っていない部分まで観客は想像で埋めていった。Ars Technicaは、発売前の情報の空白を埋めるように期待が膨らんだ過程を描いている。Polygonは、発売後の広報が失敗を重ねる一方で、売上は大きかったと評した。[[11](#ref-11)][[35](#ref-35)]
 
-Murrayはリリース直前のブログ投稿で「これはあなたがトレーラーから想像したゲームとは違うかもしれない」と初めて明示した。しかしこのメッセージは発売数日前、プレオーダーのキャンセル期限が過ぎた後だった。[[11](#ref-11)]
+開発者が面白いと思って語った構想は、記事や映像を通じて、プレイヤーが購入を決める材料になる。そのとき「今の試作でできること」と「発売時に約束できること」の境目が伝わらなければ、聞き手は同じ話から別のゲームを思い描く。
 
-**もし発売の半年前から「現在入っていない機能のリスト」を透明に公開していれば、購入者のミスマッチは大幅に減少していたはずだ。** 期待値管理は「夢を小さくすること」ではなく「現在の状態と将来の意図を分けて伝えること」である。
+***
 
-### 分岐点②：レビューコピーを送らなかった判断
+## 分岐点——何が変えられたか
 
-No Man's Skyは発売前にメディアへのレビューコピーを配布しなかった。Polygonはこれを「ゲームが未完成だったから」と分析している。この判断によって発売前レビューが存在せず、初日購入者は情報なしに8,000〜6,000円を支払った。[[15](#ref-15)]
+### 発売前の「現在の状態」の明示
 
-**レビューコピーを出さないことで批判的レビューを封じる戦略は、発売後の大量返金・炎上という形で跳ね返った。** [Cyberpunk 2077のケース](cyberpunk-2077-anatomy-of-a-collapse.md)とは逆方向のアプローチだが、結果として同様に「情報の非対称性がユーザーの信頼を壊す」という構造を示している。
+北米での発売前日、2016年8月8日に、マレー氏は公式サイトに「What do you do in No Man’s Sky?」を投稿した。探索や交易など、実際に何をして遊ぶかを説明し、トレーラーから想像したゲームとは違うかもしれないと伝えた。[[36](#ref-36)][[17](#ref-17)]
 
-### 分岐点③：沈黙期間のコミュニケーション設計
+こうした説明をもっと早く出し、開発中の機能と発売日に入る機能を分けて示していれば、購入者が自分に合うゲームかどうかを判断する時間を取れただろう。
 
-3ヵ月の沈黙は「開発に集中する」という意味では正当化できる。しかし「毎月の進捗状況を1段落だけ投稿する」程度の最低限のコミュニケーションがあれば、「見捨てられた」という感覚を持つプレイヤーを大幅に減らせた可能性がある。コミュニティ管理において **「沈黙」は意図がどうあれ「拒絶」として受け取られやすい**。[[19](#ref-19)]
+### レビューコピーの配布を遅らせた判断
+
+レビューコピーとは、メディアが事前に試遊し、評価記事を書くために提供されるゲームのことだ。本作の配布は発売間際になり、ソニーは、初日の更新を適用する前の版を早く配っても、意図した姿で評価されないと説明した。発売日より前に一部の小売店が製品版を販売し、更新前のプレイ映像が配信されたが、購入を決める前に更新後の内容をレビューで確かめる時間は限られた。Polygonは、発売時の広報がうまく機能しなかったことを、大きな売上とあわせて論じている。AUTOMATONは、発売時の価格を6,080円と紹介している。[[37](#ref-37)][[35](#ref-35)][[20](#ref-20)]
+
+[Cyberpunk 2077は、なぜ崩れ、どう立て直したのか](cyberpunk-2077-anatomy-of-a-collapse.md)でも、発売前に購入者がどこまで実際の製品を確かめられたかが、信頼を考えるうえで一つの論点になった。
+
+### 沈黙期間のコミュニケーション設計
+
+3ヵ月の沈黙は「開発に集中する」という意味では正当化できる。しかし「毎月の進捗状況を1段落だけ投稿する」程度の最低限のコミュニケーションがあれば、「見捨てられた」という感覚を持つプレイヤーを大幅に減らせた可能性がある。コミュニティ管理において **「沈黙」は意図がどうあれ「拒絶」として受け取られやすい**。[[20](#ref-20)]
 
 ***
 
@@ -130,11 +134,11 @@ No Man's Skyは発売前にメディアへのレビューコピーを配布し�
 
 | 問題の構造 | No Man's Skyでの現れ方 | 現場への応用 |
 |---|---|---|
-| **「夢」と「仕様」の混同** | マルチプレイヤーに関する曖昧な発言[[12](#ref-12)][[13](#ref-13)] | 「実現したいこと」と「発売日に確約できること」を社内でも対外でも明確に分類する |
-| **期待値の自己増殖** | E3登場後、メディアがコントロール不能な熱狂を作り出した[[11](#ref-11)] | 公開情報は「発売時の状態」を基準にする。将来の可能性は「〜を検討中」と明示する |
-| **レビュー情報の遮断** | 発売前レビューコードを配布しなかった[[15](#ref-15)] | 透明性を欠いた情報遮断は短期的な批判回避にはなっても長期的な信頼は生まない |
-| **炎上後の沈黙** | 3ヵ月のSNS・メディア対応停止[[19](#ref-19)][[16](#ref-16)] | 問題発生時のコミュニケーション計画を事前に用意する。最低限の状況報告は続ける |
-| **独立財源の重要性** | 内部留保が9年間の無料アップデートを支えた[[25](#ref-25)] | 長期的なゲームの改善は「収益が担保されていること」を前提にしている |
+| **「夢」と「仕様」の混同** | マルチプレイヤーに関する曖昧な発言[[16](#ref-16)][[17](#ref-17)] | 「実現したいこと」と「発売日に確約できること」を社内でも対外でも明確に分類する |
+| **期待値の自己増殖** | E3登場後、開発者の手を離れて期待が膨らんだ[[11](#ref-11)] | 公開情報は「発売時の状態」を基準にする。将来の可能性は「〜を検討中」と明示する |
+| **レビュー情報の遮断** | レビューコピーの配布が発売間際になった[[37](#ref-37)][[35](#ref-35)] | 透明性を欠いた情報遮断は短期的な批判回避にはなっても長期的な信頼は生まない |
+| **炎上後の沈黙** | 約3か月にわたるコミュニティへの発信の中断[[20](#ref-20)] | 問題発生時のコミュニケーション計画を事前に用意する。最低限の状況報告は続ける |
+| **独立財源の重要性** | 手元資金を持ち、10周年まで無料アップデートを継続した[[34](#ref-34)][[27](#ref-27)] | 長期的なゲームの改善は「収益が担保されていること」を前提にしている |
 
 ***
 
@@ -144,93 +148,159 @@ No Man's Skyの「復活劇」は、ゲーム業界全体に一つの問いを�
 
 条件とは、①財政的な持続性、②スタジオが外部圧力から自由であること、③ユーザーの一部に「待ち続ける意志」があること、④実際に機能を届け続けること——の四つだ。
 
-しかし同時に、これは「最初から期待値を管理していれば、炎上を経ずに同じ結果に辿り着けた」という教訓でもある。復活劇のドラマチックさは結果であり、目指すべき戦略ではない。発売前に「現在の状態」と「将来の意図」を分けて誠実に伝えることは、ゲームプランナーにとって技術スキルではなく **コミュニケーション設計の問題** だ。その設計を怠った代償が、9年間の復旧コストとして計上されたのがNo Man's Skyの本当の教訓である。
+しかし同時に、これは「最初から期待値を管理していれば、炎上を経ずに同じ結果に辿り着けた」という教訓でもある。復活劇のドラマチックさは結果であり、目指すべき戦略ではない。発売前に「現在の状態」と「将来の意図」を分けて誠実に伝えることは、ゲームプランナーにとって技術スキルではなく **コミュニケーション設計の問題** だ。発売前に生じた期待とのずれが、10周年まで続く立て直しの出発点にあった。
 
 ***
 
 ## References
 
-<a id="ref-1"></a>1. [No Man's Sky Player Counts One Year After Launching on Steam][1] - And once again, the gains were short-lived with the playerbase returning to its same core of 500-1,0...
+<a id="ref-1"></a>1. [Sean Murray「No Man’s Sky Coming to PS4 in August」][1] — PlayStation.Blog、2016年5月27日。PS4版の北米・欧州発売日。
 
-<a id="ref-2"></a>2. [No Man's Sky - Wikipedia][2] - The game has received a plethora of free major content updates that have added several previously mi...
+[1]: https://blog.playstation.com/2016/05/27/no-mans-sky-coming-to-ps4-in-august/
 
-<a id="ref-3"></a>3. ['No Man's Sky' False Advertising Investigation - Business Insider][3] - The ongoing backlash to "No Man's Sky" has reached a new peak, as an advertising authority has decid...
+<a id="ref-2"></a>2. [Joe Donnelly「Here’s when No Man’s Sky unlocks on PC」][2] — PC Gamer、2016年8月12日。
 
-<a id="ref-4"></a>4. [Updates ｜ No Man's Sky Resources][4] - As of April 2026 there have (so far) been over 44 named updates, and 5 medium content patches, after...
+[2]: https://www.pcgamer.com/heres-when-no-mans-sky-unlocks-on-pc/
 
-<a id="ref-5"></a>5. [No Man's Sky hits 98,000 players on Steam, highest ... - TweakTown][5] - TL;DR: The free Voyagers expansion for No Man's Sky has driven the game's 24-hour Steam player count...
+<a id="ref-3"></a>3. [Christopher Livingston「No Man's Sky officially delayed until August」][3] — PC Gamer、2016年5月27日。
 
-<a id="ref-6"></a>6. [Voyagers Update Drives Highest No Man's Sky Player Counts Since ...][6] - No Man's Sky has just recorded its highest player counts since its launch nine years ago off the bac...
+[3]: https://www.pcgamer.com/no-mans-sky-officially-delayed-until-august/
 
-<a id="ref-7"></a>7. [Hello Games - Wikipedia][7] - Hello Games Ltd is a British video game company based in Guildford, Surrey. The company was founded ...
+<a id="ref-4"></a>4. [Hyacinth Mascarenhas「No Man's Sky is now one of the lowest rated games on Steam with 'overwhelmingly negative' reviews」][4] — International Business Times UK、2016年10月12日。
 
-<a id="ref-8"></a>8. [Digital Media Concepts/No Man's Sky - Wikiversity][8] - As it developed, the team grew to a size of 17. No Man's Sky. Developer, Hello Games, Genre, Open Wo...
+[4]: https://www.ibtimes.co.uk/no-mans-sky-now-one-lowest-rated-games-steam-overwhelmingly-negative-reviews-1585800
 
-<a id="ref-9"></a>9. [Back to work: The story of the Hello Games flood - Polygon.com][9] - Sean Murray was on a plane headed to San Francisco, and he was nervous. He and three other developer...
+<a id="ref-5"></a>5. [Alex Perry「One of the biggest games of the year is under investigation for false advertising」][5] — Business Insider、2016年9月28日。
 
-<a id="ref-10"></a>10. [Sean Murray breaks his silence on No Man's Sky's development ...][10] - Sean Murray breaks his silence on No Man's Sky's development, launch. Extensive interviews cover “na...
+[5]: https://www.businessinsider.com/no-mans-sky-false-advertising-investigation-2016-9
 
-<a id="ref-11"></a>11. [How sky-high hype formed a storm cloud over No Man's ...][11] - Murray's early interviews about No Man's Sky could be cringe ... No Man's Sky: first look gameplay ｜...
+<a id="ref-6"></a>6. [Steam Charts「No Man's Sky」][6] — Steam Charts、2026年12月5日確認。月別一覧の「Peak Players」を参照。
 
-<a id="ref-12"></a>12. ['No Man's Sky' Multiplayer Controversy Explained: Server Issues ...][12] - So is 'No Man's Sky' multiplayer or not? It seems that server issues have kept some multiplayer feat...
+[6]: https://steamcharts.com/app/275850
 
-<a id="ref-13"></a>13. [No Man's Sky - managing the hype (Sean Murray interview)][13] - No Man's Sky Interview: Five minutes with Sean Murray. Eurogamer · 36K views ; No Man's Sky - Interv...
+<a id="ref-7"></a>7. [Hello Games「Voyagers Update Drives Highest No Man's Sky Player Counts Since Launch」][7] — Hello Games公式サイト、2025年9月8日。
 
-<a id="ref-14"></a>14. [ASA rules No Man's Sky advertising did not mislead consumers][14] - There were also claims that the screenshots misrepresented the graphical quality of the game, and th...
+[7]: https://hellogames.org/2025/09/08/voyagers-update-drives-highest-no-mans-sky-player-counts-since-launch/
 
-<a id="ref-15"></a>15. [No Man's Sky was a PR disaster wrapped in huge sales - Polygon.com][15] - "It wasn't a great PR strategy, because he didn't have a PR person helping him, and in the end he is...
+<a id="ref-8"></a>8. [Hello Games「Cosmos Update」][8] — No Man's Sky公式サイト、2026年9月。
 
-<a id="ref-16"></a>16. [No Man's Sky Developer Sean Murray Is 'Fine,' Hello Games Busy ...][16] - In the wake of the backlash to the game, Sean Murray, who had been the face of Hello Games in No Man...
+[8]: https://www.nomanssky.com/cosmos-update/
 
-<a id="ref-17"></a>17. ["I have received loads of death threats this week, but don't ...][17] - Sean Murray on Twitter: "I have received loads of death threats this week, but don't worry, Hello Ga...
+<a id="ref-9"></a>9. [Sean Murray「No Man's Sky: Forsaken」][9] — No Man's Sky公式サイト、2026年10月28日。
 
-<a id="ref-18"></a>18. [Back from the abyss: The story of No Man's Sky's death - The Spinoff][18] - Braving the risk of being labelled a No Man's Sky apologist, Josh Drummond unpacks what many conside...
+[9]: https://www.nomanssky.com/2026/10/no-mans-sky-forsaken/
 
-<a id="ref-19"></a>19. [Sean Murray and Hello Games, this silence is deafening. - Reddit][19] - Hello Games sold a game, and then went completely radio silent. No official tweets in two months. Re...
+<a id="ref-10"></a>10. [Hello Games「About Us」][10] — Hello Games公式サイト。
 
-<a id="ref-20"></a>20. [The Redemption of No Man's Sky - Big Red Barrel][20] - On Twitter, I started seeing people send abuse to Sean Murray after he mentioned something about mor...
+[10]: https://hellogames.org/about-us
 
-<a id="ref-21"></a>21. [No Man's Sky sees huge spike in player numbers][21] - According to Steam Charts, No Man's Sky's concurrent users peaked at over 60,000 players on Steam th...
+<a id="ref-11"></a>11. [Kyle Orland「How sky-high hype formed a storm cloud over No Man’s Sky’s release」][11] — Ars Technica、2016年8月10日。
 
-<a id="ref-22"></a>22. [No Man's Sky Player Count - Steam Charts - Tracker Network][22] - The game has achieved an all-time high of 212,133 concurrent players on Steam. Compared to the previ...
-
-<a id="ref-23"></a>23. [Atlas Rises Update - No Man's Sky][23] - Update 1.3, Atlas Rises, brings a brand new and overhauled central storyline, portals, a new procedu...
-
-<a id="ref-24"></a>24. ['No Man's Sky' is finally getting full-fledged multiplayer - Mashable][24] - Almost two years after 'No Man's Sky' launched, developer Hello Games is introducing a big update th...
-
-<a id="ref-25"></a>25. [Video game company behind popular No Man's Sky in "strong position" despite fall in profits - Insider Media][25] - Its last accounts for the year to 31 October 2023 revealed a profit before tax of £21.6m, down from £40.6m made in 2022...
-
-<a id="ref-26"></a>26. [No Man's Sky - Steam Charts][26] - Monthly concurrent player peaks: October 2016 ≈ 2,172; July 2018 (NEXT) ≈ 96,954; all-time peak 212,321...
-
-<a id="ref-27"></a>27. [No Man's Sky Creator Receives Death Threats After Delay Announcement - Game Informer][27] - "I have received loads of death threats this week" — Sean Murray (@NoMansSky) May 28, 2016, following the delay from June 21 to August 9...
-
-[1]: https://www.githyp.com/no-mans-sky-player-counts-one-year-after-launching-on-steam/
-[2]: https://en.wikipedia.org/wiki/No_Man's_Sky
-[3]: https://www.businessinsider.com/no-mans-sky-false-advertising-investigation-2016-9
-[4]: https://www.nomansskyresources.com/updates-and-experimental
-[5]: https://www.tweaktown.com/news/107494/no-mans-sky-hits-98000-players-on-steam-highest-player-count-since-launch/index.html
-[6]: https://hellogames.org/2025/09/08/voyagers-update-drives-highest-no-mans-sky-player-counts-since-launch/
-[7]: https://en.wikipedia.org/wiki/Hello_Games
-[8]: https://en.wikiversity.org/wiki/Digital_Media_Concepts/No_Man's_Sky
-[9]: https://www.polygon.com/2014/3/11/5487564/hello-games-flood-recovery-interview/
-[10]: https://arstechnica.com/gaming/2018/07/sean-murray-breaks-his-silence-on-no-mans-skys-development-launch/
 [11]: https://arstechnica.com/gaming/2016/08/how-sky-high-hype-formed-a-storm-cloud-over-no-mans-skys-release/
-[12]: https://www.player.one/no-mans-sky-multiplayer-controversy-explained-server-issues-crushing-online-features-550145
-[13]: https://www.youtube.com/watch?v=lWhSdSAm7To
-[14]: https://www.gamesindustry.biz/asa-rules-no-mans-sky-advertising-did-not-mislead-consumers
-[15]: https://www.polygon.com/2016/9/16/12929618/no-mans-sky-disaster-lies-lessons-learned/
-[16]: https://gamingbolt.com/no-mans-sky-developer-sean-murray-is-fine-hello-games-busy-working-on-next-patch
-[17]: https://www.reddit.com/r/NoMansSkyTheGame/comments/4lhw7w/sean_murray_on_twitter_i_have_received_loads_of/
-[18]: https://thespinoff.co.nz/pop-culture/20-12-2016/back-from-the-abyss-the-story-of-no-mans-skys-death-and-resurrection
-[19]: https://www.reddit.com/r/NoMansSkyTheGame/comments/59dujc/sean_murray_and_hello_games_this_silence_is/
-[20]: https://www.bigredbarrel.com/2019/08/10/the-redemption-of-no-mans-sky/
-[21]: https://www.gamereactor.eu/no-mans-sky-sees-huge-spike-in-player-numbers/
-[22]: https://tracker.gg/population/steam/275850?page=8
-[23]: https://www.nomanssky.com/atlas-rises-update/
-[24]: https://mashable.com/article/no-mans-sky-multiplayer-update
-[25]: https://www.insidermedia.com/news/south-east/video-game-company-behind-popular-no-mans-sky-in-strong-position-despite-fall-in-profits
-[26]: https://steamcharts.com/app/275850
-[27]: https://www.gameinformer.com/b/news/archive/2016/05/29/no-mans-sky-creator-receives-death-threats-after-delay-announcement.aspx
+
+<a id="ref-12"></a>12. [Polygon「Back to work: The story of the Hello Games flood」][12] — Polygon、2014年3月11日。
+
+[12]: https://www.polygon.com/2014/3/11/5487564/hello-games-flood-recovery-interview/
+
+<a id="ref-13"></a>13. [Joey Thurmond「The Studio Behind Joe Danger and No Man's Sky Flooded on Christmas Eve」][13] — Push Square、2013年12月26日。
+
+[13]: https://www.pushsquare.com/news/2013/12/the_studio_behind_joe_danger_and_no_mans_sky_flooded_on_christmas_eve
+
+<a id="ref-14"></a>14. [Hello Games「The flood」][14] — No Man's Sky公式サイト、2014年1月20日。
+
+[14]: https://www.nomanssky.com/2014/01/the-flood/
+
+<a id="ref-15"></a>15. [Kyle Orland「Sean Murray breaks his silence on No Man’s Sky’s development, launch」][15] — Ars Technica、2018年7月20日。本文の発言は大意。
+
+[15]: https://arstechnica.com/gaming/2018/07/sean-murray-breaks-his-silence-on-no-mans-skys-development-launch/
+
+<a id="ref-16"></a>16. [Tom Marks「Two No Man’s Sky players manage to meet, but apparently can't see each other」][16] — PC Gamer、2016年8月9日。
+
+[16]: https://www.pcgamer.com/no-mans-sky-multiplayer/
+
+<a id="ref-17"></a>17. [Tyler Wilde「No Man's Sky "maybe isn’t the game you imagined," says Hello Games founder」][17] — PC Gamer、2016年8月8日。本文中のマレー氏の投稿の日本語訳は本稿による。
+
+[17]: https://www.pcgamer.com/no-mans-sky-maybe-isnt-the-game-you-imagined-says-hello-games-founder/
+
+<a id="ref-18"></a>18. [GamesIndustry.biz「ASA rules No Man's Sky advertising did not mislead consumers」][18] — GamesIndustry.biz、2016年11月30日。
+
+[18]: https://www.gamesindustry.biz/asa-rules-no-mans-sky-advertising-did-not-mislead-consumers
+
+<a id="ref-19"></a>19. [Tom Mendelsohn「No Man’s Sky’s Steam page didn’t mislead gamers, rules UK ad watchdog」][19] — Ars Technica、2016年11月30日。
+
+[19]: https://arstechnica.com/gaming/2016/11/no-mans-sky-misleading-ads-asa-ruling/
+
+<a id="ref-20"></a>20. [Ayuo Kawase「『No Man’s Sky』開発者、ゲーム発売時につまずいた際の“沈黙”の重要性を語る。EAやBethesdaの対応を例にあげて」][20] — AUTOMATON、2019年7月10日。Develop Conference 2019での発言をGamesRadarの報道を通じて紹介。
+
+[20]: https://automaton-media.com/articles/newsjp/20190710-96984/
+
+<a id="ref-21"></a>21. [Elise Favis「No Man's Sky Creator Receives Death Threats After Delay Announcement」][21] — Game Informer、2016年5月29日。
+
+[21]: https://www.gameinformer.com/b/news/archive/2016/05/29/no-mans-sky-creator-receives-death-threats-after-delay-announcement.aspx
+
+<a id="ref-22"></a>22. [Hello Games「Foundation Update Incoming」][22] — No Man's Sky公式サイト、2016年11月25日。
+
+[22]: https://www.nomanssky.com/2016/11/development-update-2/
+
+<a id="ref-23"></a>23. [Hello Games「Foundation Update」][23] — No Man's Sky公式サイト、2016年11月。
+
+[23]: https://www.nomanssky.com/foundation-update/
+
+<a id="ref-24"></a>24. [Hello Games「Pathfinder Update」][24] — No Man's Sky公式サイト、2017年3月。
+
+[24]: https://www.nomanssky.com/pathfinder-update/
+
+<a id="ref-25"></a>25. [Hello Games「Next Update」][25] — No Man's Sky公式サイト、2018年7月。
+
+[25]: https://www.nomanssky.com/next-update/
+
+<a id="ref-26"></a>26. [Christopher Livingston「The makers of No Man’s Sky need to start talking again」][26] — PC Gamer、2016年9月20日。
+
+[26]: https://www.pcgamer.com/the-makers-of-no-mans-sky-need-to-start-talking-again/
+
+<a id="ref-27"></a>27. [Hello Games「Release Log」][27] — No Man's Sky公式サイト、2026年12月5日確認。
+
+[27]: https://www.nomanssky.com/release-log/
+
+<a id="ref-28"></a>28. [Sean Murray「No Man's Sky: iOS」][28] — No Man's Sky公式サイト、2026年10月12日。
+
+[28]: https://www.nomanssky.com/2026/10/no-mans-sky-ios/
+
+<a id="ref-29"></a>29. [Hello Games「Atlas Rises Update」][29] — No Man's Sky公式サイト、2017年8月。
+
+[29]: https://www.nomanssky.com/atlas-rises-update/
+
+<a id="ref-30"></a>30. [Hello Games「Beyond Update」][30] — No Man's Sky公式サイト、2019年8月。
+
+[30]: https://www.nomanssky.com/beyond-update/
+
+<a id="ref-31"></a>31. [Hello Games「Worlds Part II Update」][31] — No Man's Sky公式サイト、2025年1月。
+
+[31]: https://www.nomanssky.com/worlds-part-ii-update/
+
+<a id="ref-32"></a>32. [Hello Games「Remnant Update」][32] — No Man's Sky公式サイト、2026年2月。
+
+[32]: https://www.nomanssky.com/remnant-update/
+
+<a id="ref-33"></a>33. [Hello Games「Xeno Arena Update」][33] — No Man's Sky公式サイト、2026年4月。
+
+[33]: https://www.nomanssky.com/xeno-arena-update/
+
+<a id="ref-34"></a>34. [Hello Games Ltd「Full accounts made up to 31 October 2024」][34] — Companies House、2026年1月9日提出。会社番号06663645。損益計算書と貸借対照表を参照。同じ提出書類一覧に支配権に関する2024年11月8日の届出も掲載。
+
+[34]: https://find-and-update.company-information.service.gov.uk/company/06663645/filing-history
+
+<a id="ref-35"></a>35. [Ben Kuchera「No Man's Sky was a PR disaster wrapped in huge sales」][35] — Polygon、2016年9月16日。
+
+[35]: https://www.polygon.com/2016/9/16/12929618/no-mans-sky-disaster-lies-lessons-learned/
+
+<a id="ref-36"></a>36. [Sean Murray「What do you do in No Man’s Sky?」][36] — No Man's Sky公式サイト、2016年8月8日。
+
+[36]: https://www.nomanssky.com/2016/08/what-do-you-do-in-no-mans-sky/
+
+<a id="ref-37"></a>37. [Sam Machkovech「No Man’s Sky street date broken by retailers, gameplay streams now online &#91;Updated&#93;」][37] — Ars Technica、2016年8月5日。
+
+[37]: https://arstechnica.com/gaming/2016/08/no-mans-sky-street-date-broken-by-retailers-gameplay-streams-now-online/
 
 ----
 
