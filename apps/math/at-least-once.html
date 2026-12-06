@@ -1,0 +1,419 @@
+<!doctype html>
+<!-- 対応する記事: game-math-04-at-least-once-expected-value.md
+この文書は、Perplexity、Claude、ChatGPT の3つのAIの支援を受けて著述されたものです。MIT License にて提供されています。 -->
+<html lang="ja" data-theme="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初当たりの確率・天井・報酬の期待値の計算機</title>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--color-bg); color: var(--color-text); font: 1rem/1.55 var(--font-body); }
+  main { display: grid; gap: 1rem; max-width: 54rem; margin: auto; padding: 1rem; }
+  section { min-width: 0; padding: 1rem; border: 1px solid var(--color-divider); background: var(--color-surface); }
+  h1, h2, p, figure, dl { margin: 0; }
+  h1 { font-size: 1.45rem; }
+  h2 { font-size: 1.2rem; }
+  section > * + *, figure > * + * { margin-top: .65rem; }
+  .fields { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem 1rem; }
+  label { display: block; }
+  input, select, button { font: inherit; color: inherit; background: var(--color-bg); border: 1px solid var(--color-divider); padding: .3rem .45rem; min-height: 2.75rem; max-width: 100%; }
+  input { width: 9rem; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .6; cursor: default; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: .5rem; }
+  dl > div { background: var(--color-bg); padding: .5rem; }
+  dd { margin: 0; font-weight: bold; overflow-wrap: anywhere; }
+  code { overflow-wrap: anywhere; }
+  summary { cursor: pointer; }
+  [role="status"] { font-weight: bold; }
+  [role="status"]:empty { display: none; }
+  .chart { width: 100%; height: min(285px, 70vw); display: block; background: var(--color-bg); }
+  .chart text { fill: var(--color-text); font: 12px var(--font-body); }
+  .reward-row { display: grid; grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)) auto; gap: .5rem; align-items: end; border: 0; border-bottom: 1px solid var(--color-divider); margin: 0; padding: .5rem 0; min-width: 0; }
+  .reward-row input { width: 100%; }
+  @media (max-width: 500px) {
+    main, section { padding: .7rem; }
+    .reward-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .reward-row label:first-of-type { grid-column: 1 / -1; }
+    .reward-row button { justify-self: start; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>初当たりと報酬の期待値</h1>
+
+  <section aria-labelledby="probability-heading">
+    <h2 id="probability-heading">確率と回数の計算機</h2>
+    <div class="fields">
+      <label>1回あたりの当たり確率（%）<br><input id="rate" type="number" min="0.000001" max="100" step="any" value="1" required></label>
+      <label>引く回数<br><input id="draws" type="number" min="0" max="1000000000" value="100" required></label>
+    </div>
+    <p id="probability-error" role="status"></p>
+    <div id="probability-results">
+      <dl>
+        <div><dt>1回以上当たる確率</dt><dd id="hit"></dd></div>
+        <div><dt>0回の確率</dt><dd id="miss"></dd></div>
+        <div><dt>初当たりまでの平均</dt><dd id="average"></dd></div>
+        <div><dt>半数に届く回数</dt><dd id="half"></dd></div>
+        <div><dt>90%に届く回数</dt><dd id="ninety"></dd></div>
+        <div><dt>99%に届く回数</dt><dd id="ninety-nine"></dd></div>
+      </dl>
+      <figure>
+        <svg class="chart" id="probability-chart" role="img" aria-label="その回数までに当たっている人の割合"></svg>
+        <figcaption id="probability-caption"></figcaption>
+      </figure>
+    </div>
+    <details open>
+      <summary>Excelの式</summary>
+      <p>B2に確率を <code>1%</code> のように入力し、B3に回数を入れる。</p>
+      <ul>
+        <li>1回以上 <code>=IF(B3=0,0,1-(1-B2)^B3)</code></li>
+        <li>0回 <code>=IF(B3=0,1,(1-B2)^B3)</code></li>
+        <li>平均 <code>=1/B2</code></li>
+        <li>半数 <code>=IF(B2=100%,1,ROUNDUP(LN(0.5)/LN(1-B2),0))</code></li>
+        <li>90%・99%は、半数の式の <code>0.5</code> を <code>0.1</code>・<code>0.01</code> に置き換える。</li>
+        <li>グラフは、横軸の各回数をB3に入れたときの「1回以上」の値。</li>
+      </ul>
+    </details>
+  </section>
+
+  <section aria-labelledby="simulation-heading">
+    <h2 id="simulation-heading">1,000人で引いてみる</h2>
+    <p>当たり確率は上の計算機と共通。天井を指定すると、同じ1,000人がその回数までに対象を入手する場合を比べられる。同じ確率・天井・シードなら結果は再現できる。</p>
+    <div class="fields">
+      <label>天井<br><select id="ceiling-mode"><option value="none">なし</option><option value="on">回数を指定</option></select></label>
+      <label>天井回数<br><input id="ceiling" type="number" min="1" max="1000000000" value="200" required disabled></label>
+      <label>シード（整数）<br><input id="seed" type="number" min="0" max="4294967295" value="42" required></label>
+    </div>
+    <p id="simulation-error" role="status"></p>
+    <div id="simulation-results">
+      <dl>
+        <div><dt>試行の平均</dt><dd id="sample-average"></dd></div>
+        <div><dt>試行の中央値</dt><dd id="sample-median"></dd></div>
+        <div><dt>最も長く引いた回数</dt><dd id="sample-max"></dd></div>
+        <div><dt>天井に達した人数</dt><dd id="sample-ceiling"></dd></div>
+        <div><dt>理論の平均（天井なし）</dt><dd id="theory-average"></dd></div>
+        <div><dt>理論の平均（天井つき）</dt><dd id="theory-ceiling"></dd></div>
+      </dl>
+      <figure>
+        <svg class="chart" id="histogram" role="img" aria-label="初当たりまたは天井での入手までに引いた回数のヒストグラム"></svg>
+        <figcaption id="histogram-caption"></figcaption>
+      </figure>
+    </div>
+    <p>0.7%・天井200回にすると、試行の平均をブルアカ記事の旧仕様の理論値107.80回と比べられる。</p>
+    <details>
+      <summary>Excelの式</summary>
+      <p>B2に確率、B4に天井回数を入れる。理論値は天井なしが <code>=1/B2</code>、天井つきが <code>=(1-(1-B2)^B4)/B2</code>。</p>
+      <p>D2:D1001に天井なしの試行結果があるとき、E2に <code>=MIN(D2,$B$4)</code> を入れて下へコピーする。天井つきの集計は <code>=AVERAGE(E2:E1001)</code>、<code>=MEDIAN(E2:E1001)</code>、<code>=MAX(E2:E1001)</code>、<code>=COUNTIF(E2:E1001,B4)</code>。天井なしの平均・中央値・最大はD列を集計する。</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="reward-heading">
+    <h2 id="reward-heading">報酬テーブルの期待値</h2>
+    <p>この報酬表は、上の計算機や1,000人の試行とは連動しない。</p>
+    <div id="rewards"></div>
+    <button type="button" id="add-reward">報酬を追加（最大8行）</button>
+    <dl>
+      <div><dt>1回あたりの期待値</dt><dd id="reward-value"></dd></div>
+      <div><dt>確率の合計</dt><dd id="reward-total"></dd></div>
+    </dl>
+    <p id="reward-warning" role="status"></p>
+    <p>D列に百分率として確率、E列に価値を入れる（2行目から）。Excelでは <code id="reward-formula"></code>。</p>
+  </section>
+</main>
+
+<script>
+'use strict';
+
+const get = id => document.getElementById(id);
+const set = (id, value) => { get(id).textContent = value; };
+const formatter = new Intl.NumberFormat('ja-JP', { maximumFractionDigits: 2 });
+const fixed = new Intl.NumberFormat('ja-JP', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const turns = value => formatter.format(value) + '回';
+const percent = value => fixed.format(value * 100) + '%';
+const rate = get('rate');
+const draws = get('draws');
+const ceilingMode = get('ceiling-mode');
+const ceiling = get('ceiling');
+const seed = get('seed');
+const rewards = get('rewards');
+const addRewardButton = get('add-reward');
+const main = document.querySelector('main');
+const root = document.documentElement;
+
+function applyTheme() {
+  let preference;
+  try {
+    preference = localStorage.getItem('theme-preference');
+  } catch {
+    preference = 'system';
+  }
+  root.dataset.theme = ['light', 'dark'].includes(preference) ? preference : 'system';
+}
+
+function fitEmbedding() {
+  try {
+    const frame = window.frameElement;
+    if (!frame) return;
+    const contentHeight = Math.ceil(main.getBoundingClientRect().height);
+    // scrollHeightには表示枠自体の高さも含まれる。内容が縮んだら先に枠を詰める。
+    if (contentHeight < window.innerHeight) frame.style.height = contentHeight + 'px';
+    const height = root.scrollHeight + 'px';
+    if (frame.style.height !== height) frame.style.height = height;
+  } catch {
+    // 別オリジンなどから開いた場合は親の枠に触れない。
+  }
+}
+
+function hitBy(logMiss, count) {
+  return count === 0 ? 0 : -Math.expm1(logMiss * count);
+}
+
+function drawsFor(logMiss, target) {
+  if (logMiss === -Infinity) return 1;
+  const estimate = Math.max(1, Math.ceil(Math.log1p(-target) / logMiss));
+  return estimate > 1 && hitBy(logMiss, estimate - 1) >= target ? estimate - 1 : estimate;
+}
+
+function chart(svg, maxX, maxY, yLabels, xLabel, yLabel) {
+  const width = Math.max(240, svg.clientWidth);
+  const height = Math.max(180, svg.clientHeight);
+  const left = 54;
+  const right = width - 14;
+  const top = 28;
+  const bottom = height - 47;
+  const x = value => left + value / maxX * (right - left);
+  const y = value => bottom - value / maxY * (bottom - top);
+  svg.replaceChildren();
+  svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+
+  function mark(tag, attributes, content = '') {
+    const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+    element.textContent = content;
+    svg.append(element);
+    return element;
+  }
+
+  mark('text', { x: 8, y: 17 }, yLabel);
+  for (const value of new Set([0, Math.round(maxY / 2), maxY])) {
+    mark('line', { x1: left, y1: y(value), x2: right, y2: y(value), stroke: 'var(--color-divider)' });
+    mark('text', { x: left - 5, y: y(value) + 4, 'text-anchor': 'end' }, yLabels(value));
+  }
+  const middle = Math.floor(maxX / 2);
+  mark('text', { x: left, y: bottom + 17 }, '0');
+  if (middle && (width >= 400 || maxX < 1000000)) {
+    mark('text', { x: x(middle), y: bottom + 17, 'text-anchor': 'middle' }, formatter.format(middle));
+  }
+  mark('text', { x: right, y: bottom + 17, 'text-anchor': 'end' }, formatter.format(maxX));
+  mark('text', { x: right, y: height - 8, 'text-anchor': 'end' }, xLabel);
+  return { mark, x, y, bottom };
+}
+
+function renderProbabilityChart(logMiss, count, last) {
+  const end = Math.max(2, count, last);
+  const { mark, x, y, bottom } = chart(get('probability-chart'), end, 100, value => value + '%', '引いた回数', 'その回数までに当たった割合');
+  const sampled = Math.min(180, end);
+  // 小さい回数に点を多く置き、横軸が広いときも初期の立ち上がりを描く。
+  const checkpoints = new Set([0, count, last, end]);
+  for (let i = 1; i <= sampled; i++) {
+    checkpoints.add(Math.round(end * (i / sampled) ** 4));
+  }
+  const points = [...checkpoints].sort((a, b) => a - b);
+  let path = `M ${x(0)} ${y(0)}`;
+  for (let i = 1; i < points.length; i++) {
+    const point = points[i];
+    const pointY = y(100 * hitBy(logMiss, point));
+    path += point === points[i - 1] + 1 ? ` H ${x(point)} V ${pointY}` : ` L ${x(point)} ${pointY}`;
+  }
+  const selectedY = y(100 * hitBy(logMiss, count));
+  mark('path', { d: path, fill: 'none', stroke: 'var(--color-accent)', 'stroke-width': 2 });
+  mark('line', { x1: x(count), y1: selectedY, x2: x(count), y2: bottom, stroke: 'var(--color-text)', 'stroke-dasharray': '3 3' });
+  mark('circle', { cx: x(count), cy: selectedY, r: 4, fill: 'var(--color-text)' });
+}
+
+function updateProbability() {
+  const valid = rate.validity.valid && draws.validity.valid;
+  get('probability-results').hidden = !valid;
+  set('probability-error', valid ? '' : '確率は0.000001〜100%、回数は0〜10億の整数で入力する。');
+  if (!valid) return;
+
+  const probability = rate.valueAsNumber / 100;
+  const count = draws.valueAsNumber;
+  const logMiss = Math.log1p(-probability);
+  const hit = hitBy(logMiss, count);
+  const last = drawsFor(logMiss, .99);
+
+  set('hit', percent(hit));
+  set('miss', percent(count === 0 ? 1 : Math.exp(logMiss * count)));
+  set('average', turns(1 / probability));
+  set('half', turns(drawsFor(logMiss, .5)));
+  set('ninety', turns(drawsFor(logMiss, .9)));
+  set('ninety-nine', turns(last));
+  set('probability-caption', `点は入力した${turns(count)}での到達割合（${percent(hit)}）。`);
+  renderProbabilityChart(logMiss, count, last);
+}
+
+function seededRandom(initialSeed) {
+  let state = initialSeed >>> 0;
+  // Mulberry32。両端を除いた値を返し、対数計算で0回や無限大が出るのを防ぐ。
+  return () => {
+    state = (state + 0x6D2B79F5) >>> 0;
+    let word = Math.imul(state ^ (state >>> 15), state | 1);
+    word ^= word + Math.imul(word ^ (word >>> 7), word | 61);
+    return ((word ^ (word >>> 14)) >>> 0) / 4294967296 + 0.5 / 4294967296;
+  };
+}
+
+function renderHistogram(original, observed, cap) {
+  const maximum = original.at(-1);
+  const interval = Math.max(1, Math.ceil(maximum / 22));
+  const bins = [];
+  // 天井の位置で区切り、最後の色付きの棒が天井より先まで伸びないようにする。
+  for (let start = 1; start <= maximum;) {
+    let end = Math.min(maximum, Math.ceil(start / interval) * interval);
+    if (cap !== null && start <= cap) end = Math.min(end, cap);
+    const countInBin = values => values.filter(value => start <= value && value <= end).length;
+    bins.push({ start, end, original: countInBin(original), observed: countInBin(observed) });
+    start = end + 1;
+  }
+  const highest = Math.max(...bins.map(bin => Math.max(bin.original, bin.observed)));
+  const { mark, x, y, bottom } = chart(get('histogram'), maximum, highest, formatter.format, '引いた回数', '人数');
+  for (const bin of bins) {
+    const left = x(bin.start - 1);
+    const width = x(bin.end) - left;
+    if (bin.observed) {
+      mark('rect', { x: left, y: y(bin.observed), width, height: bottom - y(bin.observed), fill: 'var(--color-accent)' });
+    }
+    if (cap !== null && bin.original) {
+      mark('rect', { x: left, y: y(bin.original), width, height: bottom - y(bin.original), fill: 'none', stroke: 'var(--color-text)' });
+    }
+  }
+  set('histogram-caption', cap === null
+    ? `色付きの棒は天井なし。${turns(interval)}ごとに人数を集計し、右端は${turns(maximum)}。`
+    : `色付きの棒は天井つき、輪郭は同じ試行の天井なし。区間は最大${turns(interval)}幅で、${turns(cap)}に達した人はそこで引き終える。天井なしの右端は${turns(maximum)}。`);
+}
+
+function updateSimulation() {
+  ceiling.disabled = ceilingMode.value === 'none';
+  const valid = rate.validity.valid && ceiling.validity.valid && seed.validity.valid;
+  get('simulation-results').hidden = !valid;
+  set('simulation-error', valid ? '' : '確率は0.000001〜100%、天井は1〜10億回、シードは0〜4,294,967,295の整数で入力する。');
+  if (!valid) return;
+
+  const probability = rate.valueAsNumber / 100;
+  const logMiss = Math.log1p(-probability);
+  const cap = ceiling.disabled ? null : ceiling.valueAsNumber;
+  const random = seededRandom(seed.valueAsNumber);
+  const original = Array.from({ length: 1000 }, () => drawsFor(logMiss, random())).sort((a, b) => a - b);
+  const observed = cap === null ? original : original.map(value => Math.min(cap, value));
+  const average = observed.reduce((total, value) => total + value, 0) / observed.length;
+  const median = (observed[499] + observed[500]) / 2;
+  const reached = observed.filter(value => value === cap).length;
+  set('sample-average', fixed.format(average) + '回');
+  set('sample-median', turns(median));
+  set('sample-max', turns(observed.at(-1)));
+  set('sample-ceiling', cap === null ? '天井なし' : formatter.format(reached) + '人');
+  set('theory-average', fixed.format(1 / probability) + '回');
+  set('theory-ceiling', cap === null ? '天井なし' : fixed.format(hitBy(logMiss, cap) / probability) + '回');
+  renderHistogram(original, observed, cap);
+}
+
+function updateRewards() {
+  const rows = [...rewards.children];
+  let total = 0;
+  let expected = 0;
+  let valid = true;
+  for (const [index, row] of rows.entries()) {
+    const [chance, value] = row.querySelectorAll('input[type="number"]');
+    row.querySelector('legend').textContent = `報酬 ${index + 1}`;
+    row.querySelector('button').disabled = rows.length === 1;
+    valid = valid && chance.validity.valid && value.validity.valid;
+    total += chance.valueAsNumber;
+    expected += chance.valueAsNumber / 100 * value.valueAsNumber;
+  }
+
+  const complete = valid && Math.abs(total - 100) < 1e-10;
+  addRewardButton.disabled = rows.length >= 8;
+  set('reward-total', valid ? new Intl.NumberFormat('ja-JP', { maximumFractionDigits: 12 }).format(total) + '%' : '—');
+  set('reward-value', valid ? formatter.format(expected) : '—');
+  set('reward-formula', `=SUMPRODUCT(D2:D${rows.length + 1},E2:E${rows.length + 1})`);
+  let warning = '';
+  if (!valid) warning = '確率は0〜100%、価値は0〜10億で入力する。';
+  else if (!complete) warning = '確率の合計が100%ではない。表示値は入力行の「確率×価値」を足した途中結果。';
+  set('reward-warning', warning);
+}
+
+function addReward(name, chance, value, focus = false) {
+  if (rewards.children.length >= 8) return;
+  const row = document.createElement('fieldset');
+  row.className = 'reward-row';
+  row.append(document.createElement('legend'));
+  const fields = [
+    { label: '名前', type: 'text', value: name },
+    { label: '確率（%）', type: 'number', value: chance, max: 100 },
+    { label: '価値', type: 'number', value, max: 1000000000 }
+  ];
+  for (const field of fields) {
+    const label = document.createElement('label');
+    const input = document.createElement('input');
+    label.textContent = field.label;
+    input.type = field.type;
+    input.value = field.value;
+    if (field.type === 'number') {
+      input.min = 0;
+      input.max = field.max;
+      input.step = 'any';
+      input.required = true;
+    }
+    label.append(document.createElement('br'), input);
+    row.append(label);
+  }
+  const remove = document.createElement('button');
+  remove.type = 'button';
+  remove.textContent = '削除';
+  remove.addEventListener('click', () => {
+    const neighbor = row.nextElementSibling || row.previousElementSibling;
+    row.remove();
+    updateRewards();
+    neighbor.querySelector('input').focus();
+  });
+  row.append(remove);
+  rewards.append(row);
+  updateRewards();
+  if (focus) row.querySelector('input').focus();
+}
+
+function updateCharts() {
+  updateProbability();
+  updateSimulation();
+}
+
+rate.addEventListener('input', updateCharts);
+draws.addEventListener('input', updateProbability);
+ceilingMode.addEventListener('change', updateSimulation);
+ceiling.addEventListener('input', updateSimulation);
+seed.addEventListener('input', updateSimulation);
+addRewardButton.addEventListener('click', () => addReward('', 0, 0, true));
+rewards.addEventListener('input', updateRewards);
+window.addEventListener('storage', applyTheme);
+window.addEventListener('resize', () => {
+  if (get('probability-chart').viewBox.baseVal.width === Math.max(240, get('probability-chart').clientWidth)
+    && get('histogram').viewBox.baseVal.width === Math.max(240, get('histogram').clientWidth)) return;
+  updateCharts();
+});
+
+applyTheme();
+addReward('小袋', 80, 10);
+addReward('大袋', 19, 40);
+addReward('宝箱', 1, 440);
+updateCharts();
+if (typeof ResizeObserver !== 'undefined') new ResizeObserver(fitEmbedding).observe(main);
+fitEmbedding();
+</script>
+</body>
+</html>

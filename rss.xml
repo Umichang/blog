@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:09:22 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:47:44 -0000</lastBuildDate>
+    <item>
+      <title>1%を100回引くと、何%の人が当たるか――ゲームプランナーが知っておくべき数学④</title>
+      <link>https://umichang.github.io/blog/game-math-04-at-least-once-expected-value.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-math-04-at-least-once-expected-value.html</guid>
+      <description>当たり1%を100回引く例から、少なくとも1回当たる確率、初当たりまでの平均と中央値、天井、報酬の期待値を読み解く。「ゲームプランナーが知っておくべき数学」第4回。</description>
+      <pubDate>Sun, 06 Dec 2026 00:47:44 -0000</pubDate>
+    </item>
     <item>
       <title>一次・二次・指数・対数を、差と比で見分ける――ゲームプランナーが知っておくべき数学③</title>
       <link>https://umichang.github.io/blog/game-math-03-growth-curves-shapes.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/game-math-01-hits-to-defeat-rounding.html</guid>
       <description>敵を倒すのに必要な発数と撃破時間を手がかりに、強化が効く境目を見つけ、割り算や倍率計算の丸め方を仕様書に落とし込む。「ゲームプランナーが知っておくべき数学」第1回。</description>
       <pubDate>Fri, 04 Dec 2026 03:22:06 -0000</pubDate>
-    </item>
-    <item>
-      <title>審査待ちで、発売日はどうずれるのか――Steamの審査遅延とNextフェス中止から考えるリリース日程</title>
-      <link>https://umichang.github.io/blog/steam-review-backlog-next-fest-release-schedule.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/steam-review-backlog-next-fest-release-schedule.html</guid>
-      <description>Steamの審査の長期化とSteam Nextフェスの中止を手がかりに、再審査や発売直前の延期が告知に及ぼす影響と、提出日から逆算するリリース計画を解説する。</description>
-      <pubDate>Fri, 04 Dec 2026 00:08:48 -0000</pubDate>
     </item>
   </channel>
 </rss>
