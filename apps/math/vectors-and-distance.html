@@ -1,0 +1,369 @@
+<!--
+対応記事: game-math-extra-vectors-coordinates.md
+この文書は、Perplexity、Claude、ChatGPT の3つのAIの支援を受けて著述されたものです。MIT License にて提供されています。
+-->
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>座標・距離・視野の実験</title>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: 16px/1.55 var(--font-body); }
+main { max-width: 68rem; margin: auto; padding: 12px; display: grid; gap: 16px; }
+section { min-width: 0; padding: clamp(12px, 2.5vw, 24px); border: 1px solid var(--color-divider); background: var(--color-surface); }
+h1, h2, h3, p { margin: 0 0 12px; }
+h1 { font-size: 1.45rem; }
+h2 { font-size: 1.25rem; }
+h3 { font-size: 1.05rem; }
+.board-layout, .conversion { display: grid; gap: 16px; }
+@media (min-width: 700px) {
+  .board-layout, .conversion { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+figure { margin: 0; }
+figcaption { margin-top: 6px; font-size: .875rem; }
+svg { display: block; width: 100%; background: var(--color-bg); border: 1px solid var(--color-divider); }
+svg text { pointer-events: none; }
+svg .handle { cursor: grab; touch-action: none; }
+svg.dragging .handle { cursor: grabbing; }
+svg .axis { stroke: var(--color-neutral-600); }
+svg .grid { stroke: var(--color-divider); }
+svg .hit-area { fill: none; stroke: var(--color-text); }
+svg .target-area { stroke-dasharray: .22 .15; }
+svg .overlap { fill: var(--color-accent); fill-opacity: .25; stroke: var(--color-accent-700); }
+svg .vision { fill: var(--color-highlight-bg); opacity: .52; }
+svg text { font-family: var(--font-body); fill: var(--color-text); paint-order: stroke; stroke: var(--color-bg); stroke-width: .13; }
+fieldset { min-width: 0; margin: 0 0 8px; padding: 8px; border: 1px solid var(--color-divider); }
+legend { font-weight: bold; }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; }
+label { display: block; font-size: .875rem; }
+input, select { font: inherit; color: inherit; background: var(--color-bg); border: 1px solid var(--color-divider); border-radius: 0; min-height: 36px; }
+input[type="number"], select { display: block; width: 100%; margin-top: 3px; padding: 4px 6px; }
+:focus-visible { outline: 2px solid var(--color-accent-700); outline-offset: 2px; }
+.results { margin: 12px 0; padding: 8px 12px; border: 1px solid var(--color-divider); background: var(--color-bg); }
+.results p { margin: 4px 0; overflow-wrap: anywhere; }
+#collision[data-hit="true"] { background: var(--color-accent-100); color: var(--color-accent-800); }
+table { width: 100%; border-collapse: collapse; }
+td, th { padding: 6px; border-bottom: 1px solid var(--color-divider); text-align: left; }
+td { overflow-wrap: anywhere; }
+summary { cursor: pointer; font-weight: bold; }
+details[open] summary { margin-bottom: 8px; }
+.error { color: var(--color-accent-800); font-weight: bold; }
+code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<section aria-labelledby="board-title">
+  <h1 id="board-title">盤面で距離と視野を確かめる</h1>
+  <p>駒をドラッグするか、座標を入力する。1目盛りは1マス。右が横の正方向、上が縦の正方向。</p>
+  <div class="board-layout">
+    <figure>
+      <svg id="board" viewBox="-9 -9 18 18" role="img" aria-labelledby="board-description">
+        <title id="board-description">座標の盤面。実線の円が自分、破線の円が相手。</title>
+        <defs>
+          <pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse">
+            <path class="grid" d="M 1 0 H 0 V 1" fill="none" stroke-width=".065"/>
+          </pattern>
+          <marker id="tip" viewBox="0 0 1 1" refX="1" refY=".5" markerWidth="4" markerHeight="4" orient="auto">
+            <path d="M0 0 L1 .5 L0 1Z" fill="context-stroke"/>
+          </marker>
+        </defs>
+        <rect x="-9" y="-9" width="18" height="18" fill="url(#grid)"/>
+        <path class="axis" d="M-9 0 H9 M0 -9 V9" fill="none" stroke-width=".075"/>
+        <path id="sector" class="vision"/>
+        <circle id="self-area" class="hit-area" stroke-width=".09"/>
+        <circle id="other-area" class="hit-area target-area" stroke-width=".09"/>
+        <path id="towards" fill="none" stroke="var(--color-text)" stroke-width=".11" marker-end="url(#tip)"/>
+        <path id="facing" fill="none" stroke="var(--color-accent-700)" stroke-width=".15" marker-end="url(#tip)"/>
+        <g id="self-piece">
+          <text x="-.42" y=".62" font-size=".49">自</text>
+          <circle class="handle" data-piece="self" r=".65" fill="transparent"/>
+          <circle r=".21" fill="var(--color-accent-700)" pointer-events="none"/>
+        </g>
+        <g id="other-piece">
+          <text x=".06" y="-.31" font-size=".49">相</text>
+          <circle class="handle" data-piece="other" r=".65" fill="transparent"/>
+          <circle r=".21" fill="var(--color-text)" pointer-events="none"/>
+        </g>
+        <text x=".13" y=".76" font-size=".49" pointer-events="none">0</text>
+        <text x="7.45" y="-.24" font-size=".49" pointer-events="none">横＋</text>
+        <text x=".18" y="-8.28" font-size=".49" pointer-events="none">縦＋</text>
+      </svg>
+      <figcaption>実線の円は自分、破線は相手。短い赤い矢印は自分の正面。扇形は視野の向きを示し、距離による制限はない。</figcaption>
+    </figure>
+    <div id="board-fields">
+      <fieldset>
+        <legend>自分</legend>
+        <div class="fields">
+          <label>横（マス）<input id="self-x" type="number" min="-8" max="8" step="any" value="0" required></label>
+          <label>縦（マス）<input id="self-y" type="number" min="-8" max="8" step="any" value="0" required></label>
+          <label>半径（マス）<input id="self-radius" type="number" min="0.01" max="16" step="any" value="2" required></label>
+          <label>正面の向き（度）<input id="heading" type="number" min="-360" max="360" step="any" value="0" required></label>
+          <label>視野の全体（度）<input id="field" type="number" min="0" max="360" step="any" value="120" required></label>
+        </div>
+        <p style="margin: 8px 0 0">正面は右が0度、上が90度。</p>
+      </fieldset>
+      <fieldset>
+        <legend>相手</legend>
+        <div class="fields">
+          <label>横（マス）<input id="other-x" type="number" min="-8" max="8" step="any" value="3" required></label>
+          <label>縦（マス）<input id="other-y" type="number" min="-8" max="8" step="any" value="4" required></label>
+          <label>半径（マス）<input id="other-radius" type="number" min="0.01" max="16" step="any" value="3" required></label>
+        </div>
+      </fieldset>
+    </div>
+  </div>
+  <p id="board-error" class="error" role="status" hidden>座標は−8〜8マス、半径は0.01〜16マス、正面は−360〜360度、視野は0〜360度で入力する。</p>
+  <div id="board-results" class="results" aria-live="polite">
+    <p id="offset"></p>
+    <p id="distance"></p>
+    <p id="collision"></p>
+    <p id="visibility"></p>
+  </div>
+  <details>
+    <summary>Excelの式</summary>
+    <p>A2・B2は自分の横・縦、A3・B3は相手の横・縦。C2・C3は各半径、D2は正面の向き、E2は視野の全体（ともに度）。</p>
+    <table>
+      <thead><tr><th>計算</th><th>セル参照の式</th></tr></thead>
+      <tbody>
+        <tr><td>横・縦の差</td><td><code>=A3-A2</code> ／ <code>=B3-B2</code></td></tr>
+        <tr><td>距離</td><td><code>=SQRT((A3-A2)^2+(B3-B2)^2)</code></td></tr>
+        <tr><td>距離の二乗</td><td>F2に <code>=SUMXMY2(A3:B3,A2:B2)</code></td></tr>
+        <tr><td>重なるか</td><td><code>=F2&lt;(C2+C3)^2-8*2^-52*MAX(F2,(C2+C3)^2)</code></td></tr>
+        <tr><td>内積</td><td>G2に <code>=IF(F2=0,"",(COS(RADIANS(D2))*(A3-A2)+SIN(RADIANS(D2))*(B3-B2))/SQRT(F2))</code></td></tr>
+        <tr><td>視野の境目</td><td>H2に <code>=COS(RADIANS(E2/2))</code></td></tr>
+        <tr><td>視野に入るか</td><td><code>=IF(F2=0,"判定なし",G2&gt;=H2-1E-14)</code></td></tr>
+        <tr><td>正面との角度</td><td><code>=IF(F2=0,"",DEGREES(ACOS(MAX(-1,MIN(1,G2)))))</code></td></tr>
+      </tbody>
+    </table>
+  </details>
+</section>
+
+<section aria-labelledby="movement-title">
+  <h2 id="movement-title">斜めに1秒進む</h2>
+  <p>この実験は上の盤面とは連動しない。まっすぐ進む速さは1マス毎秒。</p>
+  <div class="fields">
+    <label>方向の入力
+      <select id="direction">
+        <option value="right">右</option>
+        <option value="up">上</option>
+        <option value="diagonal" selected>右上</option>
+      </select>
+    </label>
+    <label>矢印の長さ
+      <select id="normalize">
+        <option value="raw">そろえない</option>
+        <option value="unit">1にそろえる</option>
+      </select>
+    </label>
+  </div>
+  <div class="results" aria-live="polite">
+    <p id="movement"></p>
+    <p>Excel <code id="movement-formula"></code></p>
+  </div>
+</section>
+
+<section aria-labelledby="conversion-title">
+  <h2 id="conversion-title">エンジンの軸と単位を換算する</h2>
+  <p>この換算と軸の表は上の盤面とは連動しない。どちらかの座標を入力すると、同じ原点を基準にもう一方が更新される。</p>
+  <div class="conversion">
+    <fieldset id="unity">
+      <legend>Unity（メートル）</legend>
+      <div class="fields">
+        <label>右・X<input id="unity-right" type="number" step="any" value="1" required></label>
+        <label>上・Y<input id="unity-up" type="number" step="any" value="2" required></label>
+        <label>前・Z<input id="unity-forward" type="number" step="any" value="3" required></label>
+      </div>
+    </fieldset>
+    <fieldset id="unreal">
+      <legend>Unreal Engine（センチメートル）</legend>
+      <div class="fields">
+        <label>前・X<input id="unreal-forward" type="number" step="any" value="300" required></label>
+        <label>右・Y<input id="unreal-right" type="number" step="any" value="100" required></label>
+        <label>上・Z<input id="unreal-up" type="number" step="any" value="200" required></label>
+      </div>
+    </fieldset>
+  </div>
+  <p id="conversion-error" class="error" role="status" hidden>換算できる範囲の数を入力する。</p>
+  <table>
+    <thead><tr><th scope="col">方向</th><th scope="col">Unity</th><th scope="col">Unreal Engine</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">前</th><td>+Z</td><td>+X</td></tr>
+      <tr><th scope="row">右</th><td>+X</td><td>+Y</td></tr>
+      <tr><th scope="row">上</th><td>+Y</td><td>+Z</td></tr>
+    </tbody>
+  </table>
+  <p style="margin: 8px 0 0">Excelでは同じ方向のセルを参照する。メートルからセンチメートルは <code>=A2*100</code>、逆方向は <code>=A2/100</code>。</p>
+</section>
+</main>
+<script>
+'use strict';
+
+const get = (id) => document.getElementById(id);
+const root = document.documentElement;
+const main = document.querySelector('main');
+const board = get('board');
+const displayNumber = new Intl.NumberFormat('ja-JP', { maximumFractionDigits: 6 });
+const format = (number) => displayNumber.format(number === 0 ? 0 : number);
+const radians = (degrees) => degrees * Math.PI / 180;
+const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+const boardFields = [...get('board-fields').querySelectorAll('input')];
+
+function pointOnRay(x, y, angle, length) {
+  return [x + Math.cos(angle) * length, -y - Math.sin(angle) * length];
+}
+
+function drawBoard(x, y, radius, otherX, otherY, otherRadius, heading, field, overlaps) {
+  const angle = radians(heading);
+  const halfField = radians(field / 2);
+  const center = [x, -y];
+  const reach = 26;
+  const start = pointOnRay(x, y, angle + halfField, reach);
+  const end = pointOnRay(x, y, angle - halfField, reach);
+  let sector = `M ${center} L ${start} A ${reach} ${reach} 0 ${Number(field > 180)} 1 ${end} Z`;
+  if (field === 360) sector = 'M-9 -9 H9 V9 H-9 Z';
+  get('sector').setAttribute('d', field === 0 ? '' : sector);
+  get('facing').setAttribute('d', `M ${center} L ${pointOnRay(x, y, angle, 1.6)}`);
+  get('towards').setAttribute('d', x === otherX && y === otherY ? '' : `M ${center} L ${otherX},${-otherY}`);
+
+  for (const [piece, px, py, r] of [['self', x, y, radius], ['other', otherX, otherY, otherRadius]]) {
+    const circle = get(piece + '-area');
+    circle.setAttribute('cx', px);
+    circle.setAttribute('cy', -py);
+    circle.setAttribute('r', r);
+    circle.classList.toggle('overlap', overlaps);
+    get(piece + '-piece').setAttribute('transform', `translate(${px} ${-py})`);
+  }
+}
+
+function updateBoard() {
+  const valid = boardFields.every((input) => input.validity.valid);
+  get('board-error').hidden = valid;
+  get('board-results').hidden = !valid;
+  board.style.opacity = valid ? '' : '.35';
+  if (!valid) return;
+
+  const [x, y, radius, heading, field, otherX, otherY, otherRadius] =
+    boardFields.map((input) => input.valueAsNumber);
+  const dx = otherX - x;
+  const dy = otherY - y;
+  const squared = dx * dx + dy * dy;
+  const distance = Math.sqrt(squared);
+  const radiusSum = radius + otherRadius;
+  const radiusSquared = radiusSum ** 2;
+  // 小数座標で生じる演算誤差の範囲を接触として扱う。
+  const touching = Math.abs(squared - radiusSquared) <= 8 * Number.EPSILON * Math.max(squared, radiusSquared);
+  const overlaps = !touching && squared < radiusSquared;
+  const angle = radians(heading);
+  const threshold = field === 180 ? 0 : Math.cos(radians(field / 2));
+  const dot = distance === 0 ? null : clamp((Math.cos(angle) * dx + Math.sin(angle) * dy) / distance, -1, 1);
+  const inside = dot !== null && dot >= threshold - 1e-14;
+
+  drawBoard(x, y, radius, otherX, otherY, otherRadius, heading, field, overlaps);
+  get('offset').textContent = `自分から相手への差　横 ${format(dx)}、縦 ${format(dy)} マス`;
+  get('distance').textContent = `距離 ${format(distance)} マス ／ 距離の二乗 ${format(squared)} マス²`;
+  const collision = get('collision');
+  collision.textContent = `当たり判定　${overlaps ? '重なる' : touching ? '接する（重ならない）' : '離れている'} ／ 半径の和 ${format(radiusSum)} マス`;
+  collision.dataset.hit = overlaps;
+  const visibility = dot === null ? '同じ位置のため判定なし' : inside ? '視野の内側' : '視野の外側';
+  const dotText = dot === null ? 'なし' : format(Math.abs(dot) < 1e-14 ? 0 : dot);
+  get('visibility').textContent = `${visibility} ／ 内積 ${dotText} ／ 境目 ${format(threshold)}`;
+}
+
+let drag;
+board.addEventListener('pointerdown', (event) => {
+  const piece = event.target.dataset.piece;
+  if (!piece || event.button !== 0 || drag) return;
+  drag = { piece, id: event.pointerId };
+  board.setPointerCapture(event.pointerId);
+  board.classList.add('dragging');
+});
+board.addEventListener('pointermove', (event) => {
+  if (drag?.id !== event.pointerId) return;
+  const matrix = board.getScreenCTM();
+  if (!matrix) return;
+  const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
+  get(drag.piece + '-x').value = clamp(Math.round(point.x), -8, 8);
+  get(drag.piece + '-y').value = clamp(Math.round(-point.y), -8, 8);
+  updateBoard();
+});
+board.addEventListener('lostpointercapture', (event) => {
+  if (drag?.id !== event.pointerId) return;
+  drag = undefined;
+  board.classList.remove('dragging');
+});
+
+function updateMovement() {
+  const direction = get('direction').value;
+  const horizontal = Number(direction !== 'up');
+  const vertical = Number(direction !== 'right');
+  const rawDistance = Math.hypot(horizontal, vertical);
+  const normalize = get('normalize').value === 'unit';
+  const divisor = normalize ? rawDistance : 1;
+  const distance = normalize ? 1 : rawDistance;
+  get('movement').textContent = `1秒で ${format(distance)} マス（横 ${format(horizontal / divisor)}、縦 ${format(vertical / divisor)}）`;
+  const lengthFormula = `SQRT(${horizontal}^2+${vertical}^2)`;
+  get('movement-formula').textContent = normalize ? `=${lengthFormula}/${lengthFormula}` : `=${lengthFormula}`;
+}
+
+const directions = ['right', 'up', 'forward'];
+function updateConversion(source, destination, toCentimeters) {
+  const values = directions.map((direction) => get(source + '-' + direction).valueAsNumber);
+  const converted = values.map((value) => toCentimeters ? value * 100 : value / 100);
+  const valid = converted.every(Number.isFinite) && values.every((value, i) => value === 0 || converted[i] !== 0);
+  get('conversion-error').hidden = valid;
+  directions.forEach((direction, i) => {
+    // Excelと同じく15桁を表示し、100倍・100分の1で生じる端数を抑える。
+    const rounded = Number(converted[i].toPrecision(15));
+    get(destination + '-' + direction).value = valid ? (Number.isFinite(rounded) ? rounded : converted[i]) : '';
+  });
+}
+
+function applyTheme() {
+  let preference;
+  try {
+    preference = localStorage.getItem('theme-preference');
+  } catch {
+    preference = 'system';
+  }
+  root.dataset.theme = ['light', 'dark'].includes(preference) ? preference : 'system';
+}
+
+function fitEmbedding() {
+  try {
+    const frame = window.frameElement;
+    if (!frame) return;
+    const contentHeight = Math.ceil(main.getBoundingClientRect().height);
+    // 枠を縮める場合は、現在のビューポートが scrollHeight の下限になるのを防ぐ。
+    if (contentHeight < window.innerHeight) frame.style.height = contentHeight + 'px';
+    const height = root.scrollHeight + 'px';
+    if (frame.style.height !== height) frame.style.height = height;
+  } catch {
+    // 別オリジンなどで枠にアクセスできない環境では表示枠を変更しない。
+  }
+}
+
+get('board-fields').addEventListener('input', updateBoard);
+get('direction').addEventListener('change', updateMovement);
+get('normalize').addEventListener('change', updateMovement);
+get('unity').addEventListener('input', () => updateConversion('unity', 'unreal', true));
+get('unreal').addEventListener('input', () => updateConversion('unreal', 'unity', false));
+window.addEventListener('storage', applyTheme);
+
+applyTheme();
+updateBoard();
+updateMovement();
+try {
+  if (window.frameElement && typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(fitEmbedding).observe(main);
+    fitEmbedding();
+  }
+} catch {
+  // 枠を取得できない環境でも単独ページとして動作する。
+}
+</script>
+</body>
+</html>

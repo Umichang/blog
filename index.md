@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [位置と向きを数で仕様に書く――ゲームプランナーが知っておくべき数学 番外編](game-math-extra-vectors-coordinates.md) 🟢
 - [平均だけでは、真ん中の人が見えない――ゲームプランナーが知っておくべき数学⑤](game-math-05-beyond-the-average.md) 🟢
 - [1%を100回引くと、何%の人が当たるか――ゲームプランナーが知っておくべき数学④](game-math-04-at-least-once-expected-value.md) 🟢
 - [6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？](2026adv/day06-net-slang-w-origin.md) 🟢
 - [一次・二次・指数・対数を、差と比で見分ける――ゲームプランナーが知っておくべき数学③](game-math-03-growth-curves-shapes.md) 🟢
-- [5日目：任天堂は花札の会社から始まった。そして、今も作っている](2026adv/day05-nintendo-hanafuda-company.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -402,6 +402,7 @@
 - 第3回：[一次・二次・指数・対数を、差と比で見分ける――ゲームプランナーが知っておくべき数学③](game-math-03-growth-curves-shapes.md) 🟢
 - 第4回：[1%を100回引くと、何%の人が当たるか――ゲームプランナーが知っておくべき数学④](game-math-04-at-least-once-expected-value.md) 🟢
 - 第5回：[平均だけでは、真ん中の人が見えない――ゲームプランナーが知っておくべき数学⑤](game-math-05-beyond-the-average.md) 🟢
+- 番外編：[位置と向きを数で仕様に書く――ゲームプランナーが知っておくべき数学 番外編](game-math-extra-vectors-coordinates.md) 🟢
 
 ### 🧪 品質保証・デバッグ・リリース
 
