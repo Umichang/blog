@@ -30,18 +30,18 @@
 | 日 | 月 | 火 | 水 | 木 | 金 | 土 |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.html "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | [2](2026adv/day02-famicom-blowing-cartridges.html "2日目：ファミコンのカセットは、息を吹きかけると直る？") | [3](2026adv/day03-discord-started-as-game-studio.html "3日目：Discordは、ゲームを作る会社から始まった") | [4](2026adv/day04-slack-flickr-started-as-games.html "4日目：SlackもFlickrも、ゲームを作る途中で生まれた") | [5](2026adv/day05-nintendo-hanafuda-company.html "5日目：任天堂は花札の会社から始まった。そして、今も作っている") |
-| [6](2026adv/day06-net-slang-w-origin.html "6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？") | 7 | 8 | 9 | 10 | 11 | 12 |
+| [6](2026adv/day06-net-slang-w-origin.html "6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？") | [7](2026adv/day07-puckman-to-pacman.html "7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？") | 8 | 9 | 10 | 11 | 12 |
 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
 | 20 | 21 | 22 | 23 | 24 | 25 |  |
 
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？](2026adv/day07-puckman-to-pacman.md) 🟢
 - [位置と向きを数で仕様に書く――ゲームプランナーが知っておくべき数学 番外編](game-math-extra-vectors-coordinates.md) 🟢
 - [平均だけでは、真ん中の人が見えない――ゲームプランナーが知っておくべき数学⑤](game-math-05-beyond-the-average.md) 🟢
 - [1%を100回引くと、何%の人が当たるか――ゲームプランナーが知っておくべき数学④](game-math-04-at-least-once-expected-value.md) 🟢
 - [6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？](2026adv/day06-net-slang-w-origin.md) 🟢
-- [一次・二次・指数・対数を、差と比で見分ける――ゲームプランナーが知っておくべき数学③](game-math-03-growth-curves-shapes.md) 🟢
 
 <!-- recent-articles:end -->
 
