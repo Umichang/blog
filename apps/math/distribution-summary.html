@@ -1,0 +1,438 @@
+<!--
+対応記事: game-math-05-beyond-the-average.md
+この文書は、Perplexity、Claude、ChatGPT の3つのAIの支援を受けて著述されたものです。MIT License にて提供されています。
+-->
+<!doctype html>
+<html lang="ja" data-theme="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分布と代表値の計算機</title>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--color-bg); color: var(--color-text); font: 1rem/1.55 var(--font-body); }
+  main { max-width: 66rem; margin: auto; padding: clamp(.5rem, 2vw, 1.25rem); }
+  section { padding: clamp(.75rem, 2vw, 1.5rem); border: 1px solid var(--color-divider); background: var(--color-surface); }
+  section + section { margin-top: 1rem; }
+  h1, h2, h3 { margin: 0 0 .6rem; line-height: 1.35; }
+  h1, h2 { font-size: 1.35rem; }
+  h3 { font-size: 1rem; }
+  p { margin: .5rem 0 .8rem; }
+  .controls { display: flex; flex-wrap: wrap; align-items: end; gap: .7rem 1.25rem; margin-bottom: .8rem; }
+  .field { display: grid; gap: .3rem; }
+  input, select, textarea { font: inherit; color: inherit; accent-color: var(--color-accent); }
+  input[type="number"], select, textarea { background: var(--color-bg); border: 1px solid var(--color-divider); padding: .35rem .5rem; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  textarea { width: 100%; min-height: 5rem; resize: vertical; }
+  .note { font-size: .88rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
+  figure { min-width: 0; margin: 0; }
+  figcaption { font-size: .88rem; }
+  svg { display: block; width: 100%; background: var(--color-bg); }
+  svg text { fill: currentColor; font-size: 11px; }
+  .axis { stroke: var(--color-divider); }
+  .bar, .box { fill: var(--color-accent); }
+  .mark { stroke: currentColor; stroke-width: 2; }
+  .median-mark { stroke: var(--color-bg); stroke-width: 2; }
+  .average-line { stroke: var(--color-accent); stroke-width: 3; }
+  .median-line { stroke: currentColor; stroke-width: 2; stroke-dasharray: 6 4; }
+  .table-wrap { margin: .8rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+  th, td { padding: .25rem .35rem; border-bottom: 1px solid var(--color-divider); text-align: left; overflow-wrap: anywhere; }
+  tbody th { font-weight: normal; }
+  td.value { font-variant-numeric: tabular-nums; }
+  code { font-size: .82rem; }
+  input[type="number"] { width: 9rem; max-width: 100%; }
+  input[type="range"] { width: 100%; margin-inline: 0; }
+  .comparison { max-width: 36rem; }
+</style>
+</head>
+<body>
+<main>
+  <section aria-labelledby="main-title">
+    <h1 id="main-title">分布を作って、代表値を比べる</h1>
+    <div class="controls">
+      <label class="field" for="example">例のデータ
+        <select id="example">
+          <option value="times">本文のクリア時間（分）</option>
+          <option value="payments">本文の課金額（円）</option>
+          <option value="custom" disabled>貼り付けたデータ</option>
+        </select>
+      </label>
+      <label for="zeros"><input type="checkbox" id="zeros" checked> 0を集計に含める</label>
+    </div>
+    <label for="data">数値の貼り付け（最大1,000個）</label>
+    <p id="input-help" class="note">カンマ、空白、改行で区切る。入力したデータはこのページの中だけで計算し、どこにも送信しない。</p>
+    <textarea id="data" aria-describedby="input-help" spellcheck="false" autocomplete="off"></textarea>
+    <p id="status" class="note" role="status"></p>
+    <div class="table-wrap">
+      <table aria-label="代表値とExcelの式">
+        <thead><tr><th scope="col">指標</th><th scope="col">結果</th><th scope="col">Excelの式</th></tr></thead>
+        <tbody id="stats"></tbody>
+      </table>
+      <p class="note">式の「範囲」には集計対象だけを指定する。パーセンタイルと四分位数は、両端を含むExcelの PERCENTILE.INC と QUARTILE.INC に合わせ、値の間は線形補間する。最頻値が複数ある場合、ここではすべて表示する。Excelの MODE.SNGL は最初の1つだけを返すので、複数を求めるときは MODE.MULT を使う。</p>
+    </div>
+    <div class="grid">
+      <figure>
+        <h3>ヒストグラム</h3>
+        <svg id="histogram" role="img" aria-label="入力した数値のヒストグラム"></svg>
+        <figcaption>横軸は入力値、縦軸は件数。各区間は左端を含む。最後の区間は右端も含む。</figcaption>
+        <details><summary>区間ごとの件数</summary><ul id="bins"></ul></details>
+      </figure>
+      <figure>
+        <h3>箱ひげ図</h3>
+        <svg id="boxplot" role="img" aria-label="最小値、四分位数、最大値を示す箱ひげ図"></svg>
+        <figcaption>ひげの両端は最小値と最大値、箱の左右は25%と75%の位置、箱の中の線は中央値。</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section aria-labelledby="outlier-title">
+    <h2 id="outlier-title">外れ値を1つ足す</h2>
+    <p>この枠は上の入力とは連動しない。本文の課金額10人分（0、0、0、100、100、100、200、200、300、500円）に、もう一人の課金額を加える。</p>
+    <label class="field" for="outlier-range">追加する金額（円、スライダー）
+      <input type="range" id="outlier-range" min="0" max="20000" step="1" value="9500">
+    </label>
+    <label class="field" for="outlier-number">追加する金額（円、数値入力）
+      <input type="number" id="outlier-number" min="0" max="20000" step="1" value="9500" required aria-describedby="outlier-error">
+    </label>
+    <p class="note" id="outlier-error" role="status" hidden>0〜20,000円の整数を入力する。</p>
+    <div class="table-wrap comparison">
+      <table aria-label="一人を加える前後の比較">
+        <thead><tr><th scope="col">比較</th><th scope="col">平均（円）</th><th scope="col">中央値（円）</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">外れ値なし（10人）</th><td id="base-average"></td><td id="base-median"></td></tr>
+          <tr><th scope="row">追加後（11人）</th><td id="added-average"></td><td id="added-median"></td></tr>
+        </tbody>
+      </table>
+      <p class="note">Excelでは、10人分と追加後の11人分のそれぞれを範囲に指定する。<code>=AVERAGE(範囲)</code>、<code>=MEDIAN(範囲)</code></p>
+    </div>
+    <figure>
+      <svg id="outlier-chart" role="img" aria-label="追加する金額に対する平均と中央値の変化"></svg>
+      <figcaption>実線は平均、破線は中央値。丸印は現在の金額を加えたときの位置を示す。</figcaption>
+    </figure>
+  </section>
+</main>
+<script>
+'use strict';
+
+const get = id => document.getElementById(id);
+const root = document.documentElement;
+const main = document.querySelector('main');
+const examples = {
+  times: [10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30],
+  payments: [0, 0, 0, 100, 100, 100, 200, 200, 300, 500, 9500]
+};
+const basePayments = examples.payments.slice(0, -1);
+const input = get('data');
+const example = get('example');
+const range = get('outlier-range');
+const amount = get('outlier-number');
+const number = new Intl.NumberFormat('ja-JP', { maximumFractionDigits: 4 });
+const scientific = new Intl.NumberFormat('ja-JP', { notation: 'scientific', maximumFractionDigits: 3 });
+
+function format(value) {
+  const magnitude = Math.abs(value);
+  if (!Number.isFinite(value)) return '表示範囲外';
+  if (magnitude >= 1e9 || (magnitude > 0 && magnitude < .0001)) return scientific.format(value);
+  return number.format(value);
+}
+
+function applyTheme() {
+  let preference;
+  try {
+    preference = localStorage.getItem('theme-preference');
+  } catch {
+    preference = 'system';
+  }
+  root.dataset.theme = ['light', 'dark'].includes(preference) ? preference : 'system';
+}
+
+function fitEmbedding() {
+  try {
+    const frame = window.frameElement;
+    if (!frame) return;
+    // 短くなった場合は、表示枠の高さが scrollHeight の下限になるのを防ぐ。
+    const contentHeight = Math.ceil(main.getBoundingClientRect().height);
+    if (contentHeight < window.innerHeight) frame.style.height = contentHeight + 'px';
+    const height = root.scrollHeight + 'px';
+    if (frame.style.height !== height) frame.style.height = height;
+  } catch {
+    // 親の表示枠にアクセスできない場合は高さを変更しない。
+  }
+}
+
+function readValues(text, includeZero) {
+  const tokens = text.split(/[,\s]+/u).filter(Boolean);
+  const values = [];
+  const decimal = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i;
+  let invalid = 0;
+  let extra = 0;
+  for (const token of tokens) {
+    const value = Number(token);
+    if (!decimal.test(token) || !Number.isFinite(value)) {
+      invalid++;
+    } else if (values.length === 1000) {
+      extra++;
+    } else {
+      values.push(value);
+    }
+  }
+  const included = includeZero ? values : values.filter(value => value !== 0);
+  return { included, invalid, extra, removedZeros: values.length - included.length };
+}
+
+function average(values) {
+  const sum = values.reduce((total, value) => total + value, 0);
+  if (Number.isFinite(sum)) return sum / values.length;
+  const scale = values.reduce((max, value) => Math.max(max, Math.abs(value)), 0);
+  return average(values.map(value => value / scale)) * scale;
+}
+
+function interpolate(left, right, fraction) {
+  if (fraction === 0) return left;
+  const difference = right - left;
+  if (Number.isFinite(difference)) return left + difference * fraction;
+  return left * (1 - fraction) + right * fraction;
+}
+
+function percentile(sorted, fraction) {
+  const position = (sorted.length - 1) * fraction;
+  const lower = Math.floor(position);
+  return interpolate(sorted[lower], sorted[Math.ceil(position)], position - lower);
+}
+
+function modes(sorted) {
+  const counts = new Map();
+  for (const value of sorted) counts.set(value, (counts.get(value) || 0) + 1);
+  const max = Math.max(...counts.values());
+  if (max < 2) return [];
+  return [...counts.keys()].filter(value => counts.get(value) === max);
+}
+
+const rows = [
+  ['件数', '=COUNT(範囲)'],
+  ['平均', '=AVERAGE(範囲)'],
+  ['中央値（50%）', '=MEDIAN(範囲)'],
+  ['最頻値', '=MODE.SNGL(範囲)'],
+  ['トリム平均（上下各10%）', '=TRIMMEAN(範囲,0.2)'],
+  ['最小値', '=MIN(範囲)'],
+  ['最大値', '=MAX(範囲)'],
+  ['10%の位置', '=PERCENTILE.INC(範囲,0.1)'],
+  ['25%の位置', '=QUARTILE.INC(範囲,1)'],
+  ['75%の位置', '=QUARTILE.INC(範囲,3)'],
+  ['90%の位置', '=PERCENTILE.INC(範囲,0.9)'],
+  ['四分位範囲', '=QUARTILE.INC(範囲,3)-QUARTILE.INC(範囲,1)']
+];
+
+const resultCells = rows.map(([name, formula]) => {
+  const row = get('stats').insertRow();
+  const heading = document.createElement('th');
+  heading.scope = 'row';
+  heading.textContent = name;
+  row.append(heading);
+  const result = row.insertCell();
+  result.className = 'value';
+  const code = document.createElement('code');
+  code.textContent = formula;
+  row.insertCell().append(code);
+  return result;
+});
+
+function summarize(sorted) {
+  const count = sorted.length;
+  if (!count) return ['0', ...Array(rows.length - 1).fill('—')];
+  const trim = Math.floor(count / 10);
+  const frequent = modes(sorted);
+  const first = percentile(sorted, .25);
+  const third = percentile(sorted, .75);
+  return [
+    format(count), format(average(sorted)), format(percentile(sorted, .5)),
+    frequent.length ? frequent.map(format).join('、') : 'なし',
+    format(average(sorted.slice(trim, count - trim))), format(sorted[0]), format(sorted[count - 1]),
+    format(percentile(sorted, .1)), format(first), format(third),
+    format(percentile(sorted, .9)), format(third - first)
+  ];
+}
+
+function shape(svg, tag, attributes, label) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+  if (label !== undefined) node.textContent = label;
+  svg.append(node);
+  return node;
+}
+
+function chart(id, height) {
+  const svg = get(id);
+  const width = Math.max(240, Math.round(svg.clientWidth));
+  svg.setAttribute('viewBox', [0, 0, width, height].join(' '));
+  svg.replaceChildren();
+  return { svg, width };
+}
+
+function line(svg, x1, y1, x2, y2, style) {
+  return shape(svg, 'line', { x1, y1, x2, y2, class: style });
+}
+
+function label(svg, x, y, text, anchor = 'middle') {
+  shape(svg, 'text', { x, y, 'text-anchor': anchor }, text);
+}
+
+function fractionInRange(value, low, high) {
+  if (low === high) return .5;
+  const span = high - low;
+  if (Number.isFinite(span)) return (value - low) / span;
+  return (value / 2 - low / 2) / (high / 2 - low / 2);
+}
+
+function drawDistribution(sorted) {
+  const histogram = chart('histogram', 154);
+  const box = chart('boxplot', 154);
+  const binList = get('bins');
+  binList.replaceChildren();
+  if (!sorted.length) {
+    for (const { svg, width } of [histogram, box]) label(svg, width / 2, 80, '集計対象の数値がない');
+    return;
+  }
+
+  const low = sorted[0];
+  const high = sorted[sorted.length - 1];
+  const distinct = low !== high;
+  const binCount = distinct ? Math.min(12, Math.ceil(Math.sqrt(sorted.length))) : 1;
+  const bins = Array(binCount).fill(0);
+  for (const value of sorted) {
+    const index = Math.min(binCount - 1, Math.floor(fractionInRange(value, low, high) * binCount));
+    bins[index]++;
+  }
+  const peak = Math.max(...bins);
+  const left = 43;
+  const right = histogram.width - 42;
+  const step = (right - left) / binCount;
+  line(histogram.svg, left, 18, left, 115, 'axis');
+  line(histogram.svg, left, 115, right, 115, 'axis');
+  label(histogram.svg, left - 5, 20, format(peak), 'end');
+  label(histogram.svg, left - 5, 118, '0', 'end');
+  bins.forEach((count, index) => {
+    const height = 97 * count / peak;
+    const start = interpolate(low, high, index / binCount);
+    const end = interpolate(low, high, (index + 1) / binCount);
+    const interval = distinct
+      ? format(start) + '以上 ' + format(end) + (index === binCount - 1 ? '以下' : '未満')
+      : format(low);
+    const description = interval + '：' + format(count) + '件';
+    const bar = shape(histogram.svg, 'rect', { x: left + step * index + 1, y: 115 - height, width: step - 2, height, class: 'bar' });
+    shape(bar, 'title', {}, description);
+    const item = document.createElement('li');
+    item.textContent = description;
+    binList.append(item);
+  });
+  if (distinct) {
+    label(histogram.svg, left, 135, format(low));
+    label(histogram.svg, right, 135, format(high));
+  } else {
+    label(histogram.svg, (left + right) / 2, 135, format(low));
+  }
+
+  const boxX = value => 43 + (box.width - 85) * fractionInRange(value, low, high);
+  const first = boxX(percentile(sorted, .25));
+  const median = boxX(percentile(sorted, .5));
+  const third = boxX(percentile(sorted, .75));
+  line(box.svg, boxX(low), 68, boxX(high), 68, 'mark');
+  line(box.svg, boxX(low), 56, boxX(low), 80, 'mark');
+  line(box.svg, boxX(high), 56, boxX(high), 80, 'mark');
+  shape(box.svg, 'rect', { x: first, y: 47, width: Math.max(1, third - first), height: 42, class: 'box' });
+  line(box.svg, median, 47, median, 89, third - first < 2 ? 'mark' : 'median-mark');
+  label(box.svg, boxX(low), 111, format(low));
+  if (distinct) label(box.svg, boxX(high), 111, format(high));
+}
+
+function updateDistribution() {
+  const { included, invalid, extra, removedZeros } = readValues(input.value, get('zeros').checked);
+  const sorted = included.sort((a, b) => a - b);
+  get('status').textContent = '集計 ' + format(sorted.length) + '件 ／ 数値以外 ' + format(invalid)
+    + '件を無視 ／ 上限超過 ' + format(extra) + '件 ／ 0の除外 ' + format(removedZeros) + '件';
+  summarize(sorted).forEach((value, index) => { resultCells[index].textContent = value; });
+  drawDistribution(sorted);
+}
+
+function withOutlier(value) {
+  return [...basePayments, value].sort((a, b) => a - b);
+}
+
+function drawOutlier() {
+  const current = range.valueAsNumber;
+  const added = withOutlier(current);
+  const currentAverage = average(added);
+  const currentMedian = percentile(added, .5);
+  get('added-average').textContent = format(currentAverage);
+  get('added-median').textContent = format(currentMedian);
+
+  const { svg, width } = chart('outlier-chart', 218);
+  const x = value => 52 + value / Number(range.max) * (width - 101);
+  const y = value => 156 - value / 2000 * 124;
+  for (const tick of [0, 500, 1000, 1500, 2000]) {
+    line(svg, x(0), y(tick), x(20000), y(tick), 'axis');
+    label(svg, x(0) - 7, y(tick) + 4, format(tick), 'end');
+  }
+  for (const tick of [0, 10000, 20000]) {
+    label(svg, x(tick), 177, format(tick));
+  }
+  label(svg, x(0), 16, '平均・中央値（円）', 'start');
+  label(svg, width / 2, 204, '追加する金額（円）');
+  line(svg, x(0), y(average(withOutlier(0))), x(20000), y(average(withOutlier(20000))), 'average-line');
+  const medianPoints = [...new Set(basePayments), Number(range.max)];
+  shape(svg, 'polyline', {
+    points: medianPoints.map(value => [x(value), y(percentile(withOutlier(value), .5))].join(',')).join(' '),
+    fill: 'none',
+    class: 'median-line'
+  });
+  shape(svg, 'circle', { cx: x(current), cy: y(currentAverage), r: 4, class: 'bar' });
+  shape(svg, 'circle', { cx: x(current), cy: y(currentMedian), r: 4, fill: 'currentColor' });
+}
+
+function loadExample() {
+  input.value = examples[example.value].join(', ');
+  updateDistribution();
+}
+
+input.addEventListener('input', () => {
+  example.value = 'custom';
+  updateDistribution();
+});
+example.addEventListener('change', loadExample);
+get('zeros').addEventListener('change', updateDistribution);
+range.addEventListener('input', () => {
+  amount.value = range.value;
+  get('outlier-error').hidden = true;
+  drawOutlier();
+});
+amount.addEventListener('input', () => {
+  const valid = amount.validity.valid;
+  get('outlier-error').hidden = valid;
+  if (!valid) return;
+  range.value = amount.value;
+  drawOutlier();
+});
+window.addEventListener('storage', applyTheme);
+let layoutWidth = main.clientWidth;
+if (typeof ResizeObserver !== 'undefined') {
+  new ResizeObserver(() => {
+    if (layoutWidth !== main.clientWidth) {
+      layoutWidth = main.clientWidth;
+      updateDistribution();
+      drawOutlier();
+    }
+    fitEmbedding();
+  }).observe(main);
+}
+
+applyTheme();
+loadExample();
+get('base-average').textContent = format(average(basePayments));
+get('base-median').textContent = format(percentile(basePayments, .5));
+drawOutlier();
+fitEmbedding();
+</script>
+</body>
+</html>
