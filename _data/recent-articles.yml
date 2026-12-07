@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day08-polybius.md
+  published_at: '2026-12-07T22:43:41Z'
 - path: tcg-making-01-what-decides-win-and-loss.md
   published_at: '2026-12-07T11:17:11Z'
 - path: 2026adv/day07-puckman-to-pacman.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-06T11:03:43Z'
 - path: game-math-05-beyond-the-average.md
   published_at: '2026-12-06T08:56:19Z'
-- path: game-math-04-at-least-once-expected-value.md
-  published_at: '2026-12-06T00:47:44Z'

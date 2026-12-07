@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:17:11 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:43:41 -0000</lastBuildDate>
+    <item>
+      <title>8日目：幻のアーケードゲーム『Polybius』</title>
+      <link>https://umichang.github.io/blog/2026adv/day08-polybius.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day08-polybius.html</guid>
+      <description>1981年のポートランドに現れ、遊んだ人に異変を起こして消えたという『Polybius』。編者とガウディが伝説の記録と実在の事件をたどり、ゲームの噂が育つ面白さを考える。</description>
+      <pubDate>Mon, 07 Dec 2026 22:43:41 -0000</pubDate>
+    </item>
     <item>
       <title>何を数えて、勝ち負けを決めるのか――TCGを作ってみる①</title>
       <link>https://umichang.github.io/blog/tcg-making-01-what-decides-win-and-loss.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/game-math-05-beyond-the-average.html</guid>
       <description>課金額とクリア時間の例から、平均・中央値・最頻値、四分位数とパーセンタイルを読み、集計に誰を含めるかを考える。「ゲームプランナーが知っておくべき数学」第5回。</description>
       <pubDate>Sun, 06 Dec 2026 08:56:19 -0000</pubDate>
-    </item>
-    <item>
-      <title>1%を100回引くと、何%の人が当たるか――ゲームプランナーが知っておくべき数学④</title>
-      <link>https://umichang.github.io/blog/game-math-04-at-least-once-expected-value.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/game-math-04-at-least-once-expected-value.html</guid>
-      <description>当たり1%を100回引く例から、少なくとも1回当たる確率、初当たりまでの平均と中央値、天井、報酬の期待値を読み解く。「ゲームプランナーが知っておくべき数学」第4回。</description>
-      <pubDate>Sun, 06 Dec 2026 00:47:44 -0000</pubDate>
     </item>
   </channel>
 </rss>
