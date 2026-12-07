@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [何を数えて、勝ち負けを決めるのか――TCGを作ってみる①](tcg-making-01-what-decides-win-and-loss.md) 🟢
 - [7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？](2026adv/day07-puckman-to-pacman.md) 🟢
 - [位置と向きを数で仕様に書く――ゲームプランナーが知っておくべき数学 番外編](game-math-extra-vectors-coordinates.md) 🟢
 - [平均だけでは、真ん中の人が見えない――ゲームプランナーが知っておくべき数学⑤](game-math-05-beyond-the-average.md) 🟢
 - [1%を100回引くと、何%の人が当たるか――ゲームプランナーが知っておくべき数学④](game-math-04-at-least-once-expected-value.md) 🟢
-- [6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？](2026adv/day06-net-slang-w-origin.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -198,6 +198,10 @@
 - 第5回：[その情報は、見せるか、隠すか、読ませるか――戦場の霧と『孫子』から、予告・危険範囲・兆候を設計する](tactics-information-fog-show-hide-or-read.md) 🟢
 - 第6回：[その消耗は、どこで補えるか――兵站と『孫子』から、補給と消耗を設計する](tactics-supply-where-losses-are-restored.md) 🟢
 - 第7回：[その手番は、先手をどう回すか――『孫子』とタクティクスRPGから、行動順と主導権を設計する](tactics-initiative-passing-the-first-move.md) 🟢
+
+#### 🃏 TCGを作ってみる
+
+- 第1回：[何を数えて、勝ち負けを決めるのか――TCGを作ってみる①](tcg-making-01-what-decides-win-and-loss.md) 🟢
 
 ### 🔍 タイトル別・体験設計の分析
 

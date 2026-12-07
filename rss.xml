@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:24:53 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:17:11 -0000</lastBuildDate>
+    <item>
+      <title>何を数えて、勝ち負けを決めるのか――TCGを作ってみる①</title>
+      <link>https://umichang.github.io/blog/tcg-making-01-what-decides-win-and-loss.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/tcg-making-01-what-decides-win-and-loss.html</guid>
+      <description>体力、倒した相手、取った場所。6作品の勝ち方を比べ、資源・カードの種類・ターン・デッキまで、カードゲームの企画書に書く5項目を見渡す。（シリーズ「TCGを作ってみる」第1回）</description>
+      <pubDate>Mon, 07 Dec 2026 11:17:11 -0000</pubDate>
+    </item>
     <item>
       <title>7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？</title>
       <link>https://umichang.github.io/blog/2026adv/day07-puckman-to-pacman.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/game-math-04-at-least-once-expected-value.html</guid>
       <description>当たり1%を100回引く例から、少なくとも1回当たる確率、初当たりまでの平均と中央値、天井、報酬の期待値を読み解く。「ゲームプランナーが知っておくべき数学」第4回。</description>
       <pubDate>Sun, 06 Dec 2026 00:47:44 -0000</pubDate>
-    </item>
-    <item>
-      <title>6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？</title>
-      <link>https://umichang.github.io/blog/2026adv/day06-net-slang-w-origin.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day06-net-slang-w-origin.html</guid>
-      <description>笑いを表す「ｗ」はウルティマオンライン生まれなのか。編者とガウディがDiablo説と比べ、FFXIから「草」「大草原」へ続く変化をたどる。</description>
-      <pubDate>Sat, 05 Dec 2026 22:24:29 -0000</pubDate>
     </item>
   </channel>
 </rss>

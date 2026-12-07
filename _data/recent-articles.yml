@@ -1,5 +1,7 @@
 ---
 articles:
+- path: tcg-making-01-what-decides-win-and-loss.md
+  published_at: '2026-12-07T11:17:11Z'
 - path: 2026adv/day07-puckman-to-pacman.md
   published_at: '2026-12-06T22:24:53Z'
 - path: game-math-extra-vectors-coordinates.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-06T08:56:19Z'
 - path: game-math-04-at-least-once-expected-value.md
   published_at: '2026-12-06T00:47:44Z'
-- path: 2026adv/day06-net-slang-w-origin.md
-  published_at: '2026-12-05T22:24:29Z'
