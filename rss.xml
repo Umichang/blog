@@ -41,12 +41,5 @@
       <description>マス目の盤面で距離・当たり判定・斜め移動・視野を確かめ、位置と向きを仕様書に書くための基準を整理する。「ゲームプランナーが知っておくべき数学」番外編。</description>
       <pubDate>Sun, 06 Dec 2026 11:03:43 -0000</pubDate>
     </item>
-    <item>
-      <title>平均だけでは、真ん中の人が見えない――ゲームプランナーが知っておくべき数学⑤</title>
-      <link>https://umichang.github.io/blog/game-math-05-beyond-the-average.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/game-math-05-beyond-the-average.html</guid>
-      <description>課金額とクリア時間の例から、平均・中央値・最頻値、四分位数とパーセンタイルを読み、集計に誰を含めるかを考える。「ゲームプランナーが知っておくべき数学」第5回。</description>
-      <pubDate>Sun, 06 Dec 2026 08:56:19 -0000</pubDate>
-    </item>
   </channel>
 </rss>

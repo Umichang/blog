@@ -42,7 +42,6 @@
 - [何を数えて、勝ち負けを決めるのか――TCGを作ってみる①](tcg-making-01-what-decides-win-and-loss.md) 🟢
 - [7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？](2026adv/day07-puckman-to-pacman.md) 🟢
 - [位置と向きを数で仕様に書く――ゲームプランナーが知っておくべき数学 番外編](game-math-extra-vectors-coordinates.md) 🟢
-- [平均だけでは、真ん中の人が見えない――ゲームプランナーが知っておくべき数学⑤](game-math-05-beyond-the-average.md) 🟢
 
 <!-- recent-articles:end -->
 
