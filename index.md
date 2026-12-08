@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [その1枚を、いつ出せるようにするか――TCGを作ってみる②](tcg-making-02-resources-and-cost.md) 🟢
 - [何を数えて、勝ち負けを決めるのか――TCGを作ってみる①](tcg-making-01-what-decides-win-and-loss.md) 🟢
 - [7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？](2026adv/day07-puckman-to-pacman.md) 🟢
 - [位置と向きを数で仕様に書く――ゲームプランナーが知っておくべき数学 番外編](game-math-extra-vectors-coordinates.md) 🟢
 - [平均だけでは、真ん中の人が見えない――ゲームプランナーが知っておくべき数学⑤](game-math-05-beyond-the-average.md) 🟢
-- [1%を100回引くと、何%の人が当たるか――ゲームプランナーが知っておくべき数学④](game-math-04-at-least-once-expected-value.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -202,6 +202,7 @@
 #### 🃏 TCGを作ってみる
 
 - 第1回：[何を数えて、勝ち負けを決めるのか――TCGを作ってみる①](tcg-making-01-what-decides-win-and-loss.md) 🟢
+- 第2回：[その1枚を、いつ出せるようにするか――TCGを作ってみる②](tcg-making-02-resources-and-cost.md) 🟢
 
 ### 🔍 タイトル別・体験設計の分析
 
