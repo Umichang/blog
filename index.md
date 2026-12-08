@@ -157,7 +157,6 @@
 - [コインプッシャーは「押し出すだけ」ではない――多段抽選がデジタルへ越境したとき](coin-pusher-multi-stage-lottery-digital-transition.md) 🟡
 - [ゲームフィールとは何か――「気持ちいい操作」を三つの設計領域から読み解く](game-feel-design-theory-for-game-planners.md) 🟡
 - [ガチャはなぜ続けたくなるのか――可変比率強化を約70年の研究から読み解く](variable-ratio-reinforcement-gacha-loot-box-psychology.md) 🟡
-- [MDAフレームワークとは何か――「面白い」をMechanics・Dynamics・Aestheticsに分けて考える](mda-framework-mechanics-dynamics-aesthetics-guide.md) 🟡
 - [コアループ・メタループ・ソーシャルループの3層設計——「今この瞬間」から「10年続くゲーム」への設計論](core-meta-social-loop-three-layer-game-design.md) 🟡
 - [一分だけ立たせるゲームデザイン――Apple Watch、Duolingo、GitHubに見るマイクロゲーミフィケーションと、その限界](micro-gamification-non-game-design-limitations.md) 🟡
 - [眠りをゲームにする――『Pokémon Sleep』と『ドラゴンクエストウォーク』に見る、睡眠と健康データの設計](sleep-as-game-pokemon-sleep-dq-walk-health-data.md) 🟡
