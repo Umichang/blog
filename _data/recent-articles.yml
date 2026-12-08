@@ -1,5 +1,7 @@
 ---
 articles:
+- path: jun-maeda-biography-climax-through-play-and-music.md
+  published_at: '2026-12-08T08:40:49Z'
 - path: tcg-making-02-resources-and-cost.md
   published_at: '2026-12-08T00:53:03Z'
 - path: 2026adv/day08-polybius.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-07T11:17:11Z'
 - path: 2026adv/day07-puckman-to-pacman.md
   published_at: '2026-12-06T22:24:53Z'
-- path: game-math-extra-vectors-coordinates.md
-  published_at: '2026-12-06T11:03:43Z'

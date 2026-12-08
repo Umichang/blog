@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [麻枝准評伝――物語の山場を、遊びの仕組みと音楽で迎えさせた人](jun-maeda-biography-climax-through-play-and-music.md) 🟢
 - [その1枚を、いつ出せるようにするか――TCGを作ってみる②](tcg-making-02-resources-and-cost.md) 🟢
 - [8日目：幻のアーケードゲーム『Polybius』](2026adv/day08-polybius.md) 🟢
 - [何を数えて、勝ち負けを決めるのか――TCGを作ってみる①](tcg-making-01-what-decides-win-and-loss.md) 🟢
 - [7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？](2026adv/day07-puckman-to-pacman.md) 🟢
-- [位置と向きを数で仕様に書く――ゲームプランナーが知っておくべき数学 番外編](game-math-extra-vectors-coordinates.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -648,6 +648,7 @@
 - [大賀典雄評伝——CDからPlayStationへ、「規格と供給」を一体で考えた経営者](norio-ohga-cd-to-playstation-platform-biography.md) 🟢
 - [中村雅哉――電動木馬から『パックマン』へ、ナムコを育てた企業家](masaya-nakamura-namco-founder-biography.md) 🟢
 - [飯野賢治評伝——見せないことで遊ばせ、作品の外側まで設計した人](kenji-eno-biography-what-to-remove-beyond-the-game.md) 🟢
+- [麻枝准評伝――物語の山場を、遊びの仕組みと音楽で迎えさせた人](jun-maeda-biography-climax-through-play-and-music.md) 🟢
 - [miHoYo／HoYoverse企業史：創業からグローバル展開まで](mihoyo-hoyoverse-company-history-global-expansion.md) 🟢
 - [東亜プランの企業史：消えた組織から、複数のシューティング設計文化が生まれるまで](toaplan-company-history-design-culture.md) 🟡
 
