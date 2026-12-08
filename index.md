@@ -30,7 +30,7 @@
 | 日 | 月 | 火 | 水 | 木 | 金 | 土 |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.html "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | [2](2026adv/day02-famicom-blowing-cartridges.html "2日目：ファミコンのカセットは、息を吹きかけると直る？") | [3](2026adv/day03-discord-started-as-game-studio.html "3日目：Discordは、ゲームを作る会社から始まった") | [4](2026adv/day04-slack-flickr-started-as-games.html "4日目：SlackもFlickrも、ゲームを作る途中で生まれた") | [5](2026adv/day05-nintendo-hanafuda-company.html "5日目：任天堂は花札の会社から始まった。そして、今も作っている") |
-| [6](2026adv/day06-net-slang-w-origin.html "6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？") | [7](2026adv/day07-puckman-to-pacman.html "7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？") | 8 | 9 | 10 | 11 | 12 |
+| [6](2026adv/day06-net-slang-w-origin.html "6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？") | [7](2026adv/day07-puckman-to-pacman.html "7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？") | [8](2026adv/day08-polybius.html "8日目：幻のアーケードゲーム『Polybius』") | 9 | 10 | 11 | 12 |
 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
 | 20 | 21 | 22 | 23 | 24 | 25 |  |
 
@@ -38,6 +38,7 @@
 
 <!-- recent-articles:start -->
 - [その1枚を、いつ出せるようにするか――TCGを作ってみる②](tcg-making-02-resources-and-cost.md) 🟢
+- [8日目：幻のアーケードゲーム『Polybius』](2026adv/day08-polybius.md) 🟢
 - [何を数えて、勝ち負けを決めるのか――TCGを作ってみる①](tcg-making-01-what-decides-win-and-loss.md) 🟢
 - [7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？](2026adv/day07-puckman-to-pacman.md) 🟢
 - [位置と向きを数で仕様に書く――ゲームプランナーが知っておくべき数学 番外編](game-math-extra-vectors-coordinates.md) 🟢
