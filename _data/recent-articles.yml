@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day09-final-fantasy-name-origin.md
+  published_at: '2026-12-08T22:09:32Z'
 - path: jun-maeda-biography-climax-through-play-and-music.md
   published_at: '2026-12-08T08:40:49Z'
 - path: tcg-making-02-resources-and-cost.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-07T22:43:41Z'
 - path: tcg-making-01-what-decides-win-and-loss.md
   published_at: '2026-12-07T11:17:11Z'
-- path: 2026adv/day07-puckman-to-pacman.md
-  published_at: '2026-12-06T22:24:53Z'
