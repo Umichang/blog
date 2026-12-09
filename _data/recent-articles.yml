@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day10-space-invaders-speed-up.md
+  published_at: '2026-12-09T22:07:23Z'
 - path: tcg-making-03-colors-and-classes.md
   published_at: '2026-12-09T01:07:20Z'
 - path: 2026adv/day09-final-fantasy-name-origin.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-08T08:40:49Z'
 - path: tcg-making-02-resources-and-cost.md
   published_at: '2026-12-08T00:53:03Z'
-- path: 2026adv/day08-polybius.md
-  published_at: '2026-12-07T22:43:41Z'

@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:07:20 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:07:23 -0000</lastBuildDate>
+    <item>
+      <title>10日目：『スペースインベーダー』は敵が減ると速くなる</title>
+      <link>https://umichang.github.io/blog/2026adv/day10-space-invaders-speed-up.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day10-space-invaders-speed-up.html</guid>
+      <description>『スペースインベーダー』は敵が減ると速くなる。その理由を西角友宏氏の証言と米国販売元の説明から確かめる。おまけでは、ゲームの中身を動かすマイコンと、音を生み出すアナログ回路の組み合わせをたどる。</description>
+      <pubDate>Wed, 09 Dec 2026 22:07:23 -0000</pubDate>
+    </item>
     <item>
       <title>その色は、何が得意で、何が苦手か――TCGを作ってみる③</title>
       <link>https://umichang.github.io/blog/tcg-making-03-colors-and-classes.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/tcg-making-02-resources-and-cost.html</guid>
       <description>土地、エネルギー、場のモンスターを比べ、資源の出どころとコストが、カードを使える時期や先攻・後攻の違いをどう決めるかを考える。（シリーズ「TCGを作ってみる」第2回）</description>
       <pubDate>Tue, 08 Dec 2026 00:53:03 -0000</pubDate>
-    </item>
-    <item>
-      <title>8日目：幻のアーケードゲーム『Polybius』</title>
-      <link>https://umichang.github.io/blog/2026adv/day08-polybius.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day08-polybius.html</guid>
-      <description>1981年のポートランドに現れ、遊んだ人に異変を起こして消えたという『Polybius』。編者とガウディが伝説の記録と実在の事件をたどり、ゲームの噂が育つ面白さを考える。</description>
-      <pubDate>Mon, 07 Dec 2026 22:43:41 -0000</pubDate>
     </item>
   </channel>
 </rss>
