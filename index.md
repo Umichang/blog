@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [その色は、何が得意で、何が苦手か――TCGを作ってみる③](tcg-making-03-colors-and-classes.md) 🟢
 - [9日目：『ファイナルファンタジー』の名前の由来](2026adv/day09-final-fantasy-name-origin.md) 🟢
 - [麻枝准評伝――物語の山場を、遊びの仕組みと音楽で迎えさせた人](jun-maeda-biography-climax-through-play-and-music.md) 🟢
 - [その1枚を、いつ出せるようにするか――TCGを作ってみる②](tcg-making-02-resources-and-cost.md) 🟢
 - [8日目：幻のアーケードゲーム『Polybius』](2026adv/day08-polybius.md) 🟢
-- [何を数えて、勝ち負けを決めるのか――TCGを作ってみる①](tcg-making-01-what-decides-win-and-loss.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -202,6 +202,7 @@
 
 - 第1回：[何を数えて、勝ち負けを決めるのか――TCGを作ってみる①](tcg-making-01-what-decides-win-and-loss.md) 🟢
 - 第2回：[その1枚を、いつ出せるようにするか――TCGを作ってみる②](tcg-making-02-resources-and-cost.md) 🟢
+- 第3回：[その色は、何が得意で、何が苦手か――TCGを作ってみる③](tcg-making-03-colors-and-classes.md) 🟢
 
 ### 🔍 タイトル別・体験設計の分析
 
