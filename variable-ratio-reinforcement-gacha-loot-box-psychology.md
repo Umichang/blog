@@ -6,6 +6,8 @@ difficulty: yellow
 
 # ガチャはなぜ続けたくなるのか――可変比率強化を約70年の研究から読み解く
 
+> 2026年12月10日改版：出典を見直し、最新の情報に更新しました。内容の変更はGitの履歴から追えます。
+
 「ガチャは当たったときが気持ちよいから、つい次も回してしまう」。ゲームの企画現場では、このような感覚的な説明が交わされることがある。その背後にある研究の系譜は、1950年代まで遡る。
 
 1957年、C. B. FersterとB. F. Skinnerは『Schedules of Reinforcement』を刊行し、行動の回数や経過時間に応じて結果を与える条件が、反応の速さ、休止の入り方、結果が得られなくなった後の粘り強さをどう変えるか体系的に整理した。なかでも、必要な反応回数が毎回変わる **可変比率強化スケジュール** は、高く安定した反応率と短い休止を生み、強化がなくなっても反応が残りやすかった。[[1](#ref-1)]
@@ -43,6 +45,8 @@ Skinnerの **オペラント条件付け** は、ある行動の後に生じた�
 
 *図：四つの基本強化スケジュールと、それぞれに典型的な累積反応パターン。*
 
+出典：C. B. Ferster・B. F. Skinner『Schedules of Reinforcement』[[1](#ref-1)]をもとに作成
+
 ***
 
 ## 可変比率では「次で強化されるか」が読めない
@@ -58,6 +62,8 @@ FersterとSkinnerの記録では、可変比率は四つの基本スケジュー
 ![固定比率では休止と速い反応が交互に現れ、可変比率では高い反応率が続く累積記録の概念図](image/variable-ratio-fr-vr-cumulative-records.webp)
 
 *図：固定比率と可変比率で異なる、典型的な累積反応パターン。*
+
+出典：C. B. Ferster・B. F. Skinner『Schedules of Reinforcement』[[1](#ref-1)]をもとに作成
 
 可変比率では、強化されない反応がもともと何度も続き得る。そのため、強化が止まった直後も、今回の未強化が通常のばらつきなのか、もう強化されない状態へ変わったのかを反応履歴だけから見分けにくい。これが、反応が長く残るという消去抵抗の形で表れる。
 
@@ -89,6 +95,8 @@ FersterとSkinnerの記録では、可変比率は四つの基本スケジュー
 
 *図：古典的な基礎研究と、近年のルートボックス実証研究をつなぐ系譜。*
 
+出典：Ferster・Skinner[[1](#ref-1)]、Zendle・Cairns[[2](#ref-2)]、Zendleほか[[3](#ref-3)]、Larcheほか[[4](#ref-4)]をもとに作成
+
 古典研究は、強化スケジュールが反応の形を変えることを、統制された環境で示した。現代の研究には、実際のプレイヤー集団で課金行動との関連を調べる方法と、ルートボックスを見た直後の反応を実験室で測る方法がある。両者は同じ問いに答えるものではない。
 
 ### 2018年――7,422人の調査で課金額との関連を測る
@@ -117,11 +125,17 @@ Larcheらは、『Overwatch』のルートボックス開封映像を用いて�
 
 *図：Larcheら（2021）の実験2で測定された、報酬の希少度別の反応。*
 
+出典：Larcheほか[[4](#ref-4)]の実験2の数値をもとに作成
+
 ここには、一見すると古典研究との矛盾がある。古典研究では可変比率の反応後休止が短く、Larcheらの実験では希少報酬ほど反応後休止が長い。しかし、比較しているものが異なる。
 
 古典研究が比べたのは、異なる **強化スケジュール全体** のもとで次の反応へ移る速さである。Larcheらが比べたのは、同じ開封映像の系列内で **直前に得た報酬の希少度** が次の操作までの間をどう変えるかである。前者の短い休止は可変比率下で反応が途切れにくいことを示し、後者の長い休止は希少な結果に対する反応の大きさを示す。反応後休止という同じ測定名でも、何を比較した値かを見なければならない。
 
 Larcheらの実験は、希少な非金銭的報酬が主観評価だけでなく、生理反応と次の操作までの時間にも差を生んだことを示した。一方、可変比率が課金や問題ギャンブルを引き起こす因果過程を直接検証した実験ではない。2018年・2020年の相関調査と2021年の実験を並べる価値は、異なる測定法が同じ結論を証明したことではなく、集団レベルの関連と、一回ごとの報酬反応を別々の角度から捉えたことにある。
+
+### その後――関連の再現と、時間を追う研究
+
+その後、15件の研究を統合したGareaらのメタ分析（2021年）は、ルートボックスへの課金と問題ギャンブルの症状のあいだに、小〜中程度の正の相関（r=0.26）を確認した。[[5](#ref-5)] 時間を追う研究も始まっている。カナダの若年成人を6か月追跡したPalmerらの追試（2025年）では、最初の調査時点でギャンブルをしていなかった人のうち、ルートボックスへの課金が多い人ほど追跡時点でギャンブルを始めやすい傾向が、ベイズ統計による分析で示された。ギャンブルを始めた人は7人と少なく、従来型の統計検定では有意にならなかった。著者らは、この研究が示すのは時間的な前後関係までで、因果の経路を確かめるには実験的な研究が必要だとしている。[[6](#ref-6)]
 
 ***
 
@@ -129,7 +143,7 @@ Larcheらの実験は、希少な非金銭的報酬が主観評価だけでな�
 
 ガチャを「スキナー箱」と呼べば、予測不能な結果が反復行動を維持しやすい構造を短く表せる。この比喩を説明の終点にせず、プレイヤーが何を強化として受け取ったのかまで踏み込む必要がある。
 
-The Skeptic誌でShao Zihangは、ガチャを遊ぶ一人のプレイヤーへのインタビューを通じ、物語やキャラクターへの愛着、ゲーム内の目標、固定価格で買うよりも自分の運で引き当てたと感じる満足など、複数の動機が抽選に重なっていることを描いた。[[5](#ref-5)] これは代表性のある調査ではなく、一人の経験を記述した記事である。そのため動機の割合や一般性を示す証拠にはできないが、強化スケジュールの説明範囲を考える材料にはなる。
+The Skeptic誌でShao Zihangは、ガチャを遊ぶ一人のプレイヤーへのインタビューを通じ、物語やキャラクターへの愛着、ゲーム内の目標、固定価格で買うよりも自分の運で引き当てたと感じる満足など、複数の動機が抽選に重なっていることを描いた。[[7](#ref-7)] これは代表性のある調査ではなく、一人の経験を記述した記事である。そのため動機の割合や一般性を示す証拠にはできないが、強化スケジュールの説明範囲を考える材料にはなる。
 
 可変比率の理論は、結果が予測不能なときに「反応がどのような時間パターンで続きやすいか」を説明する。一方で、なぜそのキャラクターが欲しいのか、物語上の経験がどのような価値を与えたのか、本人が抽選結果を努力・幸運・所有とどう結び付けるのかまでは、それだけで決まらない。
 
@@ -167,21 +181,33 @@ The Skeptic誌でShao Zihangは、ガチャを遊ぶ一人のプレイヤーへ�
 
 ## References
 
-<a id="ref-1"></a>1. [Schedules of Reinforcement][1] - C. B. FersterとB. F. Skinnerが1957年に刊行した、強化スケジュールと反応パターンに関する古典的研究。B. F. Skinner Foundationによる書誌・復刻版案内。
-
-<a id="ref-2"></a>2. [Video game loot boxes are linked to problem gambling: Results of a large-scale survey][2] - ZendleとCairnsによる2018年の大規模相関調査。7,422人のルートボックス課金額とPGSIを分析した。
-
-<a id="ref-3"></a>3. [Paying for loot boxes is linked to problem gambling, regardless of specific features such as cash-out and pay-to-win][3] - Zendleらによる2020年の事前登録済み相関研究。1,200人を対象に七つの機能別の関連を分析した著者最終稿。
-
-<a id="ref-4"></a>4. [Rare loot box rewards trigger larger arousal and reward responses, and greater urge to open more loot boxes][4] - Larcheらによる2021年の心理生理学的実験。『Overwatch』の開封映像を用い、主観評価、皮膚電気反応、反応後休止などを測定した。
-
-<a id="ref-5"></a>5. [Are 'gacha' games and loot boxes merely gambling in disguise?][5] - Shao ZihangによるThe Skeptic誌の記事。物語・キャラクターへの愛着や、自分の運で引き当てる感覚を含むプレイヤーの動機を扱う。
+<a id="ref-1"></a>1. [C. B. Ferster・B. F. Skinner『Schedules of Reinforcement』][1] — B. F. Skinner Foundation（1997年の復刻版の案内）。原著は1957年刊。強化スケジュールと反応パターンに関する古典的研究。
 
 [1]: https://www.bfskinner.org/product/schedules-of-reinforcement-paperback-for-education/
+
+<a id="ref-2"></a>2. [David Zendle・Paul Cairns「Video game loot boxes are linked to problem gambling: Results of a large-scale survey」][2] — PLOS ONE 13巻11号、2018年。7,422人のルートボックス課金額とPGSIを分析した大規模相関調査。
+
 [2]: https://doi.org/10.1371/journal.pone.0206767
+
+<a id="ref-3"></a>3. [David Zendle・Rachel Meyer・Nick Ballou「Paying for loot boxes is linked to problem gambling, regardless of specific features such as cash-out and pay-to-win」][3] — Computers in Human Behavior 102巻、2020年。1,200人を対象に七つの機能別の関連を分析した事前登録済み相関研究。リンク先は著者最終稿。
+
 [3]: https://eprints.whiterose.ac.uk/id/eprint/148267/1/CHB_Loot_Box_Features_Accepted.pdf
+
+<a id="ref-4"></a>4. [Chanel J. Larche ほか「Rare loot box rewards trigger larger arousal and reward responses, and greater urge to open more loot boxes」][4] — Journal of Gambling Studies 37巻、2021年。『Overwatch』の開封映像を用い、主観評価、皮膚電気反応、反応後休止などを測定した心理生理学的実験。
+
 [4]: https://doi.org/10.1007/s10899-019-09913-5
-[5]: https://www.skeptic.org.uk/2024/09/are-gacha-games-and-loot-boxes-merely-gambling-in-disguise/
+
+<a id="ref-5"></a>5. [Shaun Stephen Garea・Aaron Drummond・James D. Sauer・Lauren C. Hall・Matthew Neil Williams「Meta-analysis of the relationship between problem gambling, excessive gaming and loot box spending」][5] — International Gambling Studies 21巻3号、2021年。ルートボックス課金と問題ギャンブル（15研究）、過度のゲームプレイ（7研究）の関係のメタ分析。
+
+[5]: https://doi.org/10.1080/14459795.2021.1914705
+
+<a id="ref-6"></a>6. [Lucas Palmer・Gabriel A. Brooks・Luke Clark「A longitudinal replication study testing migration from video game loot boxes to gambling in British Columbia, Canada」][6] — BMC Psychology 13巻、2025年4月30日。Brooks・Clark（2023年）の縦断研究の追試。6か月の追跡で、ルートボックス課金とギャンブル開始の前後関係を検証した。
+
+[6]: https://doi.org/10.1186/s40359-025-02766-1
+
+<a id="ref-7"></a>7. [Shao Zihang「Are 'gacha' games and loot boxes merely gambling in disguise?」][7] — The Skeptic、2024年9月。物語・キャラクターへの愛着や、自分の運で引き当てる感覚を含むプレイヤーの動機を扱う記事。
+
+[7]: https://www.skeptic.org.uk/2024/09/are-gacha-games-and-loot-boxes-merely-gambling-in-disguise/
 
 ----
 
