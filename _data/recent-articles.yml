@@ -1,5 +1,7 @@
 ---
 articles:
+- path: tcg-making-04-strategies-and-player-types.md
+  published_at: '2026-12-10T00:02:07Z'
 - path: 2026adv/day10-space-invaders-speed-up.md
   published_at: '2026-12-09T22:07:23Z'
 - path: tcg-making-03-colors-and-classes.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-08T22:09:32Z'
 - path: jun-maeda-biography-climax-through-play-and-music.md
   published_at: '2026-12-08T08:40:49Z'
-- path: tcg-making-02-resources-and-cost.md
-  published_at: '2026-12-08T00:53:03Z'
