@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [BANは、何を止めるための道具か――運営型ゲームの不正への処分と、その限界](live-service-player-ban-economy-fraud-limits.md) 🟡
 - [その戦法は、誰が楽しむのか――TCGを作ってみる④](tcg-making-04-strategies-and-player-types.md) 🟢
 - [10日目：『スペースインベーダー』は敵が減ると速くなる](2026adv/day10-space-invaders-speed-up.md) 🟢
 - [その色は、何が得意で、何が苦手か――TCGを作ってみる③](tcg-making-03-colors-and-classes.md) 🟢
 - [9日目：『ファイナルファンタジー』の名前の由来](2026adv/day09-final-fantasy-name-origin.md) 🟢
-- [麻枝准評伝――物語の山場を、遊びの仕組みと音楽で迎えさせた人](jun-maeda-biography-climax-through-play-and-music.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -438,6 +438,7 @@
 - [テレポするとギルが減るのはなぜか――FF14に学ぶ、ゲーム内経済の蛇口と排水口](why-teleport-costs-gil-ffxiv-economy-basics.md) 🟢
 - [ゲーム内経済の設計――通貨とアイテムを壊さず回し続ける実務](in-game-economy-design.md) 🔴
 - [運営公認RMTは機能するのか――Diablo III、WoWトークン、EVE Online、タスクバーヒーローに見る「売るもの」の設計](official-rmt-design-diablo-wow-eve-taskbar-hero.md) 🔴
+- [BANは、何を止めるための道具か――運営型ゲームの不正への処分と、その限界](live-service-player-ban-economy-fraud-limits.md) 🟡
 - [明日も開く理由をどう作るか――ログインボーナスと、途切れたときに失われるもの](login-bonus-retention-tips.md) 🟡
 - [プッシュ通知で嫌われずに復帰を促すリエンゲージメント設計](push-notification-reengagement-design.md) 🟡
 - [「創作体験サーバー」はリーク対策か、先行広告か――HoYoverseの制度を運用型ゲームの設計として読む](creator-experience-server-leak-control-and-advertising.md) 🔴

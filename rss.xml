@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:02:07 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:13:39 -0000</lastBuildDate>
+    <item>
+      <title>BANは、何を止めるための道具か――運営型ゲームの不正への処分と、その限界</title>
+      <link>https://umichang.github.io/blog/live-service-player-ban-economy-fraud-limits.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/live-service-player-ban-economy-fraud-limits.html</guid>
+      <description>ブルーアーカイブの大規模な利用停止と、FF14・DQ10・FFXIの運営事例から、ゲーム内経済の不正に対して何を止め、何を取り戻すかを考え、処分の基準や公表する数字を企画段階でどう決めるかを解説する。</description>
+      <pubDate>Thu, 10 Dec 2026 04:13:39 -0000</pubDate>
+    </item>
     <item>
       <title>その戦法は、誰が楽しむのか――TCGを作ってみる④</title>
       <link>https://umichang.github.io/blog/tcg-making-04-strategies-and-player-types.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day09-final-fantasy-name-origin.html</guid>
       <description>『ファイナルファンタジー』はスクウェア最後の作品になる覚悟から付いた名前なのか。編者とガウディが、坂口博信氏の説明と植松伸夫氏の発言をたどり、長く親しまれた由来の説を確かめる。</description>
       <pubDate>Tue, 08 Dec 2026 22:09:32 -0000</pubDate>
-    </item>
-    <item>
-      <title>麻枝准評伝――物語の山場を、遊びの仕組みと音楽で迎えさせた人</title>
-      <link>https://umichang.github.io/blog/jun-maeda-biography-climax-through-play-and-music.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/jun-maeda-biography-climax-through-play-and-music.html</guid>
-      <description>ゲームブックからKey、テレビアニメ、スマホRPGへ。麻枝准の歩みをたどり、物語の山場で何が鳴り、プレイヤーが何をするかを一つの場面として設計する考え方を読み解く。</description>
-      <pubDate>Tue, 08 Dec 2026 08:40:49 -0000</pubDate>
     </item>
   </channel>
 </rss>
