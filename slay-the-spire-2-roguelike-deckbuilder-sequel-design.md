@@ -84,6 +84,8 @@ difficulty: yellow
 
 ![3月5日の早期アクセス開始から、3月19日のベータパッチ、否定的レビュー急増、進行方針の説明へと続く4段階の時系列](image/slay-the-spire-2-early-access-timeline.webp)
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## 6. 続編を設計するときの切り分け

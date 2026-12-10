@@ -13,6 +13,8 @@ difficulty: yellow
 ![ソニーとテンセントを巡るLight of Motiram訴訟の五つの節目を示すタイムライン](image/sony-tencent-horizon-lawsuit-timeline.webp)
 *図：提訴から秘密和解・ストア削除までの主要な経緯。*
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## 提訴の経緯（2025年7月）

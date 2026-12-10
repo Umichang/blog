@@ -47,6 +47,8 @@ Concordは、Firewalk Studiosが開発し、Sony Interactive Entertainment（SIE
 
 ![Concordのベータ開始から発売、14日後の停止、恒久終了までを示すタイムライン](image/concord-launch-shutdown-timeline.webp)
 
+出典：PlayStationの公式発表[[1](#ref-1)][[2](#ref-2)][[3](#ref-3)][[4](#ref-4)]をもとに作成
+
 9月3日の公式発表は、発売時の体験について「意図した形で届かなかった側面がある」と説明した。販売を即時停止し、PlayStation Store、PlayStation Direct、Steam、Epic Games Storeの購入者には全額返金するとした。店頭で物理版を買った人には、各小売店の手続を案内した。[[3](#ref-3)]
 
 この時点では「より多くのプレイヤーに届く方法」を含む選択肢を検討するとされていた。つまり、9月6日の停止は当初から恒久終了と明言されたわけではない。しかし10月29日、SIEはConcordを恒久的に終了し、Firewalk Studiosを閉鎖すると発表した。影響を受ける一部の従業員については、他のPlayStation Studiosで配置先を探す方針も示した。[[4](#ref-4)]

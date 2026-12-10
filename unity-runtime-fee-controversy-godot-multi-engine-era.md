@@ -17,6 +17,8 @@ difficulty: yellow
 ![Unity Runtime Fee騒動からGodotの選択肢拡大までを示す時系列図](image/unity-runtime-fee-timeline.webp)
 *図：Unity側の方針変更と、Godot側の対応環境の拡大を同じ時間軸に置いたもの。*
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## 1. Unity Runtime Feeは何を変えようとしたのか

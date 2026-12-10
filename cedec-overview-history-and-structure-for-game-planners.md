@@ -63,6 +63,8 @@ CESA自体も、ゲーム産業の広がりに合わせて名称を変えてき�
 
 ![CESAとCEDECの沿革を示す横長のタイムライン](image/cedec-cesa-history-timeline.webp)
 
+出典：CESA「沿革」[[4](#ref-4)]をもとに作成
+
 ***
 
 ## セッションは7分野で構成される

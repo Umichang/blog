@@ -127,6 +127,8 @@ difficulty: yellow
 
 ![『データカードダス アイカツスターズ！』ではプレイとカードを100円で結合し、『ポケモンガオーレ』ではバトルとディスクを分離する課金構造の比較](image/instant-print-payment-structure.webp)
 
+出典：本文の参照[[4](#ref-4)][[6](#ref-6)][[8](#ref-8)]をもとに作成
+
 <p align="center">
   <img src="image/pokemon-gaole-disk-release-takara-tomy-arts.webp" alt="『ポケモンガオーレ』のガオーレディスクと筐体を示すタカラトミーアーツのプレスリリース1ページ" style="width: 500px; max-width: 100%;">
 </p>

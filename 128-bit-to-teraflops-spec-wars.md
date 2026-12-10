@@ -24,6 +24,8 @@ difficulty: green
 ![PS2からPS5とXbox Series Xまで、前面に出たスペック数値と測定対象が変わるタイムライン](image/hardware-spec-headline-timeline.webp)
 *数字は右肩上がりに見えても、CPUのビット幅、システム全体FLOPS、GPU単体FLOPSでは測っている対象が違う。*
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## なぜ「一つの数字」が売り文句になるのか

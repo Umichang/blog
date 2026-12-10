@@ -76,6 +76,8 @@ Xbox Liveでは新規プレイヤーの初期値は $$\mu = 25, \sigma = 25/3$$ 
 
 ![TrueSkillの正規分布とμ−3σによる控えめな表示ランクの関係](image/competitive-matchmaking-trueskill-conservative-rank.webp)
 
+出典：Microsoft Research「TrueSkill」[[3](#ref-3)]をもとに作成
+
 また、TrueSkillは **チームメンバーのスキルが異なる状況でも公平性を計算でき**、さらにプレイヤーが途中で抜けた不完全なマッチにも対応できるという高い汎用性を持つ。[[3](#ref-3)]
 
 ![Elo・Glicko・TrueSkillの発展系譜と強み・弱みの比較](image/competitive-matchmaking-rating-algorithm-lineage.webp)
