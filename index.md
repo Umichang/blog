@@ -476,7 +476,7 @@
 - [『BLUE PROTOCOL』はなぜ美しいまま終わったのか――絵が集めた客層と、設計が想定した客層のずれ](blue-protocol-visual-success-and-live-service-failure.md) 🟡
 - [Concordはなぜ2週間で終わったのか――市場適合と「超短命サービス終了」の実務](concord-rapid-shutdown-case-study.md) 🟢
 - [TOKYO BEASTはなぜ76日で終わったのか――大型ブロックチェーンゲームの立ち上げから撤退まで](tokyo-beast-p2e-game-shutdown-case-study.md) 🟡
-- [『ファイナルファンタジーXIV モバイル』は、なぜ中国版とグローバル展開を同時に失ったのか――提携・ライセンス契約がロードマップを止めるとき](ffxiv-mobile-license-termination-global-cancellation.md) 🟡
+- [『ファイナルファンタジーXIV モバイル』は中国で何に挑み、なぜ468日で終わったのか――ガチャなしの本格MMOと、ライセンスが止めたグローバル展開](ffxiv-mobile-license-termination-global-cancellation.md) 🟡
 
 ### 🫂 コミュニティ・ソーシャル・UGC
 
