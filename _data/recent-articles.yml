@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day11-kusoge-urawaza-origin.md
+  published_at: '2026-12-10T22:10:34Z'
 - path: live-service-player-ban-economy-fraud-limits.md
   published_at: '2026-12-10T04:13:39Z'
 - path: tcg-making-04-strategies-and-player-types.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-09T22:07:23Z'
 - path: tcg-making-03-colors-and-classes.md
   published_at: '2026-12-09T01:07:20Z'
-- path: 2026adv/day09-final-fantasy-name-origin.md
-  published_at: '2026-12-08T22:09:32Z'
