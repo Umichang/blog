@@ -1,5 +1,5 @@
 ---
-description: "ゲームの企画は、企画書の中だけでは検証できない。敵がどの距離で反応するのか、数値を変えたときに手応えがどう変わるのか、画面遷移がプレイヤーの意図に沿うのか。最終的には、動くものを触って判断する必要がある。"
+description: "CEDEC2026のUnity AI講演に向け、敵AI・数値調整・UIフローの試作を通じてプランナーが企画を検証する方法と、量産品質を担うエンジニアリング部門との責任分界、聴講時に確認したい問いを整理する。"
 category: tech-foundation-data-assets
 difficulty: yellow
 ---
@@ -52,6 +52,8 @@ AI AssistantのAskは質問と調査、Planは複数手順の計画、Agentは�
 
 ![Unity AIを中心にAI Assistant、AI Gateway、Unity MCP Server、Generatorsへ分岐する機能構成図](image/unity-ai-components.webp)
 *図：Unity AIを中心に、AI Assistant、AI Gateway、Unity MCP Server、Generatorsの4機能群を整理した構成。*
+
+出典：Unity公式ブログ[[2](#ref-2)]、Unity Discussions[[3](#ref-3)]をもとに作成
 
 ### 2-1. 2026年1月のBeta 2026で広がった生成対象
 
@@ -206,17 +208,20 @@ Unity AIとバイブコーディングがゲーム企画にもたらす可能性
 
 ## References
 
-<a id="ref-1"></a>1. [Unity「CEDEC 2026」で Unity AI 活用事例、グラフィックス最新機能、CoreCLR 移行など3セッションを実施][1] - Unity AI講演の日時、登壇者、会場、公開概要を示すUnity Japanの告知。
-
-<a id="ref-2"></a>2. [Unity AI Open Beta: How to get started][2] - AI Assistantのモード、AI Gateway、MCP Server、プロジェクト文脈を利用した操作の公式説明。
-
-<a id="ref-3"></a>3. [Unity AI Beta 2026 is here!][3] - 2026年1月開始のBeta 2026と、UI Toolkit、キューブマップ、3Dメッシュ・テクスチャ生成の公式告知。
-
-<a id="ref-4"></a>4. [Unity AI: AI Game Development Tools & RT3D Software][4] - Unity AIの現行機能、AI生成アセットの識別、権利確認、データ利用、Betaの注意事項に関する公式情報。
+<a id="ref-1"></a>1. [ユニティ・テクノロジーズ・ジャパン「Unity「CEDEC 2026」で Unity AI 活用事例、グラフィックス最新機能、CoreCLR 移行など3セッションを実施」][1] — ユニティ・テクノロジーズ・ジャパン、2026年7月9日。Unity AI講演の日時、登壇者、会場、公開概要を示す告知。
 
 [1]: https://unity3d.jp/news/unity-cedec-2026/
+
+<a id="ref-2"></a>2. [Unity「Unity's AI Tools in Beta: What's Included and How to Get Started」][2] — Unity公式ブログ、2026年5月5日。AI Assistantのモード、AI Gateway、MCP Server、プロジェクト文脈を利用した操作の公式説明。
+
 [2]: https://unity.com/blog/unity-ai-how-to-get-started
+
+<a id="ref-3"></a>3. [SamZ_XR（Unity AI Team）「Unity AI Beta 2026 is here!」][3] — Unity Discussions、2026年1月12日。2026年1月開始のBeta 2026と、UI Toolkit、キューブマップ、3Dメッシュ・テクスチャ生成の公式告知。
+
 [3]: https://discussions.unity.com/t/unity-ai-beta-2026-is-here/1703625
+
+<a id="ref-4"></a>4. [Unity「Unity's AI Tools for Game Development」][4] — Unity公式サイト。Unity AIの現行機能、AI生成アセットの識別、権利確認、データ利用、Betaの注意事項に関する公式情報。
+
 [4]: https://unity.com/features/ai
 
 ----
