@@ -14,6 +14,8 @@ difficulty: green
 
 ![1999年から2012年までのガラケー時代モバイルゲーム文化史を示す年表](image/feature-phone-history-timeline.webp)
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## 1999年、携帯電話の中に「街」ができた

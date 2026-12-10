@@ -24,6 +24,8 @@ difficulty: green
 
 ![フロム・ソフトウェアが業務アプリ開発から初代『KING'S FIELD』発売までに至る6項目の年表](image/fromsoftware-business-to-kings-field-timeline.webp)
 
+出典：フロム・ソフトウェア公式サイト[[1](#ref-1)][[2](#ref-2)]、shmuplations[[3](#ref-3)]をもとに作成
+
 ***
 
 ## 1. スーツを着たプログラマーたち

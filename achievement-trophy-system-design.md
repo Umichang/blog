@@ -50,6 +50,8 @@ PlayStation 3では、2008年7月2日配信のシステムソフトウェア2.40
 ![実績・トロフィー基盤の標準化年表](image/achievement-platform-standardization-timeline.webp)
 *個別ゲーム・コミュニティ内の先駆的な仕組みから、アカウントへ集約されるプラットフォーム標準機能への流れ。*
 
+出典：The Strong[[1](#ref-1)]、Xbox[[3](#ref-3)]、Valve[[4](#ref-4)]、PlayStation[[6](#ref-6)]の資料をもとに作成
+
 ***
 
 ## なぜ集めたくなるのか

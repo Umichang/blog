@@ -59,6 +59,8 @@ Valveが用いた「コンポーネントコストのボラティリティと供
 
 ![2026年のSteam Machineと主要ゲーム機における価格改定・発売の時系列](image/ai-demand-console-price-timeline.webp)
 
+出典：ソニー[[23](#ref-23)]、任天堂[[2](#ref-2)]、Xbox[[7](#ref-7)]の公式発表と、Steam Machineの報道[[17](#ref-17)]をもとに作成
+
 ***
 
 ## PS6・次期Xbox:発売時期・価格への影響

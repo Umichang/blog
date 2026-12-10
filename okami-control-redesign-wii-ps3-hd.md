@@ -20,6 +20,8 @@ difficulty: yellow
 
 ![『大神』の2006年PlayStation 2版発売から2026年の20周年までを並べた横方向の年表。](image/okami-hardware-release-timeline.webp)
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## 1. 水墨画風の表現は、筆しらべを呼び込むために選ばれた

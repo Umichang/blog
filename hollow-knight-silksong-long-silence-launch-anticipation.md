@@ -83,7 +83,11 @@ Team Cherryはオーストラリア・アデレードの小規模インディー
 
 ![発売10分後の7万5,000人から初日ピーク53万5,213人、9月6日の58万7,150人へ急増したSteam同時接続者数](image/silksong-steam-concurrent-players.webp)
 
+出典：SteamDB[[10](#ref-10)]をもとに作成
+
 ![Steam販売推計300万本超、全機種プレイヤー数推計500万人超、公式累計購入本数700万本超、Steam同時接続者数を別指標として整理した比較図](image/silksong-kpi-definitions.webp)
+
+出典：SteamDB[[10](#ref-10)]、報道[[11](#ref-11)]、Team Cherry[[12](#ref-12)]をもとに作成
 
 ### 3-2. 「3日間で500万人」と「700万本超」を混同しない
 

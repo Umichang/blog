@@ -16,6 +16,8 @@ difficulty: yellow
 
 ![任天堂の海賊版対策を本体・ゲーム・法の3段と共通の年代軸で整理した年表。1985年の10NESから2025年のSwitch 2のオンライン利用制限までを示し、2018年のSwitchの脆弱性公表を3DSのオンライン照合より左に配置している。](image/nintendo-anti-piracy-timeline.webp)
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## 本体が鍵を確かめる

@@ -64,6 +64,8 @@ ATTは広告そのものへの同意ではなく、Appleが定義する「トラ
 
 ![AppsFlyerの2021年5月調査によるゲームジャンル別ATT実装率。ハードコアとソーシャルカジノが29%、ミッドコアが23%、ハイパーカジュアルが17%、カジュアルが16%](image/mobile-game-att-implementation-rates-2021.webp)
 
+出典：AppsFlyer「iOS14とATTフレームワークに関するユーザー動向レポート」[[4](#ref-4)]をもとに作成
+
 このグラフのジャンル別数値は **オプトイン率でも、被害の大きさでもなく、アプリ側の実装率** である。したがって「ハイパーカジュアルの影響が17%だった」と読むのは誤りだ。AppsFlyer自身は、ユーザー情報に依存する広告収益の比重が大きいハイパーカジュアルで実装が進んでいない状況を指摘していた。広告収益依存ジャンルほど、IDFAを失ったときにターゲティング、広告単価、獲得元別LTVの三方から影響を受けやすいという構造的な脆弱性があったのである。[[4](#ref-4)]
 
 一方、課金収益の比重が高いゲームは、アカウント、課金、ゲーム内行動といったファーストパーティデータを持ちやすい。ATTの影響が小さいという意味ではないが、自社内で観測できる価値信号の種類と回収期間が異なる。この差が、後の計測設計にも表れる。
@@ -168,6 +170,8 @@ Adjustは、この3つを短期・中期・長期で相互補完する計測の�
 計画には、広告接触と成果を結ぶAttribution Reporting API、端末上のオークションでリマーケティングを支えるProtected Audience、関心カテゴリを扱うTopics、広告SDKをアプリ本体から隔離するSDK Runtimeなどが含まれた。[[14](#ref-14)] このため業界では、Androidも時間をかけて広告ID依存を縮小し、iOSに近い集約計測へ進むとの見方が広がった。
 
 ![iOSはATT義務化後にSKAN中心の集約計測が定着し、AndroidはPrivacy Sandbox発表後に主要広告API群の廃止へ至った対比年表](image/ios-android-privacy-attribution-timeline.webp)
+
+出典：Apple[[1](#ref-1)][[5](#ref-5)]、Google[[14](#ref-14)][[15](#ref-15)]の公式発表をもとに作成
 
 その想定は2025年に崩れた。Googleは **2025年10月17日**、エコシステムから得た期待価値への反応と「低い採用水準」を理由に、Attribution Reporting API、Protected Audience、Topics、SDK Runtimeなどを廃止すると公式発表した。Attribution Reporting、Protected Audience、TopicsはChrome版とAndroid版の両方が対象である。[[15](#ref-15)]
 

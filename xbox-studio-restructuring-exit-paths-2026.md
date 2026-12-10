@@ -52,6 +52,8 @@ Microsoftは2018年、Ninja Theory、Undead Labs、Compulsion Gamesの買収意�
 ![Xbox、Embracer Group、THQにおける買収・拡大と再編・売却の主な時点を並べた年表](image/xbox-studio-restructuring-timeline.webp)
 *図：買収・拡大から再編・売却に至る主な公表時点。*
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## 3. 「独立」「売却」「閉鎖」は、何を残して誰が引き受けるかの違いである

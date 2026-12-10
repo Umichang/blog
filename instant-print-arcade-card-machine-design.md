@@ -48,6 +48,8 @@ difficulty: yellow
 
 ![2003年から2016年にかけて、出力、所有、制御、個別出力と課金分離の接続が広がった年表](image/instant-print-history-timeline.webp)
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## 2. 完成品の在庫を、未印刷の媒体へ戻す

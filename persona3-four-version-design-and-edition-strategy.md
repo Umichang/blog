@@ -70,6 +70,8 @@ difficulty: yellow
 
 ![2006年から2024年の『ペルソナ3』4主要バージョンとEpisode Aegisの展開年表](image/persona3-version-timeline.webp)
 
+出典：本文の参照をもとに作成
+
 ***
 
 ## 3. 2009年の『ペルソナ3 ポータブル』：表示を引き、視点を足す
