@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:10:34 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:11:03 -0000</lastBuildDate>
+    <item>
+      <title>12日目：PS2入りのレコーダーとPS3入りのテレビ</title>
+      <link>https://umichang.github.io/blog/2026adv/day12-psx-cell-regza.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day12-psx-cell-regza.html</guid>
+      <description>PS2のゲームを遊べるDVDレコーダー「PSX」は実在した。では、PS3入りのテレビは？ CELL REGZAとPS2内蔵BRAVIAの違いをたどる。おまけはAppleが開発に関わった「ピピン アットマーク」。</description>
+      <pubDate>Fri, 11 Dec 2026 22:11:03 -0000</pubDate>
+    </item>
     <item>
       <title>11日目：『クソゲー』と『裏技』の語源</title>
       <link>https://umichang.github.io/blog/2026adv/day11-kusoge-urawaza-origin.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day10-space-invaders-speed-up.html</guid>
       <description>『スペースインベーダー』は敵が減ると速くなる。その理由を西角友宏氏の証言と米国販売元の説明から確かめる。おまけでは、ゲームの中身を動かすマイコンと、音を生み出すアナログ回路の組み合わせをたどる。</description>
       <pubDate>Wed, 09 Dec 2026 22:07:23 -0000</pubDate>
-    </item>
-    <item>
-      <title>その色は、何が得意で、何が苦手か――TCGを作ってみる③</title>
-      <link>https://umichang.github.io/blog/tcg-making-03-colors-and-classes.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/tcg-making-03-colors-and-classes.html</guid>
-      <description>6作品の色・クラス・タイプを比べ、デッキの得意と苦手を決める方法と、共通カードを加えても個性を残す工夫を考える。（シリーズ「TCGを作ってみる」第3回）</description>
-      <pubDate>Wed, 09 Dec 2026 01:07:20 -0000</pubDate>
     </item>
   </channel>
 </rss>

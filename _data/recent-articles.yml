@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day12-psx-cell-regza.md
+  published_at: '2026-12-11T22:11:03Z'
 - path: 2026adv/day11-kusoge-urawaza-origin.md
   published_at: '2026-12-10T22:10:34Z'
 - path: live-service-player-ban-economy-fraud-limits.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-10T00:02:07Z'
 - path: 2026adv/day10-space-invaders-speed-up.md
   published_at: '2026-12-09T22:07:23Z'
-- path: tcg-making-03-colors-and-classes.md
-  published_at: '2026-12-09T01:07:20Z'
