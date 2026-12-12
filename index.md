@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [その顔と声は、誰の了承で使うのか――ゲームの役者・声優の権利と、生成AI時代にやってはいけないこと](performer-voice-likeness-rights-in-games.md) 🟡
 - [相手の番に、何をさせるか――TCGを作ってみる⑤](tcg-making-05-interrupts-and-trimming-rules.md) 🟢
 - [12日目：PS2入りのレコーダーとPS3入りのテレビ](2026adv/day12-psx-cell-regza.md) 🟢
 - [11日目：『クソゲー』と『裏技』の語源](2026adv/day11-kusoge-urawaza-origin.md) 🟢
 - [BANは、何を止めるための道具か――運営型ゲームの不正への処分と、その限界](live-service-player-ban-economy-fraud-limits.md) 🟡
-- [その戦法は、誰が楽しむのか――TCGを作ってみる④](tcg-making-04-strategies-and-player-types.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -549,6 +549,7 @@
 - [小規模インディーのパブリッシング契約――比率より先に読むリクープ・分配原資・IP](indie-game-publishing-contract-revenue-recoup-ip.md) 🔴
 - [OpenTracks（旧DOVA-SYNDROME）の音源をゲームで使うには――音楽ゲームの利用条件と配布時の組み込み方](opentracks-dova-syndrome-game-embedding-music-game-terms.md) 🟡
 - [生成AIと著作権法 ― ゲーム業界の実務論点ガイド](generative-ai-copyright-game-industry-guide.md) 🔴
+- [その顔と声は、誰の了承で使うのか――ゲームの役者・声優の権利と、生成AI時代にやってはいけないこと](performer-voice-likeness-rights-in-games.md) 🟡
 - [AIで「勝手移植」が速くなる時代――速く作れることは、出してよい理由になるか](unauthorized-ports-ai-speed-is-not-permission.md) 🟡
 - [ゲームシステムに関わる特許：プランナーが知るべき特許リスクと取得戦略](game-system-patents-risks-and-strategy-for-planners.md) 🟡
 - [『パルワールド』訴訟はゲームデザインをどう動かしたか――特許係争と1.0正式版までの歩み](palworld-nintendo-patent-lawsuit-and-game-design-analysis.md) 🔴

@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:06:59 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:32:33 -0000</lastBuildDate>
+    <item>
+      <title>その顔と声は、誰の了承で使うのか――ゲームの役者・声優の権利と、生成AI時代にやってはいけないこと</title>
+      <link>https://umichang.github.io/blog/performer-voice-likeness-rights-in-games.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/performer-voice-likeness-rights-in-games.html</guid>
+      <description>津田健次郎氏の声をめぐる判決とゲームの制作事例から、顔のモデル・演技・声を担う人の権利を整理し、収録した台詞の利用と本人が口にしていない台詞の生成で、誰と何を約束するのかを考える。</description>
+      <pubDate>Sat, 12 Dec 2026 06:32:33 -0000</pubDate>
+    </item>
     <item>
       <title>相手の番に、何をさせるか――TCGを作ってみる⑤</title>
       <link>https://umichang.github.io/blog/tcg-making-05-interrupts-and-trimming-rules.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/live-service-player-ban-economy-fraud-limits.html</guid>
       <description>ブルーアーカイブの大規模な利用停止と、FF14・DQ10・FFXIの運営事例から、ゲーム内経済の不正に対して何を止め、何を取り戻すかを考え、処分の基準や公表する数字を企画段階でどう決めるかを解説する。</description>
       <pubDate>Thu, 10 Dec 2026 04:13:39 -0000</pubDate>
-    </item>
-    <item>
-      <title>その戦法は、誰が楽しむのか――TCGを作ってみる④</title>
-      <link>https://umichang.github.io/blog/tcg-making-04-strategies-and-player-types.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/tcg-making-04-strategies-and-player-types.html</guid>
-      <description>アグロ、コントロール、ミッドレンジ、コンボが作る対戦の流れを比べ、プレイヤーがその戦法を選ぶ理由から、用意するカードの役割を考える。（シリーズ「TCGを作ってみる」第4回）</description>
-      <pubDate>Thu, 10 Dec 2026 00:02:07 -0000</pubDate>
     </item>
   </channel>
 </rss>
