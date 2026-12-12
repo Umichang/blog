@@ -31,17 +31,17 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.html "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | [2](2026adv/day02-famicom-blowing-cartridges.html "2日目：ファミコンのカセットは、息を吹きかけると直る？") | [3](2026adv/day03-discord-started-as-game-studio.html "3日目：Discordは、ゲームを作る会社から始まった") | [4](2026adv/day04-slack-flickr-started-as-games.html "4日目：SlackもFlickrも、ゲームを作る途中で生まれた") | [5](2026adv/day05-nintendo-hanafuda-company.html "5日目：任天堂は花札の会社から始まった。そして、今も作っている") |
 | [6](2026adv/day06-net-slang-w-origin.html "6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？") | [7](2026adv/day07-puckman-to-pacman.html "7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？") | [8](2026adv/day08-polybius.html "8日目：幻のアーケードゲーム『Polybius』") | [9](2026adv/day09-final-fantasy-name-origin.html "9日目：『ファイナルファンタジー』の名前の由来") | [10](2026adv/day10-space-invaders-speed-up.html "10日目：『スペースインベーダー』は敵が減ると速くなる") | [11](2026adv/day11-kusoge-urawaza-origin.html "11日目：『クソゲー』と『裏技』の語源") | [12](2026adv/day12-psx-cell-regza.html "12日目：PS2入りのレコーダーとPS3入りのテレビ") |
-| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| [13](2026adv/day13-xbox-name-origin.html "13日目：『Xbox』の名前の由来") | 14 | 15 | 16 | 17 | 18 | 19 |
 | 20 | 21 | 22 | 23 | 24 | 25 |  |
 
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [13日目：『Xbox』の名前の由来](2026adv/day13-xbox-name-origin.md) 🟢
 - [その顔と声は、誰の了承で使うのか――ゲームの役者・声優の権利と、生成AI時代にやってはいけないこと](performer-voice-likeness-rights-in-games.md) 🟡
 - [相手の番に、何をさせるか――TCGを作ってみる⑤](tcg-making-05-interrupts-and-trimming-rules.md) 🟢
 - [12日目：PS2入りのレコーダーとPS3入りのテレビ](2026adv/day12-psx-cell-regza.md) 🟢
 - [11日目：『クソゲー』と『裏技』の語源](2026adv/day11-kusoge-urawaza-origin.md) 🟢
-- [BANは、何を止めるための道具か――運営型ゲームの不正への処分と、その限界](live-service-player-ban-economy-fraud-limits.md) 🟡
 
 <!-- recent-articles:end -->
 

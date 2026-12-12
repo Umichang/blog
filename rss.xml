@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:32:33 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:11:20 -0000</lastBuildDate>
+    <item>
+      <title>13日目：『Xbox』の名前の由来</title>
+      <link>https://umichang.github.io/blog/2026adv/day13-xbox-name-origin.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day13-xbox-name-origin.html</guid>
+      <description>Xboxという名前は、DirectX Boxという仮の呼び名から生まれた。別の名前を探しても残った経緯と、緑色の小話をたどる。おまけはPlayStationの開発名と『マトリックス』の関係。</description>
+      <pubDate>Sat, 12 Dec 2026 22:11:20 -0000</pubDate>
+    </item>
     <item>
       <title>その顔と声は、誰の了承で使うのか――ゲームの役者・声優の権利と、生成AI時代にやってはいけないこと</title>
       <link>https://umichang.github.io/blog/performer-voice-likeness-rights-in-games.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day11-kusoge-urawaza-origin.html</guid>
       <description>『クソゲー』の生みの親は、みうらじゅん氏なのか。1986年の雑誌と高橋名人の本に残る用例から確かめる。おまけでは『裏技』の命名をめぐる名人本人の説明と、ゲーム以前の用例をたどる。</description>
       <pubDate>Thu, 10 Dec 2026 22:10:34 -0000</pubDate>
-    </item>
-    <item>
-      <title>BANは、何を止めるための道具か――運営型ゲームの不正への処分と、その限界</title>
-      <link>https://umichang.github.io/blog/live-service-player-ban-economy-fraud-limits.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/live-service-player-ban-economy-fraud-limits.html</guid>
-      <description>ブルーアーカイブの大規模な利用停止と、FF14・DQ10・FFXIの運営事例から、ゲーム内経済の不正に対して何を止め、何を取り戻すかを考え、処分の基準や公表する数字を企画段階でどう決めるかを解説する。</description>
-      <pubDate>Thu, 10 Dec 2026 04:13:39 -0000</pubDate>
     </item>
   </channel>
 </rss>
