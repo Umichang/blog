@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [相手の番に、何をさせるか――TCGを作ってみる⑤](tcg-making-05-interrupts-and-trimming-rules.md) 🟢
 - [12日目：PS2入りのレコーダーとPS3入りのテレビ](2026adv/day12-psx-cell-regza.md) 🟢
 - [11日目：『クソゲー』と『裏技』の語源](2026adv/day11-kusoge-urawaza-origin.md) 🟢
 - [BANは、何を止めるための道具か――運営型ゲームの不正への処分と、その限界](live-service-player-ban-economy-fraud-limits.md) 🟡
 - [その戦法は、誰が楽しむのか――TCGを作ってみる④](tcg-making-04-strategies-and-player-types.md) 🟢
-- [10日目：『スペースインベーダー』は敵が減ると速くなる](2026adv/day10-space-invaders-speed-up.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -204,6 +204,7 @@
 - 第2回：[その1枚を、いつ出せるようにするか――TCGを作ってみる②](tcg-making-02-resources-and-cost.md) 🟢
 - 第3回：[その色は、何が得意で、何が苦手か――TCGを作ってみる③](tcg-making-03-colors-and-classes.md) 🟢
 - 第4回：[その戦法は、誰が楽しむのか――TCGを作ってみる④](tcg-making-04-strategies-and-player-types.md) 🟢
+- 第5回：[相手の番に、何をさせるか――TCGを作ってみる⑤](tcg-making-05-interrupts-and-trimming-rules.md) 🟢
 
 ### 🔍 タイトル別・体験設計の分析
 

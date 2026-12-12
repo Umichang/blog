@@ -1,5 +1,7 @@
 ---
 articles:
+- path: tcg-making-05-interrupts-and-trimming-rules.md
+  published_at: '2026-12-12T01:06:59Z'
 - path: 2026adv/day12-psx-cell-regza.md
   published_at: '2026-12-11T22:11:03Z'
 - path: 2026adv/day11-kusoge-urawaza-origin.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-10T04:13:39Z'
 - path: tcg-making-04-strategies-and-player-types.md
   published_at: '2026-12-10T00:02:07Z'
-- path: 2026adv/day10-space-invaders-speed-up.md
-  published_at: '2026-12-09T22:07:23Z'
