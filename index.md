@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [発表の日に、次の約束が始まる――ゲームを届ける①](game-promotion-01-map-from-announcement-to-launch.md) 🟢
 - [名刺の裏に、最初のデッキを書く――TCGを作ってみる 番外編](tcg-making-extra-paper-prototype-and-draw-odds.md) 🟢
 - [ロードが速くなると、ゲームの置き場所が変わる――SSDとキーカードから考える読み込み設計](storage-speed-and-where-games-can-live.md) 🟢
 - [13日目：『Xbox』の名前の由来](2026adv/day13-xbox-name-origin.md) 🟢
 - [その顔と声は、誰の了承で使うのか――ゲームの役者・声優の権利と、生成AI時代にやってはいけないこと](performer-voice-likeness-rights-in-games.md) 🟡
-- [相手の番に、何をさせるか――TCGを作ってみる⑤](tcg-making-05-interrupts-and-trimming-rules.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -538,6 +538,10 @@
 - [「Xbox」はいま、いくつの器を指しているのか ― 作品を出す側が確認すべきこと](xbox-multiple-containers-and-game-pass-supplier-decisions.md) 🟡
 - [eスポーツの歴史とビジネス構造――賞金、リーグ、配信、選手を支える仕組み](esports-history-and-business-structure.md) 🟢
 - [CEDEC2026予習：ゲーム発オリジナルIPのメディアミックス展開に見る企画論点――『アイドルマスター』『ブルーアーカイブ』、そして『ヘブンバーンズレッド』](cedec2026-media-mix-strategy-idolmaster-bluearchive-heaven-burns-red.md) 🟡
+
+#### 📣 ゲームを届ける――プロモーションと開発の連携
+
+- 第1回：[発表の日に、次の約束が始まる――ゲームを届ける①](game-promotion-01-map-from-announcement-to-launch.md) 🟢
 
 ### 📚 法務・知財・二次創作
 

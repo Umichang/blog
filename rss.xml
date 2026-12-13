@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 13 Dec 2026 02:17:31 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:17:47 -0000</lastBuildDate>
+    <item>
+      <title>発表の日に、次の約束が始まる――ゲームを届ける①</title>
+      <link>https://umichang.github.io/blog/game-promotion-01-map-from-announcement-to-launch.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-01-map-from-announcement-to-launch.html</guid>
+      <description>『ファイナルファンタジーXVI』の発表から発売までの約3年間をたどり、プランナーが映像や試遊版、早期購入特典をいつまでに用意するのかを、プロモーションの予定から逆算する。（シリーズ「ゲームを届ける」第1回）</description>
+      <pubDate>Sun, 13 Dec 2026 11:17:47 -0000</pubDate>
+    </item>
     <item>
       <title>名刺の裏に、最初のデッキを書く――TCGを作ってみる 番外編</title>
       <link>https://umichang.github.io/blog/tcg-making-extra-paper-prototype-and-draw-odds.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/performer-voice-likeness-rights-in-games.html</guid>
       <description>津田健次郎氏の声をめぐる判決とゲームの制作事例から、顔のモデル・演技・声を担う人の権利を整理し、収録した台詞の利用と本人が口にしていない台詞の生成で、誰と何を約束するのかを考える。</description>
       <pubDate>Sat, 12 Dec 2026 06:32:33 -0000</pubDate>
-    </item>
-    <item>
-      <title>相手の番に、何をさせるか――TCGを作ってみる⑤</title>
-      <link>https://umichang.github.io/blog/tcg-making-05-interrupts-and-trimming-rules.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/tcg-making-05-interrupts-and-trimming-rules.html</guid>
-      <description>6作品の割り込みとターンの進め方を比べ、相手の番にどんな判断を任せるか、対戦の手順を縮めるときにどの判断を残すかを考える。（シリーズ「TCGを作ってみる」第5回）</description>
-      <pubDate>Sat, 12 Dec 2026 01:06:59 -0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,7 @@
 ---
 articles:
+- path: game-promotion-01-map-from-announcement-to-launch.md
+  published_at: '2026-12-13T11:17:47Z'
 - path: tcg-making-extra-paper-prototype-and-draw-odds.md
   published_at: '2026-12-13T02:17:31Z'
 - path: storage-speed-and-where-games-can-live.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-12T22:11:20Z'
 - path: performer-voice-likeness-rights-in-games.md
   published_at: '2026-12-12T06:32:33Z'
-- path: tcg-making-05-interrupts-and-trimming-rules.md
-  published_at: '2026-12-12T01:06:59Z'
