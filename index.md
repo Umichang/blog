@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [ロードが速くなると、ゲームの置き場所が変わる――SSDとキーカードから考える読み込み設計](storage-speed-and-where-games-can-live.md) 🟢
 - [13日目：『Xbox』の名前の由来](2026adv/day13-xbox-name-origin.md) 🟢
 - [その顔と声は、誰の了承で使うのか――ゲームの役者・声優の権利と、生成AI時代にやってはいけないこと](performer-voice-likeness-rights-in-games.md) 🟡
 - [相手の番に、何をさせるか――TCGを作ってみる⑤](tcg-making-05-interrupts-and-trimming-rules.md) 🟢
 - [12日目：PS2入りのレコーダーとPS3入りのテレビ](2026adv/day12-psx-cell-regza.md) 🟢
-- [11日目：『クソゲー』と『裏技』の語源](2026adv/day11-kusoge-urawaza-origin.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -617,6 +617,7 @@
 
 ### ⚙️ ハードウェア技術・仕様・保護
 
+- [ロードが速くなると、ゲームの置き場所が変わる――SSDとキーカードから考える読み込み設計](storage-speed-and-where-games-can-live.md) 🟢
 - [パチンコ・パチスロの「抽選」と「演出」はなぜ分かれているのか――遊技機を支える一方向制御](pachinko-pachislot-lottery-performance-separation.md) 🟡
 - [ハードウェア「スペック戦争」の実態史――128ビットからテラフロップスまで](128-bit-to-teraflops-spec-wars.md) 🟢
 - [PCゲームと家庭用ゲーム機の性能差は、どこで生まれるのか――汎用OSと専用OSの違いから読む](pc-vs-console-gaming-performance-report.md) 🟡
