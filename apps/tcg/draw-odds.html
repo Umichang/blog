@@ -1,0 +1,333 @@
+<!--
+対応記事: tcg-making-extra-paper-prototype-and-draw-odds.md
+この文書は、Perplexity、Claude、ChatGPT の3つのAIの支援を受けて著述されたものです。MIT License にて提供されています。
+-->
+<!doctype html>
+<html lang="ja" data-theme="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCGのドロー確率</title>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--color-bg); color: var(--color-text); font: 1rem/1.55 var(--font-body); }
+  main { max-width: 70rem; margin: auto; padding: var(--space-3); display: grid; gap: var(--space-4); }
+  section { min-width: 0; padding: clamp(0.75rem, 3vw, 1.5rem); background: var(--color-surface); border: 1px solid var(--color-divider); }
+  h2 { margin: 0 0 0.75rem; font-size: 1.25rem; }
+  p { margin: 0.5rem 0; }
+  .fields, .results { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: 0.75rem; }
+  .fields label { display: grid; align-content: start; gap: 0.25rem; }
+  input, select { min-width: 0; width: 100%; padding: 0.5rem; border: 1px solid var(--color-divider); background: var(--color-bg); color: var(--color-text); font: inherit; }
+  input[type="checkbox"] { width: 1.2rem; height: 1.2rem; margin: 0; flex: none; accent-color: var(--color-accent); }
+  .check { display: flex; align-items: center; gap: 0.5rem; margin: 0.75rem 0; }
+  :focus-visible { outline: 2px solid var(--color-text); outline-offset: 3px; }
+  .result { padding: 0.75rem; background: var(--color-bg); min-width: 0; }
+  output { display: block; font-size: 1.4rem; font-weight: 700; }
+  code { overflow-wrap: anywhere; font-size: 0.9rem; }
+  table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; font-variant-numeric: tabular-nums; }
+  caption { text-align: left; font-weight: 700; margin-top: 0.5rem; }
+  th, td { text-align: right; border-bottom: 1px solid var(--color-divider); padding: 0.25rem 0.5rem; }
+  svg { display: block; width: 100%; aspect-ratio: 2 / 1; min-height: 190px; }
+  svg text { fill: var(--color-text); font: 12px var(--font-body); }
+  .grid-line { stroke: var(--color-divider); }
+  .first { color: var(--color-accent); }
+  .second { color: var(--color-text); }
+  .legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; }
+  .sample { display: inline-block; width: 1.5rem; border-top: 3px solid currentColor; vertical-align: middle; margin-right: 0.25rem; }
+  .sample.second { border-top-style: dashed; }
+  a { color: inherit; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <section aria-labelledby="calculator-title">
+    <h2 id="calculator-title">引ける確率を計算する</h2>
+    <form id="inputs">
+      <div class="fields">
+        <label for="deck">デッキの枚数<input id="deck" type="number" min="1" max="1000" step="1" value="20" required></label>
+        <label for="targets">目当てのカードの枚数<input id="targets" type="number" min="0" step="1" value="6" required></label>
+        <label for="wanted">何枚以上欲しいか<input id="wanted" type="number" min="1" step="1" value="1" required></label>
+        <label for="opening">初手の枚数<input id="opening" type="number" min="0" step="1" value="5" required></label>
+        <label for="turn">何ターン目までか<input id="turn" type="number" min="1" step="1" value="1" required></label>
+        <label for="order">先攻・後攻<select id="order"><option value="first">先攻</option><option value="second">後攻</option></select></label>
+      </div>
+      <label class="check" for="skip"><input id="skip" type="checkbox" checked>先攻は最初の番に引かない</label>
+    </form>
+    <p id="calculator-note" role="status"></p>
+    <div id="calculation" hidden>
+      <p id="seen"></p>
+      <div class="results">
+        <div class="result">
+          <span id="chance-label">目当ての枚数以上を引く確率</span>
+          <output id="chance" aria-labelledby="chance-label"></output>
+        </div>
+        <div class="result">Excelの式<br><code id="formula"></code></div>
+      </div>
+      <table>
+        <caption>引いた枚数ごとの確率</caption>
+        <thead><tr><th scope="col">目当てのカード</th><th scope="col">確率</th></tr></thead>
+        <tbody id="distribution"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="graph-title">
+    <h2 id="graph-title">ターンごとの確率</h2>
+    <p>計算機の条件で、各ターン最初のドローまでを数える。引ける枚数が山札の枚数を超える点は省く。</p>
+    <p id="graph-note" role="status"></p>
+    <div id="graph-content" hidden>
+      <div class="legend">
+        <span><span class="sample first"></span>先攻</span>
+        <span><span class="sample second"></span>後攻</span>
+      </div>
+      <svg id="graph" role="img" aria-label="1〜10ターン目の先攻・後攻の確率。数値は下の表で確認できる。"></svg>
+      <details>
+        <summary>グラフの数値を見る</summary>
+        <table>
+          <caption>先攻・後攻の確率</caption>
+          <thead><tr><th scope="col">自分のターン</th><th scope="col">先攻</th><th scope="col">後攻</th></tr></thead>
+          <tbody id="graph-values"></tbody>
+        </table>
+      </details>
+    </div>
+  </section>
+
+  <section aria-labelledby="mulligan-title">
+    <h2 id="mulligan-title">引き直しを1回入れると</h2>
+    <p>計算機のデッキ・目当て・初手の枚数を使う。初手に目当てが0枚のとき、全部戻して切り直す場合を比べる。</p>
+    <p id="mulligan-note" role="status"></p>
+    <div id="mulligan-results" class="results" hidden>
+      <div class="result"><span id="without-label">引き直しなしで1枚以上</span><output id="without" aria-labelledby="without-label"></output><code id="without-formula"></code></div>
+      <div class="result"><span id="with-label">引き直しありで1枚以上</span><output id="with" aria-labelledby="with-label"></output><code id="with-formula"></code></div>
+    </div>
+    <p>引き直しには代償を付けることも多い。<a href="https://www.pokemon-card.com/rules/howtoplay/basic_rules/02.html">ポケモンカードゲームの対戦準備</a>では、引き直した回数ぶんまで相手が追加で引ける場合がある。</p>
+  </section>
+</main>
+<script>
+'use strict';
+
+const root = document.documentElement;
+const main = document.querySelector('main');
+const byId = (id) => document.getElementById(id);
+const percent = (value) => (Math.min(1, Math.max(0, value)) * 100).toFixed(2) + '%';
+
+function applyTheme() {
+  let theme;
+  try {
+    theme = localStorage.getItem('theme-preference');
+  } catch {
+    theme = 'system';
+  }
+  root.dataset.theme = ['light', 'dark', 'system'].includes(theme) ? theme : 'system';
+}
+
+function observeFrameHeight() {
+  try {
+    const frame = window.frameElement;
+    if (!frame) return;
+    const resize = () => {
+      const contentHeight = Math.ceil(main.getBoundingClientRect().height);
+      // scrollHeightには現在の枠の高さも含まれるので、縮むときは先に枠を詰める。
+      if (contentHeight < window.innerHeight) frame.style.height = contentHeight + 'px';
+      const height = root.scrollHeight + 'px';
+      if (frame.style.height !== height) frame.style.height = height;
+    };
+    const observer = new ResizeObserver(resize);
+    observer.observe(main);
+    observer.observe(root);
+    resize();
+  } catch {
+    // 枠を参照できない場合は通常のページとして表示する。
+  }
+}
+
+function readInputs() {
+  return {
+    deck: byId('deck').valueAsNumber,
+    targets: byId('targets').valueAsNumber,
+    wanted: byId('wanted').valueAsNumber,
+    opening: byId('opening').valueAsNumber,
+    turn: byId('turn').valueAsNumber,
+    first: byId('order').value === 'first',
+    skip: byId('skip').checked
+  };
+}
+
+function baseError({ deck, targets, opening }) {
+  if (!Number.isSafeInteger(deck) || deck < 1 || deck > 1000) {
+    return 'デッキの枚数は1〜1,000の整数で入力してください。';
+  }
+  if (!Number.isSafeInteger(targets) || targets < 0 || targets > deck) {
+    return '目当てのカードの枚数は0〜デッキの枚数の整数で入力してください。';
+  }
+  if (!Number.isSafeInteger(opening) || opening < 0 || opening > deck) {
+    return '初手の枚数は0〜デッキの枚数の整数で入力してください。';
+  }
+  return '';
+}
+
+function setStatus(resultsId, noteId, message) {
+  byId(resultsId).hidden = Boolean(message);
+  byId(noteId).textContent = message;
+}
+
+function seenBy(opening, turn, first, skip) {
+  return opening + (turn - 1) + Number(!first || !skip);
+}
+
+function distribution(deck, targets, seen) {
+  const width = Math.min(targets, seen) + 1;
+  let probabilities = new Float64Array(width);
+  let next = new Float64Array(width);
+  probabilities[0] = 1;
+  for (let drawn = 0; drawn < seen; drawn += 1) {
+    next.fill(0);
+    const remaining = deck - drawn;
+    const minimum = Math.max(0, drawn - (deck - targets));
+    const maximum = Math.min(drawn, targets);
+    for (let hits = minimum; hits <= maximum; hits += 1) {
+      const targetsRemaining = targets - hits;
+      const otherRemaining = remaining - targetsRemaining;
+      if (otherRemaining > 0) next[hits] += probabilities[hits] * otherRemaining / remaining;
+      if (targetsRemaining > 0) next[hits + 1] += probabilities[hits] * targetsRemaining / remaining;
+    }
+    [probabilities, next] = [next, probabilities];
+  }
+  return probabilities;
+}
+
+function atLeast(probabilities, wanted) {
+  let chance = 0;
+  for (let hits = wanted; hits < probabilities.length; hits += 1) chance += probabilities[hits];
+  return chance;
+}
+
+function excelFormula(deck, targets, seen, wanted) {
+  const minimum = Math.max(0, seen - (deck - targets));
+  const maximum = Math.min(seen, targets);
+  // HYPGEOM.DISTは取り得る枚数の範囲外を渡すとエラーになる。
+  if (wanted <= minimum) return '=1';
+  if (wanted > maximum) return '=0';
+  return '=1-HYPGEOM.DIST(' + [wanted - 1, seen, targets, deck, 'TRUE'].join(',') + ')';
+}
+
+function tableRow(values) {
+  const row = document.createElement('tr');
+  values.forEach((value, index) => {
+    const cell = document.createElement(index === 0 ? 'th' : 'td');
+    if (index === 0) cell.scope = 'row';
+    cell.textContent = value;
+    row.append(cell);
+  });
+  return row;
+}
+
+function renderCalculator(input, sharedError, wantedError) {
+  const { deck, targets, wanted, opening, turn, first, skip } = input;
+  const seen = seenBy(opening, turn, first, skip);
+  let error = sharedError || wantedError;
+  if (!error && (!Number.isSafeInteger(turn) || turn < 1)) error = 'ターンは1以上の整数で入力してください。';
+  if (!error && seen > deck) error = '見る枚数（' + seen + '枚）がデッキを超えています。ターンや初手の枚数を減らしてください。';
+  setStatus('calculation', 'calculator-note', error);
+  if (error) return;
+  const probabilities = distribution(deck, targets, seen);
+  byId('seen').textContent = '見る枚数は' + seen + '枚（初手' + opening + '枚、その後' + (seen - opening) + '枚）。';
+  byId('chance').textContent = percent(atLeast(probabilities, wanted));
+  byId('formula').textContent = excelFormula(deck, targets, seen, wanted);
+  byId('distribution').replaceChildren(...Array.from(probabilities, (value, hits) => tableRow([hits + '枚', percent(value)])));
+}
+
+function svgElement(name, attributes, content = '') {
+  const element = document.createElementNS('http://www.w3.org/2000/svg', name);
+  Object.entries(attributes).forEach(([key, value]) => element.setAttribute(key, value));
+  if (content) element.textContent = content;
+  return element;
+}
+
+function renderGraph({ deck, targets, wanted, opening, skip }, error) {
+  setStatus('graph-content', 'graph-note', error);
+  if (error) return;
+  const svg = byId('graph');
+  const width = Math.round(svg.clientWidth);
+  const height = Math.round(svg.clientHeight);
+  const x = (turn) => 46 + (turn - 1) * (width - 62) / 9;
+  const y = (chance) => 14 + (1 - chance) * (height - 48);
+  svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
+  svg.replaceChildren();
+  for (const tick of [0, 0.25, 0.5, 0.75, 1]) {
+    svg.append(
+      svgElement('line', { x1: x(1), x2: x(10), y1: y(tick), y2: y(tick), class: 'grid-line' }),
+      svgElement('text', { x: x(1) - 6, y: y(tick) + 4, 'text-anchor': 'end' }, tick * 100 + '%')
+    );
+  }
+  svg.append(svgElement('text', { x: (x(1) + x(10)) / 2, y: height - 2, 'text-anchor': 'middle' }, '自分のターン'));
+  const graphData = Array.from({ length: 10 }, (_, index) => {
+    const turn = index + 1;
+    svg.append(svgElement('text', { x: x(turn), y: y(0) + 18, 'text-anchor': 'middle' }, String(turn)));
+    return [true, false].map((first) => {
+      const seen = seenBy(opening, turn, first, skip);
+      return seen > deck ? null : atLeast(distribution(deck, targets, seen), wanted);
+    });
+  });
+  ['first', 'second'].forEach((name, column) => {
+    const points = graphData.flatMap((row, index) => row[column] === null ? [] : [[x(index + 1), y(row[column])]]);
+    svg.append(svgElement('polyline', {
+      points: points.map((point) => point.join(',')).join(' '),
+      fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, class: name,
+      'stroke-dasharray': column === 0 ? 'none' : '6 4'
+    }));
+    points.forEach(([cx, cy]) => {
+      svg.append(svgElement('circle', { cx, cy, r: column === 0 ? 4 : 2, fill: 'currentColor', class: name }));
+    });
+  });
+  byId('graph-values').replaceChildren(...graphData.map((row, index) => tableRow([
+    (index + 1) + 'ターン目', ...row.map((chance) => chance === null ? '—' : percent(chance))
+  ])));
+}
+
+function renderMulligan({ deck, targets, opening }, error) {
+  setStatus('mulligan-results', 'mulligan-note', error);
+  if (error) return;
+  const probabilities = distribution(deck, targets, opening);
+  const hit = atLeast(probabilities, 1);
+  byId('without').textContent = percent(hit);
+  byId('with').textContent = percent(hit * (1 + probabilities[0]));
+  const formula = excelFormula(deck, targets, opening, 1);
+  byId('without-formula').textContent = formula;
+  byId('with-formula').textContent = formula === '=0' || formula === '=1'
+    ? formula
+    : formula + '^2';
+}
+
+function update() {
+  const input = readInputs();
+  const sharedError = baseError(input);
+  const wantedError = !Number.isSafeInteger(input.wanted) || input.wanted < 1 || input.wanted > input.deck
+    ? '欲しい枚数は1〜デッキの枚数の整数で入力してください。' : '';
+  renderCalculator(input, sharedError, wantedError);
+  renderGraph(input, sharedError || wantedError);
+  renderMulligan(input, sharedError);
+}
+
+byId('inputs').addEventListener('input', update);
+byId('inputs').addEventListener('submit', (event) => event.preventDefault());
+window.addEventListener('storage', (event) => {
+  if (event.key === 'theme-preference' || event.key === null) applyTheme();
+});
+
+let graphWidth = 0;
+new ResizeObserver(([entry]) => {
+  const width = entry.contentRect.width;
+  if (width === 0 || width === graphWidth) return;
+  graphWidth = width;
+  const input = readInputs();
+  if (!byId('graph-content').hidden) renderGraph(input, '');
+}).observe(byId('graph'));
+applyTheme();
+update();
+observeFrameHeight();
+</script>
+</body>
+</html>

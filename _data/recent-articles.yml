@@ -1,5 +1,7 @@
 ---
 articles:
+- path: tcg-making-extra-paper-prototype-and-draw-odds.md
+  published_at: '2026-12-13T02:17:31Z'
 - path: storage-speed-and-where-games-can-live.md
   published_at: '2026-12-13T01:50:19Z'
 - path: 2026adv/day13-xbox-name-origin.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-12T06:32:33Z'
 - path: tcg-making-05-interrupts-and-trimming-rules.md
   published_at: '2026-12-12T01:06:59Z'
-- path: 2026adv/day12-psx-cell-regza.md
-  published_at: '2026-12-11T22:11:03Z'

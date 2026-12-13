@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [名刺の裏に、最初のデッキを書く――TCGを作ってみる 番外編](tcg-making-extra-paper-prototype-and-draw-odds.md) 🟢
 - [ロードが速くなると、ゲームの置き場所が変わる――SSDとキーカードから考える読み込み設計](storage-speed-and-where-games-can-live.md) 🟢
 - [13日目：『Xbox』の名前の由来](2026adv/day13-xbox-name-origin.md) 🟢
 - [その顔と声は、誰の了承で使うのか――ゲームの役者・声優の権利と、生成AI時代にやってはいけないこと](performer-voice-likeness-rights-in-games.md) 🟡
 - [相手の番に、何をさせるか――TCGを作ってみる⑤](tcg-making-05-interrupts-and-trimming-rules.md) 🟢
-- [12日目：PS2入りのレコーダーとPS3入りのテレビ](2026adv/day12-psx-cell-regza.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -205,6 +205,7 @@
 - 第3回：[その色は、何が得意で、何が苦手か――TCGを作ってみる③](tcg-making-03-colors-and-classes.md) 🟢
 - 第4回：[その戦法は、誰が楽しむのか――TCGを作ってみる④](tcg-making-04-strategies-and-player-types.md) 🟢
 - 第5回：[相手の番に、何をさせるか――TCGを作ってみる⑤](tcg-making-05-interrupts-and-trimming-rules.md) 🟢
+- 番外編：[名刺の裏に、最初のデッキを書く――TCGを作ってみる 番外編](tcg-making-extra-paper-prototype-and-draw-odds.md) 🟢
 
 ### 🔍 タイトル別・体験設計の分析
 
