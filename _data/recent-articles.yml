@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day15-brazil-console-tax.md
+  published_at: '2026-12-14T22:11:12Z'
 - path: delivering-games-to-mac-three-routes.md
   published_at: '2026-12-14T12:04:01Z'
 - path: game-promotion-02-reveal-materials-step-by-step.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-13T22:11:35Z'
 - path: game-promotion-01-map-from-announcement-to-launch.md
   published_at: '2026-12-13T11:17:47Z'
-- path: tcg-making-extra-paper-prototype-and-draw-odds.md
-  published_at: '2026-12-13T02:17:31Z'
