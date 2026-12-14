@@ -209,7 +209,7 @@
 
 ### 🔍 タイトル別・体験設計の分析
 
-- [『The Last of Us』は、なぜ「生き残る判断」を手放させないのか](the-last-of-us-single-player-core-design.md) 🟡
+- [『The Last of Us』は、なぜ「生き残る判断」を手放させないのか――資源、遭遇、敵AI、エリーのAIから読む設計](the-last-of-us-single-player-core-design.md) 🟡
 - [『METAL GEAR SOLID 3』は「サバイバル」をどう数値と操作へ翻訳したか――『METAL GEAR SOLID Δ』に学ぶ、変えないための変更](metal-gear-solid-3-survival-system-remake-translation.md) 🟡
 - [『METAL GEAR SOLID 4』のオクトカムは何を自動化したのか――迷彩と長大なカットシーンから読む、プレイヤーの裁量の設計](metal-gear-solid-4-octocamo-cutscene-agency.md) 🟡
 - [『バイオハザード4』と『バイオRE:4』——変えた設計、変えなかった設計](re4-vs-re4remake-game-design.md) 🟡
