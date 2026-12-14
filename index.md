@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [Macにゲームを届ける三つの道――iPad版、Mac向けの版、Windows版の翻訳](delivering-games-to-mac-three-routes.md) 🟡
 - [次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
 - [14日目：高橋名人は逮捕された？](2026adv/day14-takahashi-meijin-legend.md) 🟢
 - [発表の日に、次の約束が始まる――ゲームを届ける①](game-promotion-01-map-from-announcement-to-launch.md) 🟢
 - [名刺の裏に、最初のデッキを書く――TCGを作ってみる 番外編](tcg-making-extra-paper-prototype-and-draw-odds.md) 🟢
-- [ロードが速くなると、ゲームの置き場所が変わる――SSDとキーカードから考える読み込み設計](storage-speed-and-where-games-can-live.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -631,6 +631,7 @@
 - [海賊版をどう止め、正規のプレイヤーをどう守るか——任天堂の対策史を、本体・ゲーム・法の三つの手段で読む](nintendo-hardware-anti-piracy-report.md) 🟡
 - [Nintendo Switch 2の電池交換対応から読む、EU規制がハードウェア設計を変える仕組み](nintendo-switch-2-eu-battery-regulation-design.md) 🔴
 - [Nintendo Switch 2へ移植できるゲームは何で決まるのか――重量級タイトルから読む四つの判定軸](switch-2-portability-four-axes.md) 🟡
+- [Macにゲームを届ける三つの道――iPad版、Mac向けの版、Windows版の翻訳](delivering-games-to-mac-three-routes.md) 🟡
 
 ### 🖥️ 国産PCプラットフォーム史
 
