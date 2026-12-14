@@ -8,7 +8,8 @@ difficulty: yellow
 
 2026年12月14日19時30分、『アークナイツ：エンドフィールド』の公式Xが、短い告知を出した。[[1](#ref-1)]
 
-<blockquote class="twitter-tweet" data-dnt="true" data-conversation="none" data-lang="ja"><p lang="ja" dir="ltr">『アークナイツ：エンドフィールド』Mac App Store版リリース決定！ 乞うご期待！</p>&mdash; アークナイツ：エンドフィールド (@AKEndfieldJP) <a href="https://x.com/AKEndfieldJP/status/2132422854193123505">2026年12月14日</a></blockquote>
+<blockquote class="twitter-tweet" data-dnt="true"><p lang="ja" dir="ltr">『アークナイツ：エンドフィールド』Mac App Store版リリース決定！ 乞うご期待！</p>&mdash; アークナイツ：エンドフィールド (@AKEndfieldJP) <a href="https://x.com/AKEndfieldJP/status/2132422854193123505">2026年12月14日</a></blockquote>
+
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 すでにiPadで遊んでいる人なら、同じアプリをMacにもダウンロードできるようになるのか、と気になるかもしれない。告知時点で、iOS版のApp Storeの互換性欄にはiPhone、iPad、Apple Visionの記載があり、Macは含まれていない。[[2](#ref-2)]
