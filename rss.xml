@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 13 Dec 2026 22:11:35 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:36:02 -0000</lastBuildDate>
+    <item>
+      <title>次に見せるものと、取っておくもの――ゲームを届ける②</title>
+      <link>https://umichang.github.io/blog/game-promotion-02-reveal-materials-step-by-step.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-02-reveal-materials-step-by-step.html</guid>
+      <description>『ファイナルファンタジーXVI』の予告映像をたどり、何をどの順に見せるか、宣伝で見せた遊びと製品のずれをどう防ぐかを、撮影の準備やストアの画像規則から考える。（シリーズ「ゲームを届ける」第2回）</description>
+      <pubDate>Mon, 14 Dec 2026 07:36:02 -0000</pubDate>
+    </item>
     <item>
       <title>14日目：高橋名人は逮捕された？</title>
       <link>https://umichang.github.io/blog/2026adv/day14-takahashi-meijin-legend.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/storage-speed-and-where-games-can-live.html</guid>
       <description>PS5、Xbox Series X｜S、Nintendo Switch 2、PCの読み込みを比べ、ストレージの高速化がゲームの作り方と、遊べる置き場所の条件をどう変えたかを解説する。</description>
       <pubDate>Sun, 13 Dec 2026 01:50:19 -0000</pubDate>
-    </item>
-    <item>
-      <title>13日目：『Xbox』の名前の由来</title>
-      <link>https://umichang.github.io/blog/2026adv/day13-xbox-name-origin.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day13-xbox-name-origin.html</guid>
-      <description>Xboxという名前は、DirectX Boxという仮の呼び名から生まれた。別の名前を探しても残った経緯と、緑色の小話をたどる。おまけはPlayStationの開発名と『マトリックス』の関係。</description>
-      <pubDate>Sat, 12 Dec 2026 22:11:20 -0000</pubDate>
     </item>
   </channel>
 </rss>

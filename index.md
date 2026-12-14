@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
 - [14日目：高橋名人は逮捕された？](2026adv/day14-takahashi-meijin-legend.md) 🟢
 - [発表の日に、次の約束が始まる――ゲームを届ける①](game-promotion-01-map-from-announcement-to-launch.md) 🟢
 - [名刺の裏に、最初のデッキを書く――TCGを作ってみる 番外編](tcg-making-extra-paper-prototype-and-draw-odds.md) 🟢
 - [ロードが速くなると、ゲームの置き場所が変わる――SSDとキーカードから考える読み込み設計](storage-speed-and-where-games-can-live.md) 🟢
-- [13日目：『Xbox』の名前の由来](2026adv/day13-xbox-name-origin.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -542,6 +542,7 @@
 #### 📣 ゲームを届ける――プロモーションと開発の連携
 
 - 第1回：[発表の日に、次の約束が始まる――ゲームを届ける①](game-promotion-01-map-from-announcement-to-launch.md) 🟢
+- 第2回：[次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
 
 ### 📚 法務・知財・二次創作
 
