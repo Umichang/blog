@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:48:59 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:15:00 -0000</lastBuildDate>
+    <item>
+      <title>16日目：ドラクエの土日発売は法律で決まっていた？</title>
+      <link>https://umichang.github.io/blog/2026adv/day16-dragon-quest-weekend-law.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day16-dragon-quest-weekend-law.html</guid>
+      <description>ドラクエの土日発売は法律で決まっていた？　1988年の騒動とプロデューサーの証言、木曜発売だったドラクエXをたどり、噂を確かめる。HD-2D版ドラクエIIIの発売日も紹介。</description>
+      <pubDate>Tue, 15 Dec 2026 22:15:00 -0000</pubDate>
+    </item>
     <item>
       <title>正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方</title>
       <link>https://umichang.github.io/blog/discrimination-lgbtq-and-japanese-games-no-single-answer.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/delivering-games-to-mac-three-routes.html</guid>
       <description>iPad版をそのまま配信する方法、Mac向けの版を用意する方法、Windows版の処理を変換する方法を比べ、操作や購入、セーブデータの引き継ぎをどう設計し、macOSの更新にどう備えるかを考える。</description>
       <pubDate>Mon, 14 Dec 2026 12:04:01 -0000</pubDate>
-    </item>
-    <item>
-      <title>次に見せるものと、取っておくもの――ゲームを届ける②</title>
-      <link>https://umichang.github.io/blog/game-promotion-02-reveal-materials-step-by-step.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-02-reveal-materials-step-by-step.html</guid>
-      <description>『ファイナルファンタジーXVI』の予告映像をたどり、何をどの順に見せるか、宣伝で見せた遊びと製品のずれをどう防ぐかを、撮影の準備やストアの画像規則から考える。（シリーズ「ゲームを届ける」第2回）</description>
-      <pubDate>Mon, 14 Dec 2026 07:36:02 -0000</pubDate>
     </item>
   </channel>
 </rss>

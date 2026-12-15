@@ -31,17 +31,17 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.html "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | [2](2026adv/day02-famicom-blowing-cartridges.html "2日目：ファミコンのカセットは、息を吹きかけると直る？") | [3](2026adv/day03-discord-started-as-game-studio.html "3日目：Discordは、ゲームを作る会社から始まった") | [4](2026adv/day04-slack-flickr-started-as-games.html "4日目：SlackもFlickrも、ゲームを作る途中で生まれた") | [5](2026adv/day05-nintendo-hanafuda-company.html "5日目：任天堂は花札の会社から始まった。そして、今も作っている") |
 | [6](2026adv/day06-net-slang-w-origin.html "6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？") | [7](2026adv/day07-puckman-to-pacman.html "7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？") | [8](2026adv/day08-polybius.html "8日目：幻のアーケードゲーム『Polybius』") | [9](2026adv/day09-final-fantasy-name-origin.html "9日目：『ファイナルファンタジー』の名前の由来") | [10](2026adv/day10-space-invaders-speed-up.html "10日目：『スペースインベーダー』は敵が減ると速くなる") | [11](2026adv/day11-kusoge-urawaza-origin.html "11日目：『クソゲー』と『裏技』の語源") | [12](2026adv/day12-psx-cell-regza.html "12日目：PS2入りのレコーダーとPS3入りのテレビ") |
-| [13](2026adv/day13-xbox-name-origin.html "13日目：『Xbox』の名前の由来") | [14](2026adv/day14-takahashi-meijin-legend.html "14日目：高橋名人は逮捕された？") | [15](2026adv/day15-brazil-console-tax.html "15日目：ブラジルではゲーム機に100％の関税？") | 16 | 17 | 18 | 19 |
+| [13](2026adv/day13-xbox-name-origin.html "13日目：『Xbox』の名前の由来") | [14](2026adv/day14-takahashi-meijin-legend.html "14日目：高橋名人は逮捕された？") | [15](2026adv/day15-brazil-console-tax.html "15日目：ブラジルではゲーム機に100％の関税？") | [16](2026adv/day16-dragon-quest-weekend-law.html "16日目：ドラクエの土日発売は法律で決まっていた？") | 17 | 18 | 19 |
 | 20 | 21 | 22 | 23 | 24 | 25 |  |
 
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [16日目：ドラクエの土日発売は法律で決まっていた？](2026adv/day16-dragon-quest-weekend-law.md) 🟢
 - [正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方](discrimination-lgbtq-and-japanese-games-no-single-answer.md) 🟡
 - [誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
 - [15日目：ブラジルではゲーム機に100％の関税？](2026adv/day15-brazil-console-tax.md) 🟢
 - [Macにゲームを届ける三つの道――iPad版、Mac向けの版、Windows版の翻訳](delivering-games-to-mac-three-routes.md) 🟡
-- [次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
 
 <!-- recent-articles:end -->
 
