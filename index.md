@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方](discrimination-lgbtq-and-japanese-games-no-single-answer.md) 🟡
 - [誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
 - [15日目：ブラジルではゲーム機に100％の関税？](2026adv/day15-brazil-console-tax.md) 🟢
 - [Macにゲームを届ける三つの道――iPad版、Mac向けの版、Windows版の翻訳](delivering-games-to-mac-three-routes.md) 🟡
 - [次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
-- [14日目：高橋名人は逮捕された？](2026adv/day14-takahashi-meijin-legend.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -566,6 +566,7 @@
 ### 🎨 表現・配信・レーティング
 
 - [CEDEC2026予習：ゲーム企画者のための文化盗用リスク管理](cedec2026-cultural-appropriation-risk-management-for-game-planners.md) 🟡
+- [正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方](discrimination-lgbtq-and-japanese-games-no-single-answer.md) 🟡
 - [表現の自由がある国で、なぜ使えない表現があるのか——赤十字・鉤十字・レーティングが引く三つの線](restricted-symbols-red-cross-swastika-free-expression.md) 🟡
 - [ゲームプレイの配信と二次創作：ルール設計の実践ガイド](game-streaming-fan-creation-guideline-design.md) 🟡
 - [ゲームの審査は何を見て、何を拒むのか——各国のレーティングが表現から課金と交流の仕組みへ広げた線](game-global-rating-regulations.md) 🟡
