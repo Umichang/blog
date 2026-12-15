@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
 - [15日目：ブラジルではゲーム機に100％の関税？](2026adv/day15-brazil-console-tax.md) 🟢
 - [Macにゲームを届ける三つの道――iPad版、Mac向けの版、Windows版の翻訳](delivering-games-to-mac-three-routes.md) 🟡
 - [次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
 - [14日目：高橋名人は逮捕された？](2026adv/day14-takahashi-meijin-legend.md) 🟢
-- [発表の日に、次の約束が始まる――ゲームを届ける①](game-promotion-01-map-from-announcement-to-launch.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -543,6 +543,7 @@
 
 - 第1回：[発表の日に、次の約束が始まる――ゲームを届ける①](game-promotion-01-map-from-announcement-to-launch.md) 🟢
 - 第2回：[次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
+- 第3回：[誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
 
 ### 📚 法務・知財・二次創作
 
