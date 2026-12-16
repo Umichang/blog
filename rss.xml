@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:15:24 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:51:43 -0000</lastBuildDate>
+    <item>
+      <title>発売のあとも、知らせは続く――ゲームを届ける⑤</title>
+      <link>https://umichang.github.io/blog/game-promotion-05-after-launch-and-live-updates.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-05-after-launch-and-live-updates.html</guid>
+      <description>『ファイナルファンタジーXVI』の発売後の更新と追加コンテンツ、運営タイトルの予告番組、ストアの告知枠、毎日の公式SNSを例に、プレイヤーに何をどの間隔で知らせ、開発の現場が何を用意するかを考える。（シリーズ「ゲームを届ける」第5回）</description>
+      <pubDate>Wed, 16 Dec 2026 23:51:43 -0000</pubDate>
+    </item>
     <item>
       <title>17日目：『ファイナルファンタジーXV』は『ヴェルサスXIII』だった</title>
       <link>https://umichang.github.io/blog/2026adv/day17-ffxv-versus-xiii.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day16-dragon-quest-weekend-law.html</guid>
       <description>ドラクエの土日発売は法律で決まっていた？　1988年の騒動とプロデューサーの証言、木曜発売だったドラクエXをたどり、噂を確かめる。HD-2D版ドラクエIIIの発売日も紹介。</description>
       <pubDate>Tue, 15 Dec 2026 22:15:00 -0000</pubDate>
-    </item>
-    <item>
-      <title>正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方</title>
-      <link>https://umichang.github.io/blog/discrimination-lgbtq-and-japanese-games-no-single-answer.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/discrimination-lgbtq-and-japanese-games-no-single-answer.html</guid>
-      <description>『アサシン クリード シャドウズ』の弥助をめぐる議論を入口に、『トモダチコレクション』『ドラゴンクエストXI』『ファイナルファンタジーXVI』『ペルソナ5 ザ・ロイヤル』から、差別やLGBTQ+に関わる表現を作り手がどう選び、受け手がどう読んだかをたどる。</description>
-      <pubDate>Tue, 15 Dec 2026 10:48:59 -0000</pubDate>
     </item>
   </channel>
 </rss>

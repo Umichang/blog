@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [発売のあとも、知らせは続く――ゲームを届ける⑤](game-promotion-05-after-launch-and-live-updates.md) 🟢
 - [17日目：『ファイナルファンタジーXV』は『ヴェルサスXIII』だった](2026adv/day17-ffxv-versus-xiii.md) 🟢
 - [どの時代の制約を借りて、どこで破るか――ドット絵、HD-2D、ローポリの新作を企画する](pixel-art-hd2d-and-lowpoly-demake-planning.md) 🟡
 - [発売日の朝に、何がそろっているか――ゲームを届ける④](game-promotion-04-launch-day-and-the-weeks-before.md) 🟢
 - [16日目：ドラクエの土日発売は法律で決まっていた？](2026adv/day16-dragon-quest-weekend-law.md) 🟢
-- [正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方](discrimination-lgbtq-and-japanese-games-no-single-answer.md) 🟡
 
 <!-- recent-articles:end -->
 
@@ -546,6 +546,7 @@
 - 第2回：[次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
 - 第3回：[誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
 - 第4回：[発売日の朝に、何がそろっているか――ゲームを届ける④](game-promotion-04-launch-day-and-the-weeks-before.md) 🟢
+- 第5回：[発売のあとも、知らせは続く――ゲームを届ける⑤](game-promotion-05-after-launch-and-live-updates.md) 🟢
 
 ### 📚 法務・知財・二次創作
 
