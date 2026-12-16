@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [発売日の朝に、何がそろっているか――ゲームを届ける④](game-promotion-04-launch-day-and-the-weeks-before.md) 🟢
 - [正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方](discrimination-lgbtq-and-japanese-games-no-single-answer.md) 🟡
 - [誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
 - [15日目：ブラジルではゲーム機に100％の関税？](2026adv/day15-brazil-console-tax.md) 🟢
 - [Macにゲームを届ける三つの道――iPad版、Mac向けの版、Windows版の翻訳](delivering-games-to-mac-three-routes.md) 🟡
-- [次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -544,6 +544,7 @@
 - 第1回：[発表の日に、次の約束が始まる――ゲームを届ける①](game-promotion-01-map-from-announcement-to-launch.md) 🟢
 - 第2回：[次に見せるものと、取っておくもの――ゲームを届ける②](game-promotion-02-reveal-materials-step-by-step.md) 🟢
 - 第3回：[誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
+- 第4回：[発売日の朝に、何がそろっているか――ゲームを届ける④](game-promotion-04-launch-day-and-the-weeks-before.md) 🟢
 
 ### 📚 法務・知財・二次創作
 

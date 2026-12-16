@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:48:59 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:32:11 -0000</lastBuildDate>
+    <item>
+      <title>発売日の朝に、何がそろっているか――ゲームを届ける④</title>
+      <link>https://umichang.github.io/blog/game-promotion-04-launch-day-and-the-weeks-before.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-04-launch-day-and-the-weeks-before.html</guid>
+      <description>『ファイナルファンタジーXVI』の発売直前の約1か月をたどり、版ごとの特典、事前ダウンロード、発売前の更新、生放送での回答を、発売日の朝にプレイヤーの手元に何をそろえるかという視点で考える。（シリーズ「ゲームを届ける」第4回）</description>
+      <pubDate>Wed, 16 Dec 2026 00:32:11 -0000</pubDate>
+    </item>
     <item>
       <title>正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方</title>
       <link>https://umichang.github.io/blog/discrimination-lgbtq-and-japanese-games-no-single-answer.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/delivering-games-to-mac-three-routes.html</guid>
       <description>iPad版をそのまま配信する方法、Mac向けの版を用意する方法、Windows版の処理を変換する方法を比べ、操作や購入、セーブデータの引き継ぎをどう設計し、macOSの更新にどう備えるかを考える。</description>
       <pubDate>Mon, 14 Dec 2026 12:04:01 -0000</pubDate>
-    </item>
-    <item>
-      <title>次に見せるものと、取っておくもの――ゲームを届ける②</title>
-      <link>https://umichang.github.io/blog/game-promotion-02-reveal-materials-step-by-step.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-02-reveal-materials-step-by-step.html</guid>
-      <description>『ファイナルファンタジーXVI』の予告映像をたどり、何をどの順に見せるか、宣伝で見せた遊びと製品のずれをどう防ぐかを、撮影の準備やストアの画像規則から考える。（シリーズ「ゲームを届ける」第2回）</description>
-      <pubDate>Mon, 14 Dec 2026 07:36:02 -0000</pubDate>
     </item>
   </channel>
 </rss>
