@@ -42,7 +42,6 @@
 - [正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方](discrimination-lgbtq-and-japanese-games-no-single-answer.md) 🟡
 - [誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
 - [15日目：ブラジルではゲーム機に100％の関税？](2026adv/day15-brazil-console-tax.md) 🟢
-- [Macにゲームを届ける三つの道――iPad版、Mac向けの版、Windows版の翻訳](delivering-games-to-mac-three-routes.md) 🟡
 
 <!-- recent-articles:end -->
 

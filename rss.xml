@@ -41,12 +41,5 @@
       <description>ブラジルのゲーム機に一律100％の関税がかかり、市場がないという噂を検証。PS4の価格と減税の経緯、大きなゲーム市場、マスターシステムの長い歴史をたどる。</description>
       <pubDate>Mon, 14 Dec 2026 22:11:12 -0000</pubDate>
     </item>
-    <item>
-      <title>Macにゲームを届ける三つの道――iPad版、Mac向けの版、Windows版の翻訳</title>
-      <link>https://umichang.github.io/blog/delivering-games-to-mac-three-routes.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/delivering-games-to-mac-three-routes.html</guid>
-      <description>iPad版をそのまま配信する方法、Mac向けの版を用意する方法、Windows版の処理を変換する方法を比べ、操作や購入、セーブデータの引き継ぎをどう設計し、macOSの更新にどう備えるかを考える。</description>
-      <pubDate>Mon, 14 Dec 2026 12:04:01 -0000</pubDate>
-    </item>
   </channel>
 </rss>
