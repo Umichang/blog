@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:34:24 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:15:24 -0000</lastBuildDate>
+    <item>
+      <title>17日目：『ファイナルファンタジーXV』は『ヴェルサスXIII』だった</title>
+      <link>https://umichang.github.io/blog/2026adv/day17-ffxv-versus-xiii.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day17-ffxv-versus-xiii.html</guid>
+      <description>『ファイナルファンタジーXV』は、もともと『ヴェルサスXIII』だった？　2006年の発表から改称、開発体制の変更、発売とDLCの展開をたどる。おまけは同じ年に発表されたイヴァリースアライアンス。</description>
+      <pubDate>Wed, 16 Dec 2026 22:15:24 -0000</pubDate>
+    </item>
     <item>
       <title>どの時代の制約を借りて、どこで破るか――ドット絵、HD-2D、ローポリの新作を企画する</title>
       <link>https://umichang.github.io/blog/pixel-art-hd2d-and-lowpoly-demake-planning.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/discrimination-lgbtq-and-japanese-games-no-single-answer.html</guid>
       <description>『アサシン クリード シャドウズ』の弥助をめぐる議論を入口に、『トモダチコレクション』『ドラゴンクエストXI』『ファイナルファンタジーXVI』『ペルソナ5 ザ・ロイヤル』から、差別やLGBTQ+に関わる表現を作り手がどう選び、受け手がどう読んだかをたどる。</description>
       <pubDate>Tue, 15 Dec 2026 10:48:59 -0000</pubDate>
-    </item>
-    <item>
-      <title>誰に、どの版を、いつ遊ばせるか――ゲームを届ける③</title>
-      <link>https://umichang.github.io/blog/game-promotion-03-who-plays-which-build-when.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-03-who-plays-which-build-when.html</guid>
-      <description>『ファイナルファンタジーXVI』のメディア試遊と体験版、『モンスターハンターワイルズ』のベータテスト、海外メディアのレビュー条件から、誰にどの版をいつ渡し、何をいつから話してもらうかを考える。（シリーズ「ゲームを届ける」第3回）</description>
-      <pubDate>Tue, 15 Dec 2026 01:59:46 -0000</pubDate>
     </item>
   </channel>
 </rss>

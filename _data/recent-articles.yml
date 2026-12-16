@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day17-ffxv-versus-xiii.md
+  published_at: '2026-12-16T22:15:24Z'
 - path: pixel-art-hd2d-and-lowpoly-demake-planning.md
   published_at: '2026-12-16T01:34:24Z'
 - path: game-promotion-04-launch-day-and-the-weeks-before.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-15T22:15:00Z'
 - path: discrimination-lgbtq-and-japanese-games-no-single-answer.md
   published_at: '2026-12-15T10:48:59Z'
-- path: game-promotion-03-who-plays-which-build-when.md
-  published_at: '2026-12-15T01:59:46Z'
