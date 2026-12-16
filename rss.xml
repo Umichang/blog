@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:32:11 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:34:24 -0000</lastBuildDate>
+    <item>
+      <title>どの時代の制約を借りて、どこで破るか――ドット絵、HD-2D、ローポリの新作を企画する</title>
+      <link>https://umichang.github.io/blog/pixel-art-hd2d-and-lowpoly-demake-planning.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/pixel-art-hd2d-and-lowpoly-demake-planning.html</guid>
+      <description>ドット絵、HD-2D、初代プレイステーションやNINTENDO64風のローポリを採用した新作を例に、遊びに合わせて昔の制約をどこまで残すかを企画会議で説明し、アーティストと画面の基準や例外を決める手順を紹介する。</description>
+      <pubDate>Wed, 16 Dec 2026 01:34:24 -0000</pubDate>
+    </item>
     <item>
       <title>発売日の朝に、何がそろっているか――ゲームを届ける④</title>
       <link>https://umichang.github.io/blog/game-promotion-04-launch-day-and-the-weeks-before.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-03-who-plays-which-build-when.html</guid>
       <description>『ファイナルファンタジーXVI』のメディア試遊と体験版、『モンスターハンターワイルズ』のベータテスト、海外メディアのレビュー条件から、誰にどの版をいつ渡し、何をいつから話してもらうかを考える。（シリーズ「ゲームを届ける」第3回）</description>
       <pubDate>Tue, 15 Dec 2026 01:59:46 -0000</pubDate>
-    </item>
-    <item>
-      <title>15日目：ブラジルではゲーム機に100％の関税？</title>
-      <link>https://umichang.github.io/blog/2026adv/day15-brazil-console-tax.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day15-brazil-console-tax.html</guid>
-      <description>ブラジルのゲーム機に一律100％の関税がかかり、市場がないという噂を検証。PS4の価格と減税の経緯、大きなゲーム市場、マスターシステムの長い歴史をたどる。</description>
-      <pubDate>Mon, 14 Dec 2026 22:11:12 -0000</pubDate>
     </item>
   </channel>
 </rss>

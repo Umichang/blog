@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [どの時代の制約を借りて、どこで破るか――ドット絵、HD-2D、ローポリの新作を企画する](pixel-art-hd2d-and-lowpoly-demake-planning.md) 🟡
 - [発売日の朝に、何がそろっているか――ゲームを届ける④](game-promotion-04-launch-day-and-the-weeks-before.md) 🟢
 - [16日目：ドラクエの土日発売は法律で決まっていた？](2026adv/day16-dragon-quest-weekend-law.md) 🟢
 - [正解のない問いに、日本のゲームはどう向き合ってきたか――差別、LGBTQ+、そして表現の受け止められ方](discrimination-lgbtq-and-japanese-games-no-single-answer.md) 🟡
 - [誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
-- [15日目：ブラジルではゲーム機に100％の関税？](2026adv/day15-brazil-console-tax.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -51,6 +51,7 @@
 
 - [プランナーのためのビジュアル発注基礎――コンセプトアート編](concept-art-commissioning-basics-for-planners.md) 🟡
 - [ゲームのアートディレクション基礎――スタイルガイド・アートバイブルの役割](game-art-direction-style-guide-basics-for-planners.md) 🟡
+- [どの時代の制約を借りて、どこで破るか――ドット絵、HD-2D、ローポリの新作を企画する](pixel-art-hd2d-and-lowpoly-demake-planning.md) 🟡
 - [2Dデザインから3Dモデルへの立ち上げ・監修基礎](3d-model-supervision-basics-for-planners.md) 🟡
 - [モーション・アニメーション監修の基礎――動きの質とタイミングをプランナーが検収するために](motion-animation-supervision-basics-for-planners.md) 🟡
 - [Live2D／E-moteを用いたキャラクターアニメーション表現の監修基礎――プランナーが3Dモデル監修とは異なる観察軸で議論するために](live2d-e-mote-animation-supervision-basics-for-planners.md) 🟡
