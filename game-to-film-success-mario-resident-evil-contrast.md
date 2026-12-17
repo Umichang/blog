@@ -56,9 +56,7 @@ difficulty: green
 
 ジル・バレンタイン、クレア・レッドフィールド、レオン・S・ケネディ、ウェスカーなど、ゲームで知られた人物が後続作に登場しなかったわけではない。だが連続作を貫く視点はアリスであり、既知の人物たちはゲームと同じ関係性や役割をそのまま再演するための中心には置かれなかった。ポール・W・S・アンダーソンは、既知の物語を忠実に映すとホラーとしての驚きが失われると考え、ゲームの出来事をなぞるのでなく、別の発端を描く構想を選んだと後年に語っている。[[9](#ref-9)]
 
-<p align="center">
-  <img src="image/resident-evil-final-alice-key-visual.webp" alt="ミラ・ジョヴォヴィッチ演じるアリスを中央に配した『バイオハザード：ザ・ファイナル』の公式キービジュアル" width="360">
-</p>
+![ミラ・ジョヴォヴィッチ演じるアリスを中央に配した『バイオハザード：ザ・ファイナル』の公式キービジュアル](image/resident-evil-final-alice-key-visual.webp)
 
 *画像出典（引用）：[ソニー・ピクチャーズ『バイオハザード：ザ・ファイナル』](https://www.sonypictures.jp/he/1127103)（© 2016 Constantin Film Produktion GmbH. All Rights Reserved.）*
 

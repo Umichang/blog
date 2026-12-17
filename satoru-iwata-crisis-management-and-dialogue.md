@@ -44,9 +44,7 @@ difficulty: green
 3. 結果を観測し、自分の判断へ戻して考える。
 4. 判断の筋道とともに、実行する人の納得や意欲にも目を向ける。
 
-<p align="center">
-  <img src="image/hal-laboratory-crisis-decision-cycle.webp" alt="HAL研究所での危機対応における4段階の意思決定循環図" width="560">
-</p>
+![HAL研究所での危機対応における4段階の意思決定循環図](image/hal-laboratory-crisis-decision-cycle.webp)
 
 後年、岩田は経営には「コト」と「ヒト」の両方を考える必要があると語った。製品や数字は論理で比較できても、現実に動く人間は感情や関係性を持つ。ゲーム開発が大規模化するほど、「正しい仕様」だけでなく「この人の判断なら試してみよう」と思える関係が重要になるという整理である。[[5](#ref-5)]
 

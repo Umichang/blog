@@ -58,7 +58,7 @@ Larian Studiosは『Baldur’s Gate 3』のPatch 5で、オナーモードとカ
 
 『どうぶつの森』シリーズのリセットさんは、保存せずにゲームを終えたプレイヤーの前に現れ、関西弁で注意するキャラクターである。これはステータスを直接下げる仕組みというより、「正しく終える」行為にキャラクターの感情を接続する演出だ。プレイヤーは次にリセットするかを考えるとき、長い説教や相手を怒らせる感覚を思い出すことになる。
 
-<p align="center"><img src="image/animal-crossing-resetti-official.webp" alt="『とびだせ どうぶつの森』のリセットさん" width="300"></p>
+![『とびだせ どうぶつの森』のリセットさん](image/animal-crossing-resetti-official.webp)
 
 出典：任天堂「[社長が訊く『とびだせ どうぶつの森』 2. “村長感”](https://www.nintendo.co.jp/3ds/interview/egdj/vol1/index2.html)」[[6](#ref-6)]
 

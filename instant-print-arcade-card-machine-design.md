@@ -30,9 +30,7 @@ difficulty: yellow
 
 この三つは、どれか一つだけでは弱い。印刷だけなら写真プリント機に近い。カードを読むだけなら、店頭で売ったカードをスキャンするゲームにとどまる。排出物が次のプレイへ戻るから、購入、所有、使用が円環になる。
 
-<p align="center">
-  <img src="image/instant-print-three-connections-loop.webp" alt="筐体からの出力、カードの所有、カードの再入力が循環し、運営の制御が出力内容を決める構造" style="width: 500px; max-width: 100%;">
-</p>
+![筐体からの出力、カードの所有、カードの再入力が循環し、運営の制御が出力内容を決める構造](image/instant-print-three-connections-loop.webp)
 
 『甲虫王者ムシキング』は2003年1月に稼働を始め、コイン投入でカードを得た後、ムシカードとわざカードをバーコードリーダーで読ませて遊ぶ形式を採った。[[2](#ref-2)] ここで重要なのは、カードが単なる記念品ではなく、画面上の攻撃や組み合わせの入力装置でもあったことである。セガの開発者インタビューも、プレイごとに一枚を払い出し、家庭に持ち帰れることを価値として挙げている。[[3](#ref-3)]
 
@@ -40,9 +38,7 @@ difficulty: yellow
 
 形式は単線的なブランド史ではなく、接続の役割を広げながら固まった。『オシャレ魔女 ラブ and ベリー』は2004年10月に稼働し、ゲーム開始時に「オシャレまほうカード」が1枚排出され、続けて髪型・服・靴のカードをスキャンして着せ替えとダンスを結び付けた。[[5](#ref-5)] ムシキングが「集めた虫で戦う」入口を作ったのに対し、ラブ and ベリーは排出物をコーディネートの選択肢にした。データカードダスは複数IPを載せ替える筐体の枠組みを作り、『アイカツ！』はプレイヤー固有のカスタマイズをカードへ出力した。さらに『ポケモンガオーレ』は、遊ぶこととディスクを持ち帰ることを分けて選べる構成を示した。共通するのは、物理物をただの購入特典ではなく、画面上の行為を持ち運ぶ媒体として扱う点である。
 
-<p align="center">
-  <img src="image/mushiking-arcade-cabinet-sega.webp" alt="『甲虫王者ムシキング』のアーケード筐体。画面下の操作部とカードを排出する部分が見える" style="width: 220px; max-width: 100%;">
-</p>
+![『甲虫王者ムシキング』のアーケード筐体。画面下の操作部とカードを排出する部分が見える](image/mushiking-arcade-cabinet-sega.webp)
 
 画像出典：セガ・アーケードゲームヒストリー「[甲虫王者ムシキング](https://www.sega.jp/history/arcade/product/8855/)」（© SEGA）
 
@@ -68,9 +64,7 @@ difficulty: yellow
 
 『アイカツスターズ！』では、その可能性がさらに明瞭である。ゲーム中に集めた要素でカスタマイズしたドレスを、オンデマンド印刷で「アイカツ！カード」として出力した。公式資料は、キャラクターとカスタマイズしたドレスの組み合わせによってカードの種類が無限大になるとしている。[[6](#ref-6)] あらかじめ全組み合わせを完成品として在庫するのではなく、プレイヤーの選択があったときだけ物理化する。これはランダム排出の在庫問題を軽くするだけでなく、「自分で作った一枚」という所有理由を作る設計でもある。
 
-<p align="center">
-  <img src="image/aikatsu-stars-cabinet-configuration-bandai.webp" alt="『データカードダス アイカツスターズ！』の筐体構成を示すバンダイのプレスリリース1ページ。カードスキャンユニットとオンデマンド印刷が示されている" style="width: 500px; max-width: 100%;">
-</p>
+![『データカードダス アイカツスターズ！』の筐体構成を示すバンダイのプレスリリース1ページ。カードスキャンユニットとオンデマンド印刷が示されている](image/aikatsu-stars-cabinet-configuration-bandai.webp)
 
 画像出典：バンダイ「[『アイカツスターズ！』プロジェクト始動！](https://www.bandainamco.co.jp/files/20160222E382A2E382A4E382ABE38384EFBC81E383AAE383AA.pdf)」（2016年2月22日、©BNP/BANDAI, DENTSU, TV TOKYO ©BANDAI）
 
@@ -89,9 +83,7 @@ difficulty: yellow
 | 期間・弾 | いつ新規カードを導入し、旧カードをどう扱うか | コレクションの寿命と後発参入の難度を決める |
 | 個人の進行 | 成功報酬、救済、カスタマイズをどこまで排出物へ反映するか | 偶然だけでなく、プレイの上達を一枚へ刻める |
 
-<p align="center">
-  <img src="image/instant-print-probability-design-layers.webp" alt="期間・弾、ネットワーク、筐体、個人の進行という四層で確率設計を管理する同心円図" style="width: 500px; max-width: 100%;">
-</p>
+![期間・弾、ネットワーク、筐体、個人の進行という四層で確率設計を管理する同心円図](image/instant-print-probability-design-layers.webp)
 
 抽選仕様は、筐体ごとの抽選、サーバー側の配信、期間ごとのテーブル変更のどれで管理するかまで決める必要がある。同じレアリティ表でも、管理単位によってプレイヤーが感じる公平さと供給量は変わる。
 
@@ -129,9 +121,7 @@ difficulty: yellow
 
 出典：本文の参照[[4](#ref-4)][[6](#ref-6)][[8](#ref-8)]をもとに作成
 
-<p align="center">
-  <img src="image/pokemon-gaole-disk-release-takara-tomy-arts.webp" alt="『ポケモンガオーレ』のガオーレディスクと筐体を示すタカラトミーアーツのプレスリリース1ページ" style="width: 500px; max-width: 100%;">
-</p>
+![『ポケモンガオーレ』のガオーレディスクと筐体を示すタカラトミーアーツのプレスリリース1ページ](image/pokemon-gaole-disk-release-takara-tomy-arts.webp)
 
 画像出典：タカラトミーアーツ「[『ポケモンガオーレ』プレスリリース](https://www.takaratomy-arts.co.jp/company/pdf/R_Pokemongaole.pdf)」（2016年4月13日、©2016 Pokémon. ©1995-2016 Nintendo/Creatures Inc./GAME FREAK inc. Developed by T-ARTS and MARV）
 

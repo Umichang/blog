@@ -86,9 +86,7 @@ difficulty: green
 
 ここで新人プランナーが学ぶべきことは、「良い戦闘システムを作れば流行する」ではない。 **上達したくなる差、再挑戦しやすい長さ、相手が見つかる場所、観戦して理解できる画面** が連結したとき、システムは文化になる。
 
-<p align="center">
-  <img src="image/fighting-street-fighter-ii.webp" alt="『ストリートファイターII』の主要キャラクターが並ぶ公式ビジュアル">
-</p>
+![『ストリートファイターII』の主要キャラクターが並ぶ公式ビジュアル](image/fighting-street-fighter-ii.webp)
 
 *画像出典（引用）：CAPCOM, [ストリートファイター II｜カプコンタウン](https://captown.capcom.com/ja/classic_games/22), ©CAPCOM / 多彩なプレイアブルキャラクターを示す資料として引用。WebP変換。*
 
@@ -141,9 +139,7 @@ difficulty: green
 
 1993年12月に稼働したセガの『バーチャファイター』は、業界初のフルポリゴン対戦格闘ゲームとして、上段・中段・下段、ボタンガード、リングアウトを組み合わせた。レバーと3ボタンという少ない入力から、キャラクターごとに多数の技を出せた。[[12](#ref-12)]
 
-<p align="center">
-  <img src="image/fighting-virtua-fighter.webp" alt="『バーチャファイター』で2人のキャラクターがリング上で向き合うゲーム画面">
-</p>
+![『バーチャファイター』で2人のキャラクターがリング上で向き合うゲーム画面](image/fighting-virtua-fighter.webp)
 
 *画像出典（引用）：SEGA, [バーチャファイター｜セガ・アーケードゲームヒストリー](https://www.sega.jp/history/arcade/product/9122/), © SEGA / フルポリゴン3D対戦格闘の画面を示す資料として引用。WebP変換。*
 

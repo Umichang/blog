@@ -78,7 +78,7 @@ CQC（Close Quarters Combat）は、敵を拘束して尋問、盾、投げ、�
 
 そのためΔでは、物語、キャラクター、ボイス、ゲームプレー、音楽を原作の魅力として保ちつつ、映像表現と操作を刷新する方針が公式に示された[[2](#ref-2)]。カットシーンも、物語の順序や声の演技を新たに書き換えるのではなく、キャラクターと背景を現代の表現で再構築する対象になる。マップを連結して別種の探索ゲームにしなかった判断も、ジャングルで迷彩・食料・治療を見繕いながら区画を進む、原作の判断のまとまりを保つための線引きとして読める。
 
-<img src="image/mgsdelta-jungle-camouflage-quote.webp" alt="ワニの被り物で湿地に潜む『METAL GEAR SOLID Δ: SNAKE EATER』のジャングル潜入場面" style="max-width: 480px; margin: 0 auto;">
+![ワニの被り物で湿地に潜む『METAL GEAR SOLID Δ: SNAKE EATER』のジャングル潜入場面](image/mgsdelta-jungle-camouflage-quote.webp)
 
 *画像出典（引用）：KONAMI, [『METAL GEAR SOLID Δ: SNAKE EATER』新キービジュアル&新トレーラーを公開！](https://www.konami.com/games/corporate/ja/news/topics/20240611/), 2024年6月11日掲載。WebP変換。*
 

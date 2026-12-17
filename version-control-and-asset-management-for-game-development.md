@@ -103,9 +103,7 @@ GitとSVNは構造が違う。それでも、履歴、差分、復元、ブラ�
 
 これはバックアップ不足ではない。履歴には両方の版が残っていても、 **二つの意図を一つの完成データへ合成する方法がない** ことが問題である。
 
-<p align="center">
-  <img src="image/version-control-binary-conflict-flow.webp" alt="同じTown.sceneをAとBが同時編集し、提出と更新を経てコンフリクトと再作業に分岐する流れ。" width="560">
-</p>
+![同じTown.sceneをAとBが同時編集し、提出と更新を経てコンフリクトと再作業に分岐する流れ。](image/version-control-binary-conflict-flow.webp)
 
 ### 2-3. リポジトリは、初期には軽く見える
 

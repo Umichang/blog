@@ -395,7 +395,9 @@ img { max-width: 100%; }
 }
 .article-body figure { margin: var(--space-6) 0; }
 .article-body figcaption { font-size: 13px; color: var(--color-neutral-700); margin-top: var(--space-2); text-align: center; }
-.article-body img { display: block; border: 1px solid var(--color-neutral-200); width: 100%; }
+/* 画像は元の大きさを上限に表示し、本文幅（720px）を超えるものだけ縮める。
+   以前はwidth:100%で小さな引用画像まで本文幅へ引き伸ばされ、ぼやけていた（2026年12月17日）。 */
+.article-body img { display: block; border: 1px solid var(--color-neutral-200); width: auto; max-width: 100%; height: auto; margin-left: auto; margin-right: auto; }
 /* Referencesの番号付きリスト（<a id="ref-N">を含むol）。
    本サイトのReferences記法は id="ref-N" が <li> ではなく <a> 側に付くため、
    Design初稿の ol:has(li[id^="ref-"]) では一致しなかった。a[id^="ref-"] に修正。 */

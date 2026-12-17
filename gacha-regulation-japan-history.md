@@ -32,9 +32,7 @@ difficulty: yellow
 
 この変化を、編者自身も運用現場で経験している。商業作品として初めて携わり、初代運用ディレクターを務めたのが、ハドソンとシーエー・モバイルによる『ミラクルくえすと〜どこでもダンジョン〜』である。2008年3月に始まった本作は、iモード、EZweb、Yahoo!ケータイの3キャリアに対応し、開始時点では月額利用料を無料として広告枠を販売するモデルを掲げていた。[[21](#ref-21)]
 
-<p align="center">
-  <img src="image/miracle-quest-dokodemo-dungeon-dengeki.webp" alt="フィーチャーフォン版『ミラクルくえすと〜どこでもダンジョン〜』のタイトルとゲーム画面">
-</p>
+![フィーチャーフォン版『ミラクルくえすと〜どこでもダンジョン〜』のタイトルとゲーム画面](image/miracle-quest-dokodemo-dungeon-dengeki.webp)
 
 画像出典：電撃オンライン「[「ミラクルくえすと」の月間合計ページビューが4億を突破！](https://dengekionline.com/elem/000/000/099/99828/)」（2008年8月19日）（(C)HUDSON SOFT / (C)CA MOBILE CO.,LTD）
 

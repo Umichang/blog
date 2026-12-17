@@ -113,9 +113,7 @@ difficulty: yellow
 
 ## 6. 2018年のリメイクは、何を現代化し、何を守ったのか
 
-<p align="center">
-  <img src="image/ico-shadow-colossus-release-timeline.webp" alt="ICOとワンダと巨像の発売日、HDリマスター、フルリメイクを区別した年表" width="480">
-</p>
+![ICOとワンダと巨像の発売日、HDリマスター、フルリメイクを区別した年表](image/ico-shadow-colossus-release-timeline.webp)
 
 *2011年のHDリマスターは月日を確認できないため、年のみを表示している。*
 
