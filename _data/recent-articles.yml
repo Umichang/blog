@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day18-sf2-combo-bug.md
+  published_at: '2026-12-17T22:16:41Z'
 - path: lcd-handheld-games-history-game-watch-to-tamagotchi.md
   published_at: '2026-12-17T01:25:54Z'
 - path: game-promotion-05-after-launch-and-live-updates.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-16T22:15:24Z'
 - path: pixel-art-hd2d-and-lowpoly-demake-planning.md
   published_at: '2026-12-16T01:34:24Z'
-- path: game-promotion-04-launch-day-and-the-weeks-before.md
-  published_at: '2026-12-16T00:32:11Z'

@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:25:54 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:16:41 -0000</lastBuildDate>
+    <item>
+      <title>18日目：『ストリートファイターII』の連続技はバグから生まれた？</title>
+      <link>https://umichang.github.io/blog/2026adv/day18-sf2-combo-bug.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day18-sf2-combo-bug.html</guid>
+      <description>『ストリートファイターII』のキャンセルはバグから生まれたのか。西谷亮氏の日本語インタビューから、操作を助ける仕組みと、思いがけず生まれた遊びを残す判断をたどる。</description>
+      <pubDate>Thu, 17 Dec 2026 22:16:41 -0000</pubDate>
+    </item>
     <item>
       <title>決まった絵が、ポケットの中で動き出す――ゲーム＆ウオッチから、たまごっち30周年までのLCDゲーム史</title>
       <link>https://umichang.github.io/blog/lcd-handheld-games-history-game-watch-to-tamagotchi.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/pixel-art-hd2d-and-lowpoly-demake-planning.html</guid>
       <description>ドット絵、HD-2D、初代プレイステーションやNINTENDO64風のローポリを採用した新作を例に、遊びに合わせて昔の制約をどこまで残すかを企画会議で説明し、アーティストと画面の基準や例外を決める手順を紹介する。</description>
       <pubDate>Wed, 16 Dec 2026 01:34:24 -0000</pubDate>
-    </item>
-    <item>
-      <title>発売日の朝に、何がそろっているか――ゲームを届ける④</title>
-      <link>https://umichang.github.io/blog/game-promotion-04-launch-day-and-the-weeks-before.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-04-launch-day-and-the-weeks-before.html</guid>
-      <description>『ファイナルファンタジーXVI』の発売直前の約1か月をたどり、版ごとの特典、事前ダウンロード、発売前の更新、生放送での回答を、発売日の朝にプレイヤーの手元に何をそろえるかという視点で考える。（シリーズ「ゲームを届ける」第4回）</description>
-      <pubDate>Wed, 16 Dec 2026 00:32:11 -0000</pubDate>
     </item>
   </channel>
 </rss>
