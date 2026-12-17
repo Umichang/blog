@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [決まった絵が、ポケットの中で動き出す――ゲーム＆ウオッチから、たまごっち30周年までのLCDゲーム史](lcd-handheld-games-history-game-watch-to-tamagotchi.md) 🟢
 - [発売のあとも、知らせは続く――ゲームを届ける⑤](game-promotion-05-after-launch-and-live-updates.md) 🟢
 - [17日目：『ファイナルファンタジーXV』は『ヴェルサスXIII』だった](2026adv/day17-ffxv-versus-xiii.md) 🟢
 - [どの時代の制約を借りて、どこで破るか――ドット絵、HD-2D、ローポリの新作を企画する](pixel-art-hd2d-and-lowpoly-demake-planning.md) 🟡
 - [発売日の朝に、何がそろっているか――ゲームを届ける④](game-promotion-04-launch-day-and-the-weeks-before.md) 🟢
-- [16日目：ドラクエの土日発売は法律で決まっていた？](2026adv/day16-dragon-quest-weekend-law.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -650,6 +650,7 @@
 
 - [アーケードゲーム／ゲームセンターの歴史――筐体・遊び・運営の変遷](arcade-game-center-history.md) 🟢
 - [鉄のカーテンを越えたパズル――テトリスの誕生からeスポーツ化まで](tetris-origin-licensing-esports-history.md) 🟢
+- [決まった絵が、ポケットの中で動き出す――ゲーム＆ウオッチから、たまごっち30周年までのLCDゲーム史](lcd-handheld-games-history-game-watch-to-tamagotchi.md) 🟢
 - [ポケットの中に、現在があった――ガラケー時代のモバイルゲーム文化史](feature-phone-mobile-game-culture-history.md) 🟢
 - [同人ゲームの系譜：日本のコミックマーケット文化が育てたゲームたち](doujin-game-history-comic-market-culture.md) 🟢
 
