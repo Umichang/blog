@@ -1,5 +1,7 @@
 ---
 articles:
+- path: game-font-localization-cjk-glyphs-and-tone.md
+  published_at: '2026-12-18T01:49:43Z'
 - path: game-promotion-extra-in-store-promotional-tools.md
   published_at: '2026-12-18T01:00:13Z'
 - path: 2026adv/day18-sf2-combo-bug.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-17T01:25:54Z'
 - path: game-promotion-05-after-launch-and-live-updates.md
   published_at: '2026-12-16T23:51:43Z'
-- path: 2026adv/day17-ffxv-versus-xiii.md
-  published_at: '2026-12-16T22:15:24Z'

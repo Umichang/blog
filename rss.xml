@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:00:13 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:49:43 -0000</lastBuildDate>
+    <item>
+      <title>その漢字は、どこの国の形か――ゲームの文字を、言語ごとに選び直す</title>
+      <link>https://umichang.github.io/blog/game-font-localization-cjk-glyphs-and-tone.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-font-localization-cjk-glyphs-and-tone.html</guid>
+      <description>同じ漢字が日本語と中国語で違う形になる理由をひもとき、ゲームの翻訳者が物語や舞台に合わせて書体を選んだ例から、言語ごとに字形と読みやすさ、作品の雰囲気を実際の画面で確かめる方法を紹介する。</description>
+      <pubDate>Fri, 18 Dec 2026 01:49:43 -0000</pubDate>
+    </item>
     <item>
       <title>通路で見上げた絵を、棚の前で手に取る――ゲームを届ける 番外編</title>
       <link>https://umichang.github.io/blog/game-promotion-extra-in-store-promotional-tools.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-05-after-launch-and-live-updates.html</guid>
       <description>『ファイナルファンタジーXVI』の発売後の更新と追加コンテンツ、運営タイトルの予告番組、ストアの告知枠、毎日の公式SNSを例に、プレイヤーに何をどの間隔で知らせ、開発の現場が何を用意するかを考える。（シリーズ「ゲームを届ける」第5回）</description>
       <pubDate>Wed, 16 Dec 2026 23:51:43 -0000</pubDate>
-    </item>
-    <item>
-      <title>17日目：『ファイナルファンタジーXV』は『ヴェルサスXIII』だった</title>
-      <link>https://umichang.github.io/blog/2026adv/day17-ffxv-versus-xiii.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day17-ffxv-versus-xiii.html</guid>
-      <description>『ファイナルファンタジーXV』は、もともと『ヴェルサスXIII』だった？　2006年の発表から改称、開発体制の変更、発売とDLCの展開をたどる。おまけは同じ年に発表されたイヴァリースアライアンス。</description>
-      <pubDate>Wed, 16 Dec 2026 22:15:24 -0000</pubDate>
     </item>
   </channel>
 </rss>
