@@ -31,17 +31,17 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |  |  | [1](2026adv/day01-yume-tairiku-adventure-kojima-debut.html "1日目：『夢大陸アドベンチャー』は小島監督のデビュー作？") | [2](2026adv/day02-famicom-blowing-cartridges.html "2日目：ファミコンのカセットは、息を吹きかけると直る？") | [3](2026adv/day03-discord-started-as-game-studio.html "3日目：Discordは、ゲームを作る会社から始まった") | [4](2026adv/day04-slack-flickr-started-as-games.html "4日目：SlackもFlickrも、ゲームを作る途中で生まれた") | [5](2026adv/day05-nintendo-hanafuda-company.html "5日目：任天堂は花札の会社から始まった。そして、今も作っている") |
 | [6](2026adv/day06-net-slang-w-origin.html "6日目：ネットスラング「ｗ」はウルティマオンラインから生まれた？") | [7](2026adv/day07-puckman-to-pacman.html "7日目：PUCK-MANがPAC-MANになったのは、Pを削られるから？") | [8](2026adv/day08-polybius.html "8日目：幻のアーケードゲーム『Polybius』") | [9](2026adv/day09-final-fantasy-name-origin.html "9日目：『ファイナルファンタジー』の名前の由来") | [10](2026adv/day10-space-invaders-speed-up.html "10日目：『スペースインベーダー』は敵が減ると速くなる") | [11](2026adv/day11-kusoge-urawaza-origin.html "11日目：『クソゲー』と『裏技』の語源") | [12](2026adv/day12-psx-cell-regza.html "12日目：PS2入りのレコーダーとPS3入りのテレビ") |
-| [13](2026adv/day13-xbox-name-origin.html "13日目：『Xbox』の名前の由来") | [14](2026adv/day14-takahashi-meijin-legend.html "14日目：高橋名人は逮捕された？") | [15](2026adv/day15-brazil-console-tax.html "15日目：ブラジルではゲーム機に100％の関税？") | [16](2026adv/day16-dragon-quest-weekend-law.html "16日目：ドラクエの土日発売は法律で決まっていた？") | [17](2026adv/day17-ffxv-versus-xiii.html "17日目：『ファイナルファンタジーXV』は『ヴェルサスXIII』だった") | [18](2026adv/day18-sf2-combo-bug.html "18日目：『ストリートファイターII』の連続技はバグから生まれた？") | 19 |
+| [13](2026adv/day13-xbox-name-origin.html "13日目：『Xbox』の名前の由来") | [14](2026adv/day14-takahashi-meijin-legend.html "14日目：高橋名人は逮捕された？") | [15](2026adv/day15-brazil-console-tax.html "15日目：ブラジルではゲーム機に100％の関税？") | [16](2026adv/day16-dragon-quest-weekend-law.html "16日目：ドラクエの土日発売は法律で決まっていた？") | [17](2026adv/day17-ffxv-versus-xiii.html "17日目：『ファイナルファンタジーXV』は『ヴェルサスXIII』だった") | [18](2026adv/day18-sf2-combo-bug.html "18日目：『ストリートファイターII』の連続技はバグから生まれた？") | [19](2026adv/day19-easter-egg-konami-code.html "19日目：「イースターエッグ」は『アドベンチャー』の隠し部屋から生まれた？") |
 | 20 | 21 | 22 | 23 | 24 | 25 |  |
 
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [19日目：「イースターエッグ」は『アドベンチャー』の隠し部屋から生まれた？](2026adv/day19-easter-egg-konami-code.md) 🟢
 - [Whose Kanji Is That? Choosing Game Fonts Language by Language](game-font-localization-cjk-glyphs-and-tone-en.md) 🟢
 - [その漢字は、どこの国の形か――ゲームの文字を、言語ごとに選び直す](game-font-localization-cjk-glyphs-and-tone.md) 🟢
 - [通路で見上げた絵を、棚の前で手に取る――ゲームを届ける 番外編](game-promotion-extra-in-store-promotional-tools.md) 🟢
 - [18日目：『ストリートファイターII』の連続技はバグから生まれた？](2026adv/day18-sf2-combo-bug.md) 🟢
-- [決まった絵が、ポケットの中で動き出す――ゲーム＆ウオッチから、たまごっち30周年までのLCDゲーム史](lcd-handheld-games-history-game-watch-to-tamagotchi.md) 🟢
 
 <!-- recent-articles:end -->
 

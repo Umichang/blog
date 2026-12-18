@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:10:42 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:05:01 -0000</lastBuildDate>
+    <item>
+      <title>19日目：「イースターエッグ」は『アドベンチャー』の隠し部屋から生まれた？</title>
+      <link>https://umichang.github.io/blog/2026adv/day19-easter-egg-konami-code.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day19-easter-egg-konami-code.html</guid>
+      <description>「イースターエッグ」の呼び名は『アドベンチャー』の隠し部屋から生まれた。先行する隠し要素との違いをたどり、おまけでコナミコマンドの「消し忘れ説」も確かめる。</description>
+      <pubDate>Fri, 18 Dec 2026 22:05:01 -0000</pubDate>
+    </item>
     <item>
       <title>Whose Kanji Is That? Choosing Game Fonts Language by Language</title>
       <link>https://umichang.github.io/blog/game-font-localization-cjk-glyphs-and-tone-en.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day18-sf2-combo-bug.html</guid>
       <description>『ストリートファイターII』のキャンセルはバグから生まれたのか。西谷亮氏の日本語インタビューから、操作を助ける仕組みと、思いがけず生まれた遊びを残す判断をたどる。</description>
       <pubDate>Thu, 17 Dec 2026 22:16:41 -0000</pubDate>
-    </item>
-    <item>
-      <title>決まった絵が、ポケットの中で動き出す――ゲーム＆ウオッチから、たまごっち30周年までのLCDゲーム史</title>
-      <link>https://umichang.github.io/blog/lcd-handheld-games-history-game-watch-to-tamagotchi.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/lcd-handheld-games-history-game-watch-to-tamagotchi.html</guid>
-      <description>ゲーム＆ウオッチの『マンホール』、たまごっちの世話、ビジュアルメモリやポケットステーションで持ち出した据置機の遊びをたどり、小さな液晶を持ち歩き、何度も取り出したくなる理由を考える。</description>
-      <pubDate>Thu, 17 Dec 2026 01:25:54 -0000</pubDate>
     </item>
   </channel>
 </rss>
