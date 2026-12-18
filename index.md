@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [Whose Kanji Is That? Choosing Game Fonts Language by Language](game-font-localization-cjk-glyphs-and-tone-en.md) 🟢
 - [その漢字は、どこの国の形か――ゲームの文字を、言語ごとに選び直す](game-font-localization-cjk-glyphs-and-tone.md) 🟢
 - [通路で見上げた絵を、棚の前で手に取る――ゲームを届ける 番外編](game-promotion-extra-in-store-promotional-tools.md) 🟢
 - [18日目：『ストリートファイターII』の連続技はバグから生まれた？](2026adv/day18-sf2-combo-bug.md) 🟢
 - [決まった絵が、ポケットの中で動き出す――ゲーム＆ウオッチから、たまごっち30周年までのLCDゲーム史](lcd-handheld-games-history-game-watch-to-tamagotchi.md) 🟢
-- [発売のあとも、知らせは続く――ゲームを届ける⑤](game-promotion-05-after-launch-and-live-updates.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -427,6 +427,7 @@
 - [ゲームローカライズの工程と実践](game-localization-guide.md) 🟢
 - [文字で遊ぶゲームを、別の文字で作り直す――『文字遊戯』日本語化の3年](word-game-mojiyugi-japanese-localization.md) 🟢
 - [その漢字は、どこの国の形か――ゲームの文字を、言語ごとに選び直す](game-font-localization-cjk-glyphs-and-tone.md) 🟢
+- [Whose Kanji Is That? Choosing Game Fonts Language by Language](game-font-localization-cjk-glyphs-and-tone-en.md) 🟢
 - [声優キャスティングとローカライズ収録の実務](voice-casting-and-localized-recording-guide.md) 🟡
 - [CEDEC2026フォローアップ：音声なしでキャラクターを再創造する――『ウマ娘』英語版に学ぶ、テキストだけの創造的ローカライズ](cedec2026-umamusume-text-only-creative-localization.md) 🟡
 

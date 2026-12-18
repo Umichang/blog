@@ -1,5 +1,7 @@
 ---
 articles:
+- path: game-font-localization-cjk-glyphs-and-tone-en.md
+  published_at: '2026-12-18T02:10:42Z'
 - path: game-font-localization-cjk-glyphs-and-tone.md
   published_at: '2026-12-18T01:49:43Z'
 - path: game-promotion-extra-in-store-promotional-tools.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-17T22:16:41Z'
 - path: lcd-handheld-games-history-game-watch-to-tamagotchi.md
   published_at: '2026-12-17T01:25:54Z'
-- path: game-promotion-05-after-launch-and-live-updates.md
-  published_at: '2026-12-16T23:51:43Z'
