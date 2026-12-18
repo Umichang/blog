@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [通路で見上げた絵を、棚の前で手に取る――ゲームを届ける 番外編](game-promotion-extra-in-store-promotional-tools.md) 🟢
 - [18日目：『ストリートファイターII』の連続技はバグから生まれた？](2026adv/day18-sf2-combo-bug.md) 🟢
 - [決まった絵が、ポケットの中で動き出す――ゲーム＆ウオッチから、たまごっち30周年までのLCDゲーム史](lcd-handheld-games-history-game-watch-to-tamagotchi.md) 🟢
 - [発売のあとも、知らせは続く――ゲームを届ける⑤](game-promotion-05-after-launch-and-live-updates.md) 🟢
 - [17日目：『ファイナルファンタジーXV』は『ヴェルサスXIII』だった](2026adv/day17-ffxv-versus-xiii.md) 🟢
-- [どの時代の制約を借りて、どこで破るか――ドット絵、HD-2D、ローポリの新作を企画する](pixel-art-hd2d-and-lowpoly-demake-planning.md) 🟡
 
 <!-- recent-articles:end -->
 
@@ -547,6 +547,7 @@
 - 第3回：[誰に、どの版を、いつ遊ばせるか――ゲームを届ける③](game-promotion-03-who-plays-which-build-when.md) 🟢
 - 第4回：[発売日の朝に、何がそろっているか――ゲームを届ける④](game-promotion-04-launch-day-and-the-weeks-before.md) 🟢
 - 第5回：[発売のあとも、知らせは続く――ゲームを届ける⑤](game-promotion-05-after-launch-and-live-updates.md) 🟢
+- 番外編：[通路で見上げた絵を、棚の前で手に取る――ゲームを届ける 番外編](game-promotion-extra-in-store-promotional-tools.md) 🟢
 
 ### 📚 法務・知財・二次創作
 

@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:16:41 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:00:13 -0000</lastBuildDate>
+    <item>
+      <title>通路で見上げた絵を、棚の前で手に取る――ゲームを届ける 番外編</title>
+      <link>https://umichang.github.io/blog/game-promotion-extra-in-store-promotional-tools.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-extra-in-store-promotional-tools.html</guid>
+      <description>スクウェア・エニックスの講演をもとに、ゲーム売り場のポスターや等身大パネル、予約用の見本が果たす役割とその歴史をたどり、開発から渡された絵や言葉がプレイヤーの手元に届くまでを考える。（シリーズ「ゲームを届ける」番外編）</description>
+      <pubDate>Fri, 18 Dec 2026 01:00:13 -0000</pubDate>
+    </item>
     <item>
       <title>18日目：『ストリートファイターII』の連続技はバグから生まれた？</title>
       <link>https://umichang.github.io/blog/2026adv/day18-sf2-combo-bug.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day17-ffxv-versus-xiii.html</guid>
       <description>『ファイナルファンタジーXV』は、もともと『ヴェルサスXIII』だった？　2006年の発表から改称、開発体制の変更、発売とDLCの展開をたどる。おまけは同じ年に発表されたイヴァリースアライアンス。</description>
       <pubDate>Wed, 16 Dec 2026 22:15:24 -0000</pubDate>
-    </item>
-    <item>
-      <title>どの時代の制約を借りて、どこで破るか――ドット絵、HD-2D、ローポリの新作を企画する</title>
-      <link>https://umichang.github.io/blog/pixel-art-hd2d-and-lowpoly-demake-planning.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/pixel-art-hd2d-and-lowpoly-demake-planning.html</guid>
-      <description>ドット絵、HD-2D、初代プレイステーションやNINTENDO64風のローポリを採用した新作を例に、遊びに合わせて昔の制約をどこまで残すかを企画会議で説明し、アーティストと画面の基準や例外を決める手順を紹介する。</description>
-      <pubDate>Wed, 16 Dec 2026 01:34:24 -0000</pubDate>
     </item>
   </channel>
 </rss>
