@@ -17,6 +17,7 @@
 
 require 'base64'
 require 'json'
+require 'cgi'
 require 'net/http'
 require 'openssl'
 require 'securerandom'
@@ -116,15 +117,17 @@ end
 def fetch_post(url)
   id = post_id_from(url) or fail!("XのポストURLとして読めません: #{url}")
   uri = URI("https://cdn.syndication.twimg.com/tweet-result?id=#{id}&lang=ja&token=a")
-  res = http_get(uri)
-  fail!("ポストを読み取れませんでした（#{res.code}）。非公開・削除済み、または一時的な不調の可能性があります。本文を貼り付けてもらってください。") unless res.code == '200' && !res.body.strip.empty?
-  data = JSON.parse(res.body)
-  fail!('ポストを読み取れませんでした（中身が空）。本文を貼り付けてもらってください。') unless data['id_str']
+  res = (http_get(uri) rescue nil)
+  data = (JSON.parse(res.body) rescue nil) if res && res.code == '200' && !res.body.strip.empty?
+  unless data && data['id_str']
+    # 2026年12月19日から上の窓口が403を返すため、公式の埋め込み窓口（oEmbed）で読む
+    return fetch_post_oembed(id, res ? res.code : 'error')
+  end
 
   text = data['text'].to_s
   Array(data.dig('entities', 'urls')).each { |u| text = text.gsub(u['url'], u['expanded_url']) if u['url'] && u['expanded_url'] }
   created = Time.parse(data['created_at'])
-  blog_urls = text.scan(BLOG_URL).map { |u| RecommendationSync.normalized_blog_url(u) }.compact.uniq
+  blog_urls = text.scan(BLOG_URL).map { |u| u == TOP_URL ? u : RecommendationSync.normalized_blog_url(u) }.compact.uniq
   screen = data.dig('user', 'screen_name')
   {
     'id' => data['id_str'],
@@ -135,6 +138,49 @@ def fetch_post(url)
     'date_jst' => created.getlocal('+09:00').strftime('%Y-%m-%d'),
     'blog_urls' => blog_urls
   }
+end
+
+# oEmbed（publish.x.com、認証・料金なし）で読む。本文はHTMLから取り出し、t.coはリダイレクト先に展開する。
+# 投稿日時はポストID（Snowflake）から求める。
+def fetch_post_oembed(id, first_code)
+  target = "https://x.com/i/status/#{id}"
+  uri = URI("https://publish.x.com/oembed?url=#{URI.encode_www_form_component(target)}&omit_script=1&lang=ja")
+  res = (http_get(uri) rescue nil)
+  unless res && res.code == '200'
+    code = res ? res.code : 'error'
+    fail!("ポストを読み取れませんでした（埋め込み用#{first_code}、oEmbed #{code}）。非公開・削除済み、または一時的な不調の可能性があります。本文を貼り付けてもらってください。")
+  end
+  data = JSON.parse(res.body)
+  html = data['html'].to_s
+  para = html[%r{<p[^>]*>(.*?)</p>}m, 1].to_s
+  para = para.gsub(%r{<br\s*/?>}i, "\n")
+  # oEmbedは改行を落とすため、文字に直接続くリンクの前に改行を戻す（このツールのポストは「本文＋改行＋URL」の形）
+  para = para.gsub(%r{(\S?)<a href="(https://t\.co/[A-Za-z0-9]+)"[^>]*>.*?</a>}m) do
+    before = Regexp.last_match(1)
+    before + (before.empty? ? '' : "\n") + expand_tco(Regexp.last_match(2))
+  end
+  text = CGI.unescapeHTML(para.gsub(/<[^>]+>/, '')).strip
+  screen = data['author_url'].to_s[%r{(?:x|twitter)\.com/([^/?]+)}i, 1]
+  created = Time.at(((id.to_i >> 22) + 1_288_834_974_657) / 1000.0).utc
+  blog_urls = text.scan(BLOG_URL).map { |u| u == TOP_URL ? u : RecommendationSync.normalized_blog_url(u) }.compact.uniq
+  {
+    'id' => id,
+    'url' => "https://x.com/#{screen}/status/#{id}",
+    'screen_name' => screen,
+    'text' => text,
+    'created_at' => created.iso8601,
+    'date_jst' => created.getlocal('+09:00').strftime('%Y-%m-%d'),
+    'blog_urls' => blog_urls,
+    'source' => 'oembed'
+  }
+end
+
+def expand_tco(short)
+  res = http_get(URI(short))
+  loc = res['location']
+  loc && !loc.empty? ? loc : short
+rescue StandardError
+  short
 end
 
 # ---- 投稿前の点検 ----
