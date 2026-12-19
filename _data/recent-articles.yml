@@ -1,5 +1,7 @@
 ---
 articles:
+- path: youth-internet-law-revision-2026-games-gacha-matching.md
+  published_at: '2026-12-19T01:20:25Z'
 - path: 2026adv/day19-easter-egg-konami-code.md
   published_at: '2026-12-18T22:05:01Z'
 - path: game-font-localization-cjk-glyphs-and-tone-en.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-18T01:49:43Z'
 - path: game-promotion-extra-in-store-promotional-tools.md
   published_at: '2026-12-18T01:00:13Z'
-- path: 2026adv/day18-sf2-combo-bug.md
-  published_at: '2026-12-17T22:16:41Z'

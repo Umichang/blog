@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [知らない人とつながる入口と、お金で引く仕組み――子どものネット規制の報告書を、ゲームの側から読む](youth-internet-law-revision-2026-games-gacha-matching.md) 🟡
 - [19日目：「イースターエッグ」は『アドベンチャー』の隠し部屋から生まれた？](2026adv/day19-easter-egg-konami-code.md) 🟢
 - [Whose Kanji Is That? Choosing Game Fonts Language by Language](game-font-localization-cjk-glyphs-and-tone-en.md) 🟢
 - [その漢字は、どこの国の形か――ゲームの文字を、言語ごとに選び直す](game-font-localization-cjk-glyphs-and-tone.md) 🟢
 - [通路で見上げた絵を、棚の前で手に取る――ゲームを届ける 番外編](game-promotion-extra-in-store-promotional-tools.md) 🟢
-- [18日目：『ストリートファイターII』の連続技はバグから生まれた？](2026adv/day18-sf2-combo-bug.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -606,6 +606,7 @@
 - [ゲームアプリのサブスクとダークパターン――炎上事例・国内外規制から設計指針を考える](game-app-subscription-dark-pattern-regulation-design.md) 🔴
 - [コンビニのニンテンドーカード、なぜ2種類あるのか――資金決済法から読むゲーム課金の「前払い」](nintendo-prepaid-download-cards-payment-services-act.md) 🟢
 - [プレイ時間の上限は誰が決めるのか――各国の時間規制から考えるコンテンツ消費設計](game-play-time-limits-content-consumption-design.md) 🔴
+- [知らない人とつながる入口と、お金で引く仕組み――子どものネット規制の報告書を、ゲームの側から読む](youth-internet-law-revision-2026-games-gacha-matching.md) 🟡
 - [ガチャは違法になったのか？ コンプガチャ規制から確率表示までの歴史](gacha-regulation-japan-history.md) 🟡
 - [その確率表示は、誰が確かめられるか――オンラインオリパと日本トレーディングカード協会から考える、くじ型商品の信頼](online-oripa-probability-disclosure-industry-trust.md) 🔴
 - [日本におけるRMTの歴史――なぜゲームはリアルマネートレードを禁止し続けるのか](rmt-history-japan-why-games-ban-real-money-trading.md) 🟡

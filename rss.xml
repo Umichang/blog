@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:05:01 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:20:25 -0000</lastBuildDate>
+    <item>
+      <title>知らない人とつながる入口と、お金で引く仕組み――子どものネット規制の報告書を、ゲームの側から読む</title>
+      <link>https://umichang.github.io/blog/youth-internet-law-revision-2026-games-gacha-matching.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/youth-internet-law-revision-2026-games-gacha-matching.html</guid>
+      <description>こども家庭庁の有識者会議が2026年12月18日にまとめた報告書から、有料ガチャとパーティマッチングを例に、オンラインゲームが年齢確認などの対象になり得る三つの条件と、販売・開発に携わる人やプレイヤーへの影響を読み解く。</description>
+      <pubDate>Sat, 19 Dec 2026 01:20:25 -0000</pubDate>
+    </item>
     <item>
       <title>19日目：「イースターエッグ」は『アドベンチャー』の隠し部屋から生まれた？</title>
       <link>https://umichang.github.io/blog/2026adv/day19-easter-egg-konami-code.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/game-promotion-extra-in-store-promotional-tools.html</guid>
       <description>スクウェア・エニックスの講演をもとに、ゲーム売り場のポスターや等身大パネル、予約用の見本が果たす役割とその歴史をたどり、開発から渡された絵や言葉がプレイヤーの手元に届くまでを考える。（シリーズ「ゲームを届ける」番外編）</description>
       <pubDate>Fri, 18 Dec 2026 01:00:13 -0000</pubDate>
-    </item>
-    <item>
-      <title>18日目：『ストリートファイターII』の連続技はバグから生まれた？</title>
-      <link>https://umichang.github.io/blog/2026adv/day18-sf2-combo-bug.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day18-sf2-combo-bug.html</guid>
-      <description>『ストリートファイターII』のキャンセルはバグから生まれたのか。西谷亮氏の日本語インタビューから、操作を助ける仕組みと、思いがけず生まれた遊びを残す判断をたどる。</description>
-      <pubDate>Thu, 17 Dec 2026 22:16:41 -0000</pubDate>
     </item>
   </channel>
 </rss>
