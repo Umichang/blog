@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [カプコンはどうやって『魔界村』を作る会社になったのか――綿菓子機の行商から二つの開発チームへ](capcom-company-history-irm-to-makaimura.md) 🟢
 - [20日目：「セガ」は「SErvice GAmes」の略？](2026adv/day20-sega-name-origin.md) 🟢
 - [知らない人とつながる入口と、お金で引く仕組み――子どものネット規制の報告書を、ゲームの側から読む](youth-internet-law-revision-2026-games-gacha-matching.md) 🟡
 - [19日目：「イースターエッグ」は『アドベンチャー』の隠し部屋から生まれた？](2026adv/day19-easter-egg-konami-code.md) 🟢
 - [Whose Kanji Is That? Choosing Game Fonts Language by Language](game-font-localization-cjk-glyphs-and-tone-en.md) 🟢
-- [その漢字は、どこの国の形か――ゲームの文字を、言語ごとに選び直す](game-font-localization-cjk-glyphs-and-tone.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -664,6 +664,7 @@
 - [大川功評伝：セガに779億円を遺した「最後のオーナー経営」](isao-okawa-sega-owner-governance-biography.md) 🟡
 - [ポケモンが生まれるまで――ゲームフリーク前史](pokemon-game-freak-prehistory.md) 🟢
 - [キングスフィールドができるまで――フロム・ソフトウェア前史](fromsoftware-business-software-to-kings-field.md) 🟢
+- [カプコンはどうやって『魔界村』を作る会社になったのか――綿菓子機の行商から二つの開発チームへ](capcom-company-history-irm-to-makaimura.md) 🟢
 - [ミハイル・コーガン評伝：オデーサの亡命者から『スペースインベーダー』を生んだ男へ](mikhail-kogan-biography-taito-founder-space-invaders.md) 🟢
 - [横井軍平評伝：「枯れた技術の水平思考」を生きた男](gunpei-yokoi-biography-lateral-thinking-of-withered-technology.md) 🟢
 - [山内溥と任天堂のライセンスビジネス——主導権を手放さなかった経営判断](hiroshi-yamauchi-decision-making.md) 🟢
