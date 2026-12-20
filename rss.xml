@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:27:21 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:05:48 -0000</lastBuildDate>
+    <item>
+      <title>21日目：ゲームの「ナーフ」は、おもちゃのNerfから来た？</title>
+      <link>https://umichang.github.io/blog/2026adv/day21-nerf-gg-origin.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day21-nerf-gg-origin.html</guid>
+      <description>弱体化を意味する「ナーフ」は、おもちゃのNerfに由来するのか。ウルティマ オンラインの開発者の言葉と玩具の歴史をたどり、おまけで「GGはスタークラフト発祥」という噂も確かめる。</description>
+      <pubDate>Sun, 20 Dec 2026 22:05:48 -0000</pubDate>
+    </item>
     <item>
       <title>カプコンはどうやって『魔界村』を作る会社になったのか――綿菓子機の行商から二つの開発チームへ</title>
       <link>https://umichang.github.io/blog/capcom-company-history-irm-to-makaimura.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day19-easter-egg-konami-code.html</guid>
       <description>「イースターエッグ」の呼び名は『アドベンチャー』の隠し部屋から生まれた。先行する隠し要素との違いをたどり、おまけでコナミコマンドの「消し忘れ説」も確かめる。</description>
       <pubDate>Fri, 18 Dec 2026 22:05:01 -0000</pubDate>
-    </item>
-    <item>
-      <title>Whose Kanji Is That? Choosing Game Fonts Language by Language</title>
-      <link>https://umichang.github.io/blog/game-font-localization-cjk-glyphs-and-tone-en.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/game-font-localization-cjk-glyphs-and-tone-en.html</guid>
-      <description>Learn why the same character can look different in Japanese and Chinese and how to test game fonts for regional glyphs, readability, and tone on screen.</description>
-      <pubDate>Fri, 18 Dec 2026 02:10:42 -0000</pubDate>
     </item>
   </channel>
 </rss>
