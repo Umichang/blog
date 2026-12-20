@@ -15,7 +15,7 @@ RECENT_START = '<!-- recent-articles:start -->'
 RECENT_END = '<!-- recent-articles:end -->'
 VALID_DIFFICULTIES = %w[🟢 🟡 🔴].freeze
 RECENT_LIMIT = 5
-NON_ARTICLE_PATHS = %w[index.md ARTICLES.md CLAUDE.md].freeze
+NON_ARTICLE_PATHS = %w[index.md ARTICLES.md ARTICLES-DONE.md LESSONS.md CLAUDE.md].freeze
 RECENT_LINE = /\A- \[(?<title>.+)\]\((?<path>[^)]+)\) (?<difficulty>#{VALID_DIFFICULTIES.join('|')})\z/
 
 def abort_with_usage(message)

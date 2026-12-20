@@ -16,6 +16,8 @@ _site/
 vendor/bundle/
 .ruby-lsp/
 ARTICLES.md
+ARTICLES-DONE.md
+LESSONS.md
 .jekyll-metadata
 .cache/
 
