@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day22-gta-police-bug.md
+  published_at: '2026-12-21T22:06:17Z'
 - path: horror-game-design-01-surprise-vs-fear.md
   published_at: '2026-12-21T01:20:46Z'
 - path: 2026adv/day21-nerf-gg-origin.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-20T06:27:21Z'
 - path: 2026adv/day20-sega-name-origin.md
   published_at: '2026-12-19T22:05:30Z'
-- path: youth-internet-law-revision-2026-games-gacha-matching.md
-  published_at: '2026-12-19T01:20:25Z'

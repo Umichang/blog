@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:20:46 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:06:17 -0000</lastBuildDate>
+    <item>
+      <title>22日目：『グランド・セフト・オート』はパトカーの暴走バグから生まれた？</title>
+      <link>https://umichang.github.io/blog/2026adv/day22-gta-police-bug.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day22-gta-police-bug.html</guid>
+      <description>GTAはパトカーの暴走バグから生まれたのか。開発者の証言と前身企画の資料から噂の内訳を確かめ、おまけではテトリスのTスピンの起源をたどる。</description>
+      <pubDate>Mon, 21 Dec 2026 22:06:17 -0000</pubDate>
+    </item>
     <item>
       <title>驚いたのか、怖かったのか――ホラーゲームを作るには①</title>
       <link>https://umichang.github.io/blog/horror-game-design-01-surprise-vs-fear.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day20-sega-name-origin.html</guid>
       <description>「セガ」は「SErvice GAmes」の略。ジュークボックスに付いた名前と、ハワイの米軍基地向け娯楽機械にさかのぼる前史をたどる。ナムコ・タイトー・アタリの名付けと、幻の「セガバンダイ」も確かめる。</description>
       <pubDate>Sat, 19 Dec 2026 22:05:30 -0000</pubDate>
-    </item>
-    <item>
-      <title>知らない人とつながる入口と、お金で引く仕組み――子どものネット規制の報告書を、ゲームの側から読む</title>
-      <link>https://umichang.github.io/blog/youth-internet-law-revision-2026-games-gacha-matching.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/youth-internet-law-revision-2026-games-gacha-matching.html</guid>
-      <description>こども家庭庁の有識者会議が2026年12月18日にまとめた報告書から、有料ガチャとパーティマッチングを例に、オンラインゲームが年齢確認などの対象になり得る三つの条件と、販売・開発に携わる人やプレイヤーへの影響を読み解く。</description>
-      <pubDate>Sat, 19 Dec 2026 01:20:25 -0000</pubDate>
     </item>
   </channel>
 </rss>
