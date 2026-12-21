@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:05:48 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:20:46 -0000</lastBuildDate>
+    <item>
+      <title>驚いたのか、怖かったのか――ホラーゲームを作るには①</title>
+      <link>https://umichang.github.io/blog/horror-game-design-01-surprise-vs-fear.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-01-surprise-vs-fear.html</guid>
+      <description>ヒッチコックの映画、ジャンプスケアの実験、『零』や『Amnesia』の作り手の言葉を手がかりに、プレイヤーの体がびくっと跳ねる瞬間の驚きと、その前から感じる怖さの違いを考える。（シリーズ「ホラーゲームを作るには」第1回）</description>
+      <pubDate>Mon, 21 Dec 2026 01:20:46 -0000</pubDate>
+    </item>
     <item>
       <title>21日目：ゲームの「ナーフ」は、おもちゃのNerfから来た？</title>
       <link>https://umichang.github.io/blog/2026adv/day21-nerf-gg-origin.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/youth-internet-law-revision-2026-games-gacha-matching.html</guid>
       <description>こども家庭庁の有識者会議が2026年12月18日にまとめた報告書から、有料ガチャとパーティマッチングを例に、オンラインゲームが年齢確認などの対象になり得る三つの条件と、販売・開発に携わる人やプレイヤーへの影響を読み解く。</description>
       <pubDate>Sat, 19 Dec 2026 01:20:25 -0000</pubDate>
-    </item>
-    <item>
-      <title>19日目：「イースターエッグ」は『アドベンチャー』の隠し部屋から生まれた？</title>
-      <link>https://umichang.github.io/blog/2026adv/day19-easter-egg-konami-code.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day19-easter-egg-konami-code.html</guid>
-      <description>「イースターエッグ」の呼び名は『アドベンチャー』の隠し部屋から生まれた。先行する隠し要素との違いをたどり、おまけでコナミコマンドの「消し忘れ説」も確かめる。</description>
-      <pubDate>Fri, 18 Dec 2026 22:05:01 -0000</pubDate>
     </item>
   </channel>
 </rss>

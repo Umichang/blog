@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [驚いたのか、怖かったのか――ホラーゲームを作るには①](horror-game-design-01-surprise-vs-fear.md) 🟢
 - [21日目：ゲームの「ナーフ」は、おもちゃのNerfから来た？](2026adv/day21-nerf-gg-origin.md) 🟢
 - [カプコンはどうやって『魔界村』を作る会社になったのか――綿菓子機の行商から二つの開発チームへ](capcom-company-history-irm-to-makaimura.md) 🟢
 - [20日目：「セガ」は「SErvice GAmes」の略？](2026adv/day20-sega-name-origin.md) 🟢
 - [知らない人とつながる入口と、お金で引く仕組み――子どものネット規制の報告書を、ゲームの側から読む](youth-internet-law-revision-2026-games-gacha-matching.md) 🟡
-- [19日目：「イースターエッグ」は『アドベンチャー』の隠し部屋から生まれた？](2026adv/day19-easter-egg-konami-code.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -289,6 +289,10 @@
 - 第1回：[なぜマリオは右へ進むのか？ — 横スクロールアクションゲームの変遷](why-mario-goes-right.md) 🟢
 - 第2回：[なぜマリオは左に戻れなかったのか？ — 通り過ぎた世界を覚えておくコスト](why-mario-could-not-go-back-left.md) 🟢
 - 番外編：[マリオはなぜ右へ進むのか、にどう答えるか――ゲームの歴史を語る難しさ](why-mario-goes-right-history-caution.md) 🟢
+
+#### 🕯️ ホラーゲームを作るには
+
+- 第1回：[驚いたのか、怖かったのか――ホラーゲームを作るには①](horror-game-design-01-surprise-vs-fear.md) 🟢
 
 ## 🛠️ 開発・運営とビジネス
 

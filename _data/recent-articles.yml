@@ -1,5 +1,7 @@
 ---
 articles:
+- path: horror-game-design-01-surprise-vs-fear.md
+  published_at: '2026-12-21T01:20:46Z'
 - path: 2026adv/day21-nerf-gg-origin.md
   published_at: '2026-12-20T22:05:48Z'
 - path: capcom-company-history-irm-to-makaimura.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-19T22:05:30Z'
 - path: youth-internet-law-revision-2026-games-gacha-matching.md
   published_at: '2026-12-19T01:20:25Z'
-- path: 2026adv/day19-easter-egg-konami-code.md
-  published_at: '2026-12-18T22:05:01Z'
