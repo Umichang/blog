@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:06:17 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:59:30 -0000</lastBuildDate>
+    <item>
+      <title>危険を知らせて、待たせる――ホラーゲームを作るには②</title>
+      <link>https://umichang.github.io/blog/horror-game-design-02-tell-and-make-them-wait.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-02-tell-and-make-them-wait.html</guid>
+      <description>『サイレントデバッガーズ』のセンサー音から『零』の廊下、『Left 4 Dead』の戦闘の波までを例に、プレイヤーが立ち止まったり引き返したりできるゲームで、危険を知らせてから敵と出会うまでの緊張をどう作り、いつ緩めるかを考える。（シリーズ「ホラーゲームを作るには」第2回）</description>
+      <pubDate>Tue, 22 Dec 2026 00:59:30 -0000</pubDate>
+    </item>
     <item>
       <title>22日目：『グランド・セフト・オート』はパトカーの暴走バグから生まれた？</title>
       <link>https://umichang.github.io/blog/2026adv/day22-gta-police-bug.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/capcom-company-history-irm-to-makaimura.html</guid>
       <description>綿菓子機の行商で築いた販路をインベーダーブームの後にどう生かしたのか、開発を担うサンビと販売を担う旧カプコンの歩みを、二つの開発チームが『魔界村』を生み、家庭に届けるまでたどる。</description>
       <pubDate>Sun, 20 Dec 2026 06:27:21 -0000</pubDate>
-    </item>
-    <item>
-      <title>20日目：「セガ」は「SErvice GAmes」の略？</title>
-      <link>https://umichang.github.io/blog/2026adv/day20-sega-name-origin.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day20-sega-name-origin.html</guid>
-      <description>「セガ」は「SErvice GAmes」の略。ジュークボックスに付いた名前と、ハワイの米軍基地向け娯楽機械にさかのぼる前史をたどる。ナムコ・タイトー・アタリの名付けと、幻の「セガバンダイ」も確かめる。</description>
-      <pubDate>Sat, 19 Dec 2026 22:05:30 -0000</pubDate>
     </item>
   </channel>
 </rss>

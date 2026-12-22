@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [危険を知らせて、待たせる――ホラーゲームを作るには②](horror-game-design-02-tell-and-make-them-wait.md) 🟢
 - [22日目：『グランド・セフト・オート』はパトカーの暴走バグから生まれた？](2026adv/day22-gta-police-bug.md) 🟢
 - [驚いたのか、怖かったのか――ホラーゲームを作るには①](horror-game-design-01-surprise-vs-fear.md) 🟢
 - [21日目：ゲームの「ナーフ」は、おもちゃのNerfから来た？](2026adv/day21-nerf-gg-origin.md) 🟢
 - [カプコンはどうやって『魔界村』を作る会社になったのか――綿菓子機の行商から二つの開発チームへ](capcom-company-history-irm-to-makaimura.md) 🟢
-- [20日目：「セガ」は「SErvice GAmes」の略？](2026adv/day20-sega-name-origin.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -293,6 +293,7 @@
 #### 🕯️ ホラーゲームを作るには
 
 - 第1回：[驚いたのか、怖かったのか――ホラーゲームを作るには①](horror-game-design-01-surprise-vs-fear.md) 🟢
+- 第2回：[危険を知らせて、待たせる――ホラーゲームを作るには②](horror-game-design-02-tell-and-make-them-wait.md) 🟢
 
 ## 🛠️ 開発・運営とビジネス
 
