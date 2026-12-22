@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:59:30 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:16:26 -0000</lastBuildDate>
+    <item>
+      <title>23日目：『サイレントヒル』の霧は、描画の制約を隠すためだった？</title>
+      <link>https://umichang.github.io/blog/2026adv/day23-silent-hill-fog.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day23-silent-hill-fog.html</guid>
+      <description>『サイレントヒル』の霧は描画の制約から生まれたのか。当時の雑誌インタビューと外山圭一郎氏の新たな証言を読み、おまけではHDエディションの霧をめぐる反応をたどる。</description>
+      <pubDate>Tue, 22 Dec 2026 22:16:26 -0000</pubDate>
+    </item>
     <item>
       <title>危険を知らせて、待たせる――ホラーゲームを作るには②</title>
       <link>https://umichang.github.io/blog/horror-game-design-02-tell-and-make-them-wait.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day21-nerf-gg-origin.html</guid>
       <description>弱体化を意味する「ナーフ」は、おもちゃのNerfに由来するのか。ウルティマ オンラインの開発者の言葉と玩具の歴史をたどり、おまけで「GGはスタークラフト発祥」という噂も確かめる。</description>
       <pubDate>Sun, 20 Dec 2026 22:05:48 -0000</pubDate>
-    </item>
-    <item>
-      <title>カプコンはどうやって『魔界村』を作る会社になったのか――綿菓子機の行商から二つの開発チームへ</title>
-      <link>https://umichang.github.io/blog/capcom-company-history-irm-to-makaimura.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/capcom-company-history-irm-to-makaimura.html</guid>
-      <description>綿菓子機の行商で築いた販路をインベーダーブームの後にどう生かしたのか、開発を担うサンビと販売を担う旧カプコンの歩みを、二つの開発チームが『魔界村』を生み、家庭に届けるまでたどる。</description>
-      <pubDate>Sun, 20 Dec 2026 06:27:21 -0000</pubDate>
     </item>
   </channel>
 </rss>
