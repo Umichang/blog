@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [戦えない、逃げきれない――ホラーゲームを作るには③](horror-game-design-03-cannot-fight-cannot-escape.md) 🟢
 - [23日目：『サイレントヒル』の霧は、描画の制約を隠すためだった？](2026adv/day23-silent-hill-fog.md) 🟢
 - [危険を知らせて、待たせる――ホラーゲームを作るには②](horror-game-design-02-tell-and-make-them-wait.md) 🟢
 - [22日目：『グランド・セフト・オート』はパトカーの暴走バグから生まれた？](2026adv/day22-gta-police-bug.md) 🟢
 - [驚いたのか、怖かったのか――ホラーゲームを作るには①](horror-game-design-01-surprise-vs-fear.md) 🟢
-- [21日目：ゲームの「ナーフ」は、おもちゃのNerfから来た？](2026adv/day21-nerf-gg-origin.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -294,6 +294,7 @@
 
 - 第1回：[驚いたのか、怖かったのか――ホラーゲームを作るには①](horror-game-design-01-surprise-vs-fear.md) 🟢
 - 第2回：[危険を知らせて、待たせる――ホラーゲームを作るには②](horror-game-design-02-tell-and-make-them-wait.md) 🟢
+- 第3回：[戦えない、逃げきれない――ホラーゲームを作るには③](horror-game-design-03-cannot-fight-cannot-escape.md) 🟢
 
 ## 🛠️ 開発・運営とビジネス
 
