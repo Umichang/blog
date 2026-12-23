@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:31:16 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:17:01 -0000</lastBuildDate>
+    <item>
+      <title>24日目：『ドンキーコング』は「モンキーコング」の誤記だった？</title>
+      <link>https://umichang.github.io/blog/2026adv/day24-donkey-kong-name.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day24-donkey-kong-name.html</guid>
+      <description>『ドンキーコング』はファクスの誤記で生まれた名前なのか。宮本茂氏の説明と噂の記録をたどり、おまけではデビュー作のマリオが本当に無名だったのかを確かめる。</description>
+      <pubDate>Wed, 23 Dec 2026 22:17:01 -0000</pubDate>
+    </item>
     <item>
       <title>戦えない、逃げきれない――ホラーゲームを作るには③</title>
       <link>https://umichang.github.io/blog/horror-game-design-03-cannot-fight-cannot-escape.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day22-gta-police-bug.html</guid>
       <description>GTAはパトカーの暴走バグから生まれたのか。開発者の証言と前身企画の資料から噂の内訳を確かめ、おまけではテトリスのTスピンの起源をたどる。</description>
       <pubDate>Mon, 21 Dec 2026 22:06:17 -0000</pubDate>
-    </item>
-    <item>
-      <title>驚いたのか、怖かったのか――ホラーゲームを作るには①</title>
-      <link>https://umichang.github.io/blog/horror-game-design-01-surprise-vs-fear.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-01-surprise-vs-fear.html</guid>
-      <description>ヒッチコックの映画、ジャンプスケアの実験、『零』や『Amnesia』の作り手の言葉を手がかりに、プレイヤーの体がびくっと跳ねる瞬間の驚きと、その前から感じる怖さの違いを考える。（シリーズ「ホラーゲームを作るには」第1回）</description>
-      <pubDate>Mon, 21 Dec 2026 01:20:46 -0000</pubDate>
     </item>
   </channel>
 </rss>
