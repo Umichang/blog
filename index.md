@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [見せない、説明しない――ホラーゲームを作るには④](horror-game-design-04-hide-and-leave-unexplained.md) 🟢
 - [24日目：『ドンキーコング』は「モンキーコング」の誤記だった？](2026adv/day24-donkey-kong-name.md) 🟢
 - [戦えない、逃げきれない――ホラーゲームを作るには③](horror-game-design-03-cannot-fight-cannot-escape.md) 🟢
 - [23日目：『サイレントヒル』の霧は、描画の制約を隠すためだった？](2026adv/day23-silent-hill-fog.md) 🟢
 - [危険を知らせて、待たせる――ホラーゲームを作るには②](horror-game-design-02-tell-and-make-them-wait.md) 🟢
-- [22日目：『グランド・セフト・オート』はパトカーの暴走バグから生まれた？](2026adv/day22-gta-police-bug.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -295,6 +295,7 @@
 - 第1回：[驚いたのか、怖かったのか――ホラーゲームを作るには①](horror-game-design-01-surprise-vs-fear.md) 🟢
 - 第2回：[危険を知らせて、待たせる――ホラーゲームを作るには②](horror-game-design-02-tell-and-make-them-wait.md) 🟢
 - 第3回：[戦えない、逃げきれない――ホラーゲームを作るには③](horror-game-design-03-cannot-fight-cannot-escape.md) 🟢
+- 第4回：[見せない、説明しない――ホラーゲームを作るには④](horror-game-design-04-hide-and-leave-unexplained.md) 🟢
 
 ## 🛠️ 開発・運営とビジネス
 

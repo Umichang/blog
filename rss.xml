@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:17:01 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:56:37 -0000</lastBuildDate>
+    <item>
+      <title>見せない、説明しない――ホラーゲームを作るには④</title>
+      <link>https://umichang.github.io/blog/horror-game-design-04-hide-and-leave-unexplained.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-04-hide-and-leave-unexplained.html</guid>
+      <description>映画『鳥』の脚本や初代『サイレントヒル』の霧、『SIREN』で拾う資料、『零』の歩く速さを例に、プレイヤーの想像を膨らませるためにどんな手がかりを残し、作り手の間で何を決めておくかを考える。（シリーズ「ホラーゲームを作るには」第4回）</description>
+      <pubDate>Wed, 23 Dec 2026 22:56:37 -0000</pubDate>
+    </item>
     <item>
       <title>24日目：『ドンキーコング』は「モンキーコング」の誤記だった？</title>
       <link>https://umichang.github.io/blog/2026adv/day24-donkey-kong-name.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-02-tell-and-make-them-wait.html</guid>
       <description>『サイレントデバッガーズ』のセンサー音から『零』の廊下、『Left 4 Dead』の戦闘の波までを例に、プレイヤーが立ち止まったり引き返したりできるゲームで、危険を知らせてから敵と出会うまでの緊張をどう作り、いつ緩めるかを考える。（シリーズ「ホラーゲームを作るには」第2回）</description>
       <pubDate>Tue, 22 Dec 2026 00:59:30 -0000</pubDate>
-    </item>
-    <item>
-      <title>22日目：『グランド・セフト・オート』はパトカーの暴走バグから生まれた？</title>
-      <link>https://umichang.github.io/blog/2026adv/day22-gta-police-bug.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day22-gta-police-bug.html</guid>
-      <description>GTAはパトカーの暴走バグから生まれたのか。開発者の証言と前身企画の資料から噂の内訳を確かめ、おまけではテトリスのTスピンの起源をたどる。</description>
-      <pubDate>Mon, 21 Dec 2026 22:06:17 -0000</pubDate>
     </item>
   </channel>
 </rss>

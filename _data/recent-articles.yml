@@ -1,5 +1,7 @@
 ---
 articles:
+- path: horror-game-design-04-hide-and-leave-unexplained.md
+  published_at: '2026-12-23T22:56:37Z'
 - path: 2026adv/day24-donkey-kong-name.md
   published_at: '2026-12-23T22:17:01Z'
 - path: horror-game-design-03-cannot-fight-cannot-escape.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-22T22:16:26Z'
 - path: horror-game-design-02-tell-and-make-them-wait.md
   published_at: '2026-12-22T00:59:30Z'
-- path: 2026adv/day22-gta-police-bug.md
-  published_at: '2026-12-21T22:06:17Z'
