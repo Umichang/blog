@@ -94,7 +94,7 @@ HoYoverseはmiHoYoを単純に改称したものではない。中国での開�
 
 ## HOYO-MiX――音楽を作品の外へ広げる制作チーム
 
-HOYO-MiXは、2011年に生まれたmiHoYoのオリジナル音楽チームである。その出発点は、蔡近翰氏を中心とする制作者が漫画『日渐崩坏的世界』の主題歌「崩壊世界の歌姫」を手がけたことにある。miHoYoはその仕事を機に蔡氏を迎え、音楽総監としてチームを率いる体制を整えた。[[15](#ref-15)]
+HOYO-MiXは、2011年に生まれたmiHoYoのオリジナル音楽チームである。きっかけは、蔡近翰氏を中心とする制作者が手がけた、漫画『日渐崩坏的世界』の主題歌「崩壊世界の歌姫」だった。この曲が縁となってmiHoYoが蔡氏を音楽総監に招き、チームが発足した。[[15](#ref-15)]
 
 HOYO-MiXは、完成後にBGMを加える部署ではなく、プロジェクトの初期段階から世界設定を音で組み立てる役割を担う。『崩壊学園』『崩壊3rd』『原神』『テミスの涙』で作品ごとの音の基調を作り、現在は『崩壊：スターレイル』や『ゼンレスゾーンゼロ』のサウンドトラックも発表している。J-Pop、電子音楽、ポップスを軸に、民族音楽、クラシック、ゴシック、ロックまでを取り込む幅広さは、ジャンルごとに異なる作品世界を持つ同社のタイトル群と相性がよい。[[15](#ref-15)]
 
@@ -124,11 +124,11 @@ HOYO-MiXは、完成後にBGMを加える部署ではなく、プロジェクト
 
 ***
 
-## 2025年以降の新作――アニマの育成と、星での暮らし
+## 2025年以降の新作――星での暮らしと、アニマの育成
 
-『崩壊：ネクサスアニマ』は、アニマと呼ばれる生き物を育て、ともに冒険することを中心に据えた『崩壊』シリーズの戦略ゲームである。HoYoverseは2026年11月5日、2027年春の正式リリースを発表した。2026年11月25日から2027年1月6日まで、PC・iOS・Android向けに「ファイナルβテスト」を実施する。一般募集では応募者の中から抽選で参加資格が配られ、参加人数は限られる。テストのプレイデータは終了後に削除される。[[24](#ref-24)][[25](#ref-25)][[26](#ref-26)]
+HoYoverse初のスローライフゲーム『プチプラネット』は、2026年12月4日にPC・iOS・Androidで正式に配信が始まった。Nintendo Switch 2版は2027年に配信予定だ。[[24](#ref-24)][[25](#ref-25)][[26](#ref-26)] 中国大陸で正規販売されていない機種への展開については、[『プチプラネット』Switch 2版を扱った既刊記事](hoyoverse-petit-planet-switch2-overseas-publishing.md)で取り上げている。[[27](#ref-27)]
 
-HoYoverse初のスローライフゲーム『プチプラネット』は、2026年12月4日にPC・iOS・Androidで正式に配信が始まった。Nintendo Switch 2版は2027年に配信予定だ。[[27](#ref-27)][[28](#ref-28)][[29](#ref-29)] 中国大陸で正規販売されていない機種への展開については、[『プチプラネット』Switch 2版を扱った既刊記事](hoyoverse-petit-planet-switch2-overseas-publishing.md)で取り上げている。[[30](#ref-30)]
+『崩壊：ネクサスアニマ』は、アニマと呼ばれる生き物を育て、ともに冒険することを中心に据えた『崩壊』シリーズの戦略ゲームである。HoYoverseは2026年11月5日、2027年春の正式リリースを発表した。2026年11月25日から2027年1月6日まで、PC・iOS・Android向けに「ファイナルβテスト」を実施する。一般募集では応募者の中から抽選で参加資格が配られ、参加人数は限られる。テストのプレイデータは終了後に削除される。[[28](#ref-28)][[29](#ref-29)][[30](#ref-30)]
 
 このほか、HoYoverseは2025年11月21日に『Varsapura』を発表した。[[31](#ref-31)]
 
@@ -151,7 +151,7 @@ HoYoverse初のスローライフゲーム『プチプラネット』は、2026�
 ## タイトルと事業の流れ
 
 ![2011年『FlyMe2theMoon』、中国本土で2012年『崩壊学園』公開テスト、2014年『崩壊学園2』、2016年『崩壊3rd』、2020年『原神』。2022年2月にブランド「HoYoverse」を発表。2023年4月『崩壊：スターレイル』、2024年7月『ゼンレスゾーンゼロ』、2026年12月『プチプラネット』を配信。『崩壊：ネクサスアニマ』は2027年春予定。](image/mihoyo-hoyoverse-vertical-timeline.webp)
-*出典：App Store[[1](#ref-1)]、ファミ通.com[[3](#ref-3)]、Gamespress[[4](#ref-4)]、ファミ通App[[5](#ref-5)]、PR TIMES[[13](#ref-13)][[21](#ref-21)]、Gematsu[[14](#ref-14)]、AUTOMATON[[24](#ref-24)]、電ファミニコゲーマー[[27](#ref-27)]、miHoYoの目論見書（申請稿）[[40](#ref-40)]をもとに作成*
+*出典：App Store[[1](#ref-1)]、ファミ通.com[[3](#ref-3)]、Gamespress[[4](#ref-4)]、ファミ通App[[5](#ref-5)]、PR TIMES[[13](#ref-13)][[21](#ref-21)]、Gematsu[[14](#ref-14)]、AUTOMATON[[28](#ref-28)]、電ファミニコゲーマー[[24](#ref-24)]、miHoYoの目論見書（申請稿）[[40](#ref-40)]をもとに作成*
 
 | タイトル | リリース時期 | 位置づけ |
 |---|---|---|
@@ -164,8 +164,8 @@ HoYoverse初のスローライフゲーム『プチプラネット』は、2026�
 | HoYoverse | 2022年2月 | グローバル向けブランドとして発表[[14](#ref-14)] |
 | 崩壊：スターレイル | 2023年4月26日 | ターン制コマンドRPGへの展開[[4](#ref-4)] |
 | ゼンレスゾーンゼロ | 2024年7月4日 | 都市型アクションRPGと新しい視覚表現[[21](#ref-21)] |
-| プチプラネット | 2026年12月4日 | HoYoverse初のスローライフゲーム[[27](#ref-27)][[28](#ref-28)] |
-| 崩壊：ネクサスアニマ | 2027年春予定 | アニマの育成と冒険を軸にした戦略ゲーム[[24](#ref-24)] |
+| プチプラネット | 2026年12月4日 | HoYoverse初のスローライフゲーム[[24](#ref-24)][[25](#ref-25)] |
+| 崩壊：ネクサスアニマ | 2027年春予定 | アニマの育成と冒険を軸にした戦略ゲーム[[28](#ref-28)] |
 
 下の公式公開ビジュアルは、4作品で異なる空間の見せ方と画面のリズムを比べるための資料である。
 
@@ -248,9 +248,9 @@ HoYoverse初のスローライフゲーム『プチプラネット』は、2026�
 
 [14]: https://www.gematsu.com/2022/02/mihoyo-establishes-new-brand-hoyoverse
 
-<a id="ref-15"></a>15. [Apple Music「HOYO-MiX」][15] — Apple Music、日付記載なし。アーティスト紹介。成立時期、蔡近翰氏を中心とする成立経緯、制作対象、音楽性、歌唱・演奏での協業。
+<a id="ref-15"></a>15. [Apple Music Classical「HOYO-MiX」][15] — Apple Music Classical、2026年12月23日閲覧（公開日の記載なし）。アーティスト紹介。成立時期、蔡近翰氏を中心とする成立経緯、制作対象、音楽性、歌唱・演奏での協業。
 
-[15]: https://music.apple.com/hk/artist/hoyo-mix/1447413190
+[15]: https://classical.music.apple.com/tw/artist/1447413190
 
 <a id="ref-16"></a>16. [柊婭「開發者共研計劃第三期：《原神》音樂創作故事01」][16] — HoYoLAB、2020年6月5日。蔡近翰氏・陳致逸氏による『原神』音楽制作の紹介。
 
@@ -284,33 +284,33 @@ HoYoverse初のスローライフゲーム『プチプラネット』は、2026�
 
 [23]: https://news.denfaminicogamer.jp/interview/250819z/2
 
-<a id="ref-24"></a>24. [Keiichi Yokoyama「ホヨバ新作『崩壊：ネクサスアニマ』2027年春リリースへ。“最後のβテスト”もいよいよ来る、参加者募集開始」][24] — AUTOMATON、2026年11月5日。
+<a id="ref-24"></a>24. [KATAMARI「HoYoverse新作“スローライフ”ゲーム『プチプラネット』本日12月4日リリース！基本プレイ無料でPC、iOS、Android向けに展開」][24] — 電ファミニコゲーマー、2026年12月4日。
 
-[24]: https://automaton-media.com/articles/newsjp/20261105-477659/
+[24]: https://news.denfaminicogamer.jp/news/2612042n
 
-<a id="ref-25"></a>25. [崩壊：ネクサスアニマ「『崩壊：ネクサスアニマ』「ファイナルβテスト」よくあるご質問」][25] — HoYoLAB、2026年11月5日。
+<a id="ref-25"></a>25. [株式会社COGNOSPHERE「HoYoverse新作『プチプラネット』Nintendo Switch™ 2版が2027年に登場！PC・iOS・Android版は2026年12月4日（金）全世界同時リリース、事前登録受付中！」][25] — PR TIMES、2026年11月1日。
 
-[25]: https://www.hoyolab.com/article/47327393?lang=ja-jp
+[25]: https://prtimes.jp/main/html/rd/p/000000463.000096124.html
 
-<a id="ref-26"></a>26. [Honkai: Nexus Anima「Final Closed Beta Access Distribution & Pre-Download Now Available」][26] — HoYoLAB、2026年11月。参加資格の配布と開催日程。
+<a id="ref-26"></a>26. [『プチプラネット』リリース予告番組][26] — YouTube「プチプラネット」公式チャンネル、2026年11月1日。Nintendo Switch 2版の告知。
 
-[26]: https://www.hoyolab.com/article/47536576
+[26]: https://www.youtube.com/live/APPc11eocMM
 
-<a id="ref-27"></a>27. [KATAMARI「HoYoverse新作“スローライフ”ゲーム『プチプラネット』本日12月4日リリース！基本プレイ無料でPC、iOS、Android向けに展開」][27] — 電ファミニコゲーマー、2026年12月4日。
+<a id="ref-27"></a>27. [任天堂「Nintendo Switch 2 を2025年6月5日に発売」][27] — 任天堂、2025年4月2日。発売予定地域を参照。
 
-[27]: https://news.denfaminicogamer.jp/news/2612042n
+[27]: https://www.nintendo.co.jp/corporate/release/2025/250402.html
 
-<a id="ref-28"></a>28. [株式会社COGNOSPHERE「HoYoverse新作『プチプラネット』Nintendo Switch™ 2版が2027年に登場！PC・iOS・Android版は2026年12月4日（金）全世界同時リリース、事前登録受付中！」][28] — PR TIMES、2026年11月1日。
+<a id="ref-28"></a>28. [Keiichi Yokoyama「ホヨバ新作『崩壊：ネクサスアニマ』2027年春リリースへ。“最後のβテスト”もいよいよ来る、参加者募集開始」][28] — AUTOMATON、2026年11月5日。
 
-[28]: https://prtimes.jp/main/html/rd/p/000000463.000096124.html
+[28]: https://automaton-media.com/articles/newsjp/20261105-477659/
 
-<a id="ref-29"></a>29. [『プチプラネット』リリース予告番組][29] — YouTube「プチプラネット」公式チャンネル、2026年11月1日。Nintendo Switch 2版の告知。
+<a id="ref-29"></a>29. [崩壊：ネクサスアニマ「『崩壊：ネクサスアニマ』「ファイナルβテスト」よくあるご質問」][29] — HoYoLAB、2026年11月5日。
 
-[29]: https://www.youtube.com/live/APPc11eocMM
+[29]: https://www.hoyolab.com/article/47327393?lang=ja-jp
 
-<a id="ref-30"></a>30. [任天堂「Nintendo Switch 2 を2025年6月5日に発売」][30] — 任天堂、2025年4月2日。発売予定地域を参照。
+<a id="ref-30"></a>30. [Honkai: Nexus Anima「Final Closed Beta Access Distribution & Pre-Download Now Available」][30] — HoYoLAB、2026年11月。参加資格の配布と開催日程。
 
-[30]: https://www.nintendo.co.jp/corporate/release/2025/250402.html
+[30]: https://www.hoyolab.com/article/47536576
 
 <a id="ref-31"></a>31. [吉田航平「主人公の武器はビニール傘？ HoYoverse最新作『Varsapura』を発表」][31] — GAME Watch、2025年11月21日。
 
