@@ -1,5 +1,7 @@
 ---
 articles:
+- path: 2026adv/day25-mew-truck.md
+  published_at: '2026-12-24T22:15:51Z'
 - path: horror-game-design-04-hide-and-leave-unexplained.md
   published_at: '2026-12-23T22:56:37Z'
 - path: 2026adv/day24-donkey-kong-name.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-22T23:31:16Z'
 - path: 2026adv/day23-silent-hill-fog.md
   published_at: '2026-12-22T22:16:26Z'
-- path: horror-game-design-02-tell-and-make-them-wait.md
-  published_at: '2026-12-22T00:59:30Z'
