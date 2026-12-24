@@ -105,7 +105,7 @@ difficulty: yellow
 
 この要求は、企業に公式サーバーを永久運営させるものではない。登録されたイニシアチブの文言は、販売・ライセンスしたゲームを、運営者が関与し続けなくても合理的に機能する状態へ残すことを求めている。[[19](#ref-19)] オフラインパッチ、プレイヤーが接続先を指定できる私設サーバー対応、専用サーバーソフトの提供は、その状態を作る代表的な道筋である。[[20](#ref-20)] 正式要求は実装方式を一つに固定せず、終了後も「動く」という結果を求めている。
 
-欧州委員会は2026年6月16日、ゲームを商業提供終了後もプレイ可能に保つ一般的な法的義務を現段階で提案することは、費用、知的財産、セキュリティ、設計の多様性を踏まえると比例的ではないと判断した。一方、既存の消費者保護を周知・執行し、2026年末までに業界と消費者団体の対話を始め、ゲームの終末期を扱う自主規範の可能性を探るとした。[[20](#ref-20)]
+欧州委員会は2026年6月16日、ゲームを商業提供終了後もプレイ可能に保つ一般的な法的義務を現段階で提案することは、費用、知的財産、セキュリティ、設計の多様性を踏まえると比例的ではないと判断した。一方、既存の消費者保護を周知・執行し、2026年末までに業界と消費者団体の対話を始め、ゲームの終末期を扱う自主規範の可能性を探るとした。[[20](#ref-20)] 12月14日には業界の代表と会合を開き、2027年も業界と消費者などの関係者が話し合う場を設けるとしている。[[21](#ref-21)]
 
 この運動が提起した「購入したゲームを運営者が遠隔で完全に利用不能にしてよいのか」という問いは重い。終了後に最低限動く状態を計画することも、開発者が正面から検討すべきである。ただし、その解決を **ライブサービス体験の保存** と呼ぶと、残せるものを過大評価する。
 
@@ -127,13 +127,13 @@ difficulty: yellow
 
 ## Nostalriusと『WoW Classic』が示した再演の逆説
 
-『World of Warcraft』の非公式サーバー「Nostalrius」は、この違いを考える好例である。Nostalriusは2004年当時の初期版、通称「Vanilla」の体験を再現することを掲げ、2015年2月28日に公開された。運営側の公表では、約1年間で80万アカウントが作成された。Blizzard Entertainmentから停止要求を受け、2016年4月10日に閉鎖した。[[21](#ref-21)]
+『World of Warcraft』の非公式サーバー「Nostalrius」は、この違いを考える好例である。Nostalriusは2004年当時の初期版、通称「Vanilla」の体験を再現することを掲げ、2015年2月28日に公開された。運営側の公表では、約1年間で80万アカウントが作成された。Blizzard Entertainmentから停止要求を受け、2016年4月10日に閉鎖した。[[22](#ref-22)]
 
-閉鎖は大きな反発を呼び、Nostalrius側はレガシーサーバーを求める公開書簡を始めた。[[21](#ref-21)] これだけで『WoW Classic』がNostalriusによって作られたと断定することはできない。それでも、公式に古い版を遊びたい需要を可視化し、Blizzardが向き合う議題にしたことは確かである。
+閉鎖は大きな反発を呼び、Nostalrius側はレガシーサーバーを求める公開書簡を始めた。[[22](#ref-22)] これだけで『WoW Classic』がNostalriusによって作られたと断定することはできない。それでも、公式に古い版を遊びたい需要を可視化し、Blizzardが向き合う議題にしたことは確かである。
 
-Blizzardは2017年のBlizzConで『World of Warcraft Classic』を発表し、[[22](#ref-22)] 2019年8月に正式サービスを開始した。[[23](#ref-23)] これは、権利者自身が過去のライブサービスを大規模に再演した成功例である。同時に、完全な時間旅行が不可能であることも示した。
+Blizzardは2017年のBlizzConで『World of Warcraft Classic』を発表し、[[23](#ref-23)] 2019年8月に正式サービスを開始した。[[24](#ref-24)] これは、権利者自身が過去のライブサービスを大規模に再演した成功例である。同時に、完全な時間旅行が不可能であることも示した。
 
-Blizzardが復元対象に選んだのは、2004年の発売初日ではなく、クラシック期の完成形と判断したパッチ1.12である。古いデータを現代のサーバー基盤、セキュリティ、不正対策、Battle.netへ載せ直した。[[24](#ref-24)] つまり、公式リバイバルでさえ特定時点を選び、現代の運営条件へ翻訳した再構成なのである。
+Blizzardが復元対象に選んだのは、2004年の発売初日ではなく、クラシック期の完成形と判断したパッチ1.12である。古いデータを現代のサーバー基盤、セキュリティ、不正対策、Battle.netへ載せ直した。[[25](#ref-25)] つまり、公式リバイバルでさえ特定時点を選び、現代の運営条件へ翻訳した再構成なのである。
 
 さらに2019年のプレイヤーは、クエストの場所、クラス構成、レイド攻略、効率的な育成法を検索できた。配信、データベース、過去の経験によって、2004年当時の「何が起きるか分からない」という知識状態はすでに失われていた。地形、数値、敵を近づけても、未知は復元できない。『WoW Classic』は昔の『World of Warcraft』を保存瓶から取り出したものではなく、既知の作品を新しい人口と運営で始めた **別のライブサービス** だったのである。
 
@@ -227,13 +227,15 @@ BnFは、将来の利用が難しい多人数参加型オンラインRPGなど�
 
 <a id="ref-20"></a>20. [Communication from the Commission on the European Citizens' Initiative “Stop Destroying Videogames”][20] - 欧州委員会が、一般的な法的義務を提案しない理由と、2026年末までの業界・消費者対話を示した公式回答。
 
-<a id="ref-21"></a>21. [Nostalrius press release - Nearly One Million Gaming Accounts Lost in Legacy Servers][21] - Nostalrius運営が、公開日、アカウント数、Blizzardの停止要求と2016年4月10日の閉鎖を公表した資料。
+<a id="ref-21"></a>21. [Stop Destroying Videogames - Commission's reply to the European Citizens' Initiative][21] - 欧州委員会が、回答の概要と、2026年12月14日の業界代表との会合、2027年の対話方針を示した公式ページ（2026年12月24日閲覧）。
 
-<a id="ref-22"></a>22. [BlizzCon 2017 World of Warcraft Day 1 Wrap-Up][22] - Blizzard Entertainmentが、BlizzCon 2017で『World of Warcraft Classic』を発表したことを記録した公式記事。
+<a id="ref-22"></a>22. [Nostalrius press release - Nearly One Million Gaming Accounts Lost in Legacy Servers][22] - Nostalrius運営が、公開日、アカウント数、Blizzardの停止要求と2016年4月10日の閉鎖を公表した資料。
 
-<a id="ref-23"></a>23. [Mark Your Calendars: WoW Classic Launch and Testing Schedule][23] - Blizzard Entertainmentが、『World of Warcraft Classic』の世界同時サービス開始日を案内した公式発表。
+<a id="ref-23"></a>23. [BlizzCon 2017 World of Warcraft Day 1 Wrap-Up][23] - Blizzard Entertainmentが、BlizzCon 2017で『World of Warcraft Classic』を発表したことを記録した公式記事。
 
-<a id="ref-24"></a>24. [Dev Watercooler: World of Warcraft Classic][24] - Blizzard Entertainmentが、パッチ1.12の選定、旧データの復元、現代基盤への移植方針を説明した開発記事。
+<a id="ref-24"></a>24. [Mark Your Calendars: WoW Classic Launch and Testing Schedule][24] - Blizzard Entertainmentが、『World of Warcraft Classic』の世界同時サービス開始日を案内した公式発表。
+
+<a id="ref-25"></a>25. [Dev Watercooler: World of Warcraft Classic][25] - Blizzard Entertainmentが、パッチ1.12の選定、旧データの復元、現代基盤への移植方針を説明した開発記事。
 
 [1]: https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/
 [2]: https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/
@@ -255,10 +257,11 @@ BnFは、将来の利用が難しい多人数参加型オンラインRPGなど�
 [18]: https://citizens-initiative.europa.eu/news/14th-valid-initiative-stop-destroying-videogames-submitted-commission-examination-2026-01-26_en
 [19]: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024D1824
 [20]: https://citizens-initiative.europa.eu/document/download/75d642bc-6ff5-4713-b1cf-14f4aaf15869_en?filename=C_2026_4110_EN.pdf
-[21]: https://www.nostalrius.org/pr1.pdf
-[22]: https://worldofwarcraft.blizzard.com/en-us/news/21187743
-[23]: https://news.blizzard.com/en-us/article/22990080/mark-your-calendars-wow-classic-launch-and-testing-schedule
-[24]: https://news.blizzard.com/en-us/article/21881587/dev-watercooler-world-of-warcraft-classic
+[21]: https://citizens-initiative.europa.eu/stop-destroying-videogames-commissions-reply-european-citizens-initiative_en
+[22]: https://www.nostalrius.org/pr1.pdf
+[23]: https://worldofwarcraft.blizzard.com/en-us/news/21187743
+[24]: https://news.blizzard.com/en-us/article/22990080/mark-your-calendars-wow-classic-launch-and-testing-schedule
+[25]: https://news.blizzard.com/en-us/article/21881587/dev-watercooler-world-of-warcraft-classic
 
 ----
 
