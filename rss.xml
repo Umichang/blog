@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:15:51 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:36:28 -0000</lastBuildDate>
+    <item>
+      <title>二度目の部屋は、まだ怖いか――ホラーゲームを作るには⑤</title>
+      <link>https://umichang.github.io/blog/horror-game-design-05-familiarity-and-death.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-05-familiarity-and-death.html</guid>
+      <description>同じゲームを繰り返し遊ぶ人の心拍を調べた実験と、『Amnesia』で目を覚ました後の変化、『Alien: Isolation』で手動セーブを待つ時間から、死んで同じ部屋に戻ったときに慣れが怖さをどう変えるかを考える。（シリーズ「ホラーゲームを作るには」第5回）</description>
+      <pubDate>Fri, 25 Dec 2026 00:36:28 -0000</pubDate>
+    </item>
     <item>
       <title>25日目：ミュウは『ポケットモンスター 赤・緑』のトラックの下にいる？</title>
       <link>https://umichang.github.io/blog/2026adv/day25-mew-truck.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-03-cannot-fight-cannot-escape.html</guid>
       <description>『バイオハザード4』の橋で敵を一度に倒した場面を出発点に、『零』のカメラや『Amnesia: The Bunker』の銃を例に、プレイヤーが危険を切り抜けた後も怖さが続く仕組みを考える。（シリーズ「ホラーゲームを作るには」第3回）</description>
       <pubDate>Tue, 22 Dec 2026 23:31:16 -0000</pubDate>
-    </item>
-    <item>
-      <title>23日目：『サイレントヒル』の霧は、描画の制約を隠すためだった？</title>
-      <link>https://umichang.github.io/blog/2026adv/day23-silent-hill-fog.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day23-silent-hill-fog.html</guid>
-      <description>『サイレントヒル』の霧は描画の制約から生まれたのか。当時の雑誌インタビューと外山圭一郎氏の新たな証言を読み、おまけではHDエディションの霧をめぐる反応をたどる。</description>
-      <pubDate>Tue, 22 Dec 2026 22:16:26 -0000</pubDate>
     </item>
   </channel>
 </rss>
