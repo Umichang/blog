@@ -96,7 +96,7 @@ Andersen氏らは、お化け屋敷を訪れた人に、どれくらい怖かっ
 - 第3回　[戦えない、逃げきれない](horror-game-design-03-cannot-fight-cannot-escape.md)
 - 第4回　[見せない、説明しない](horror-game-design-04-hide-and-leave-unexplained.md)
 - 第5回　[二度目の部屋は、まだ怖いか](horror-game-design-05-familiarity-and-death.md)
-- 番外編　VRとホラー（予定）
+- 番外編　[そこに居るのに、怖くない](horror-game-design-extra-vr-presence.md)
 
 試作品を遊んだ人が、音に驚いて体を跳ねさせた。その人に一つだけ質問できるなら、「音が鳴る直前、何が起こると思っていた？」と聞いてみたい。
 
