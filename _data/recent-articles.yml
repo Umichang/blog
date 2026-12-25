@@ -1,5 +1,7 @@
 ---
 articles:
+- path: bishojo-game-design-01-going-to-meet-them.md
+  published_at: '2026-12-25T06:34:34Z'
 - path: horror-game-design-extra-vr-presence.md
   published_at: '2026-12-25T04:45:47Z'
 - path: github-pages-automation-tips.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-25T00:36:28Z'
 - path: 2026adv/day25-mew-truck.md
   published_at: '2026-12-24T22:15:51Z'
-- path: horror-game-design-04-hide-and-leave-unexplained.md
-  published_at: '2026-12-23T22:56:37Z'

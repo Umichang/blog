@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:45:47 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:34:34 -0000</lastBuildDate>
+    <item>
+      <title>会いに行くまでが、ゲームだった――美少女ゲームを作る①</title>
+      <link>https://umichang.github.io/blog/bishojo-game-design-01-going-to-meet-them.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-01-going-to-meet-them.html</guid>
+      <description>『同級生』『同級生2』と両作のリメイクを手がかりに、噂話から相手の予定を読み、時刻表のようなメモを作って町を歩く遊びのうち、どこまでをプレイヤーに任せ、どこからゲームが手助けするかを考える。（シリーズ「美少女ゲームを作る」第1回）</description>
+      <pubDate>Fri, 25 Dec 2026 06:34:34 -0000</pubDate>
+    </item>
     <item>
       <title>そこに居るのに、怖くない――ホラーゲームを作るには・番外編</title>
       <link>https://umichang.github.io/blog/horror-game-design-extra-vr-presence.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day25-mew-truck.html</guid>
       <description>サントアンヌ号の横のトラックにミュウはいるのか。屋敷の日記、コロコロのプレゼント、初代のバグと世界大会の改造問題をたどり、おまけでは開発者がこっそり入れたという本当の話を確かめる。</description>
       <pubDate>Thu, 24 Dec 2026 22:15:51 -0000</pubDate>
-    </item>
-    <item>
-      <title>見せない、説明しない――ホラーゲームを作るには④</title>
-      <link>https://umichang.github.io/blog/horror-game-design-04-hide-and-leave-unexplained.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-04-hide-and-leave-unexplained.html</guid>
-      <description>映画『鳥』の脚本や初代『サイレントヒル』の霧、『SIREN』で拾う資料、『零』の歩く速さを例に、プレイヤーの想像を膨らませるためにどんな手がかりを残し、作り手の間で何を決めておくかを考える。（シリーズ「ホラーゲームを作るには」第4回）</description>
-      <pubDate>Wed, 23 Dec 2026 22:56:37 -0000</pubDate>
     </item>
   </channel>
 </rss>
