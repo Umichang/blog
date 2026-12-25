@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [そこに居るのに、怖くない――ホラーゲームを作るには・番外編](horror-game-design-extra-vr-presence.md) 🟢
 - [番外編：7時47分の記事は、昼に届く――GitHub Pagesの自動公開で困ったときのTips集](github-pages-automation-tips.md) 🟡
 - [二度目の部屋は、まだ怖いか――ホラーゲームを作るには⑤](horror-game-design-05-familiarity-and-death.md) 🟢
 - [25日目：ミュウは『ポケットモンスター 赤・緑』のトラックの下にいる？](2026adv/day25-mew-truck.md) 🟢
 - [見せない、説明しない――ホラーゲームを作るには④](horror-game-design-04-hide-and-leave-unexplained.md) 🟢
-- [24日目：『ドンキーコング』は「モンキーコング」の誤記だった？](2026adv/day24-donkey-kong-name.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -297,6 +297,7 @@
 - 第3回：[戦えない、逃げきれない――ホラーゲームを作るには③](horror-game-design-03-cannot-fight-cannot-escape.md) 🟢
 - 第4回：[見せない、説明しない――ホラーゲームを作るには④](horror-game-design-04-hide-and-leave-unexplained.md) 🟢
 - 第5回：[二度目の部屋は、まだ怖いか――ホラーゲームを作るには⑤](horror-game-design-05-familiarity-and-death.md) 🟢
+- 番外編：[そこに居るのに、怖くない――ホラーゲームを作るには・番外編](horror-game-design-extra-vr-presence.md) 🟢
 
 ## 🛠️ 開発・運営とビジネス
 
