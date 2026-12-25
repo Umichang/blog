@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:36:28 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:13:12 -0000</lastBuildDate>
+    <item>
+      <title>番外編：7時47分の記事は、昼に届く――GitHub Pagesの自動公開で困ったときのTips集</title>
+      <link>https://umichang.github.io/blog/github-pages-automation-tips.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/github-pages-automation-tips.html</guid>
+      <description>GitHub Pagesで25日間にわたり毎朝1本の記事を公開した経験から、定時実行の遅れやリンク切れへの対処、Macで30分おきに未公開分を確かめる仕組み、Xへの二重投稿を防ぎながら処理を再開する手順を紹介する。</description>
+      <pubDate>Fri, 25 Dec 2026 01:13:12 -0000</pubDate>
+    </item>
     <item>
       <title>二度目の部屋は、まだ怖いか――ホラーゲームを作るには⑤</title>
       <link>https://umichang.github.io/blog/horror-game-design-05-familiarity-and-death.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day24-donkey-kong-name.html</guid>
       <description>『ドンキーコング』はファクスの誤記で生まれた名前なのか。宮本茂氏の説明と噂の記録をたどり、おまけではデビュー作のマリオが本当に無名だったのかを確かめる。</description>
       <pubDate>Wed, 23 Dec 2026 22:17:01 -0000</pubDate>
-    </item>
-    <item>
-      <title>戦えない、逃げきれない――ホラーゲームを作るには③</title>
-      <link>https://umichang.github.io/blog/horror-game-design-03-cannot-fight-cannot-escape.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-03-cannot-fight-cannot-escape.html</guid>
-      <description>『バイオハザード4』の橋で敵を一度に倒した場面を出発点に、『零』のカメラや『Amnesia: The Bunker』の銃を例に、プレイヤーが危険を切り抜けた後も怖さが続く仕組みを考える。（シリーズ「ホラーゲームを作るには」第3回）</description>
-      <pubDate>Tue, 22 Dec 2026 23:31:16 -0000</pubDate>
     </item>
   </channel>
 </rss>
