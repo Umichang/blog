@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:34:34 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:45:07 -0000</lastBuildDate>
+    <item>
+      <title>磨くほど、放っておけない人が増える――美少女ゲームを作る②</title>
+      <link>https://umichang.github.io/blog/bishojo-game-design-02-growing-brings-more-people.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-02-growing-brings-more-people.html</guid>
+      <description>『ときめきメモリアル』で自分を磨くほど知り合いが増えて休日が忙しくなる仕組みや、放っておいた相手に付く爆弾、能力に関係なく現れる館林見晴を手がかりに、好きな人と仲よくなるまでの手間を考える。（シリーズ「美少女ゲームを作る」第2回）</description>
+      <pubDate>Sat, 26 Dec 2026 01:45:07 -0000</pubDate>
+    </item>
     <item>
       <title>会いに行くまでが、ゲームだった――美少女ゲームを作る①</title>
       <link>https://umichang.github.io/blog/bishojo-game-design-01-going-to-meet-them.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-05-familiarity-and-death.html</guid>
       <description>同じゲームを繰り返し遊ぶ人の心拍を調べた実験と、『Amnesia』で目を覚ました後の変化、『Alien: Isolation』で手動セーブを待つ時間から、死んで同じ部屋に戻ったときに慣れが怖さをどう変えるかを考える。（シリーズ「ホラーゲームを作るには」第5回）</description>
       <pubDate>Fri, 25 Dec 2026 00:36:28 -0000</pubDate>
-    </item>
-    <item>
-      <title>25日目：ミュウは『ポケットモンスター 赤・緑』のトラックの下にいる？</title>
-      <link>https://umichang.github.io/blog/2026adv/day25-mew-truck.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/2026adv/day25-mew-truck.html</guid>
-      <description>サントアンヌ号の横のトラックにミュウはいるのか。屋敷の日記、コロコロのプレゼント、初代のバグと世界大会の改造問題をたどり、おまけでは開発者がこっそり入れたという本当の話を確かめる。</description>
-      <pubDate>Thu, 24 Dec 2026 22:15:51 -0000</pubDate>
     </item>
   </channel>
 </rss>

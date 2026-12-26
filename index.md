@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [磨くほど、放っておけない人が増える――美少女ゲームを作る②](bishojo-game-design-02-growing-brings-more-people.md) 🟢
 - [会いに行くまでが、ゲームだった――美少女ゲームを作る①](bishojo-game-design-01-going-to-meet-them.md) 🟢
 - [そこに居るのに、怖くない――ホラーゲームを作るには・番外編](horror-game-design-extra-vr-presence.md) 🟢
 - [番外編：7時47分の記事は、昼に届く――GitHub Pagesの自動公開で困ったときのTips集](github-pages-automation-tips.md) 🟡
 - [二度目の部屋は、まだ怖いか――ホラーゲームを作るには⑤](horror-game-design-05-familiarity-and-death.md) 🟢
-- [25日目：ミュウは『ポケットモンスター 赤・緑』のトラックの下にいる？](2026adv/day25-mew-truck.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -302,6 +302,7 @@
 #### 💌 美少女ゲームを作る
 
 - 第1回：[会いに行くまでが、ゲームだった――美少女ゲームを作る①](bishojo-game-design-01-going-to-meet-them.md) 🟢
+- 第2回：[磨くほど、放っておけない人が増える――美少女ゲームを作る②](bishojo-game-design-02-growing-brings-more-people.md) 🟢
 
 ## 🛠️ 開発・運営とビジネス
 
