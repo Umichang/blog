@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [広告の数秒で、遊び方が伝わるか――ハイパーカジュアルとは何か？](what-is-hyper-casual-game.md) 🟢
 - [磨くほど、放っておけない人が増える――美少女ゲームを作る②](bishojo-game-design-02-growing-brings-more-people.md) 🟢
 - [会いに行くまでが、ゲームだった――美少女ゲームを作る①](bishojo-game-design-01-going-to-meet-them.md) 🟢
 - [そこに居るのに、怖くない――ホラーゲームを作るには・番外編](horror-game-design-extra-vr-presence.md) 🟢
 - [番外編：7時47分の記事は、昼に届く――GitHub Pagesの自動公開で困ったときのTips集](github-pages-automation-tips.md) 🟡
-- [二度目の部屋は、まだ怖いか――ホラーゲームを作るには⑤](horror-game-design-05-familiarity-and-death.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -282,6 +282,7 @@
 - [リズムゲームの歴史：入力を「音楽体験」に変えた判定システムの進化](music-game-judgment-system-history.md) 🟢
 - [弾幕シューティングの歴史：なぜ「撃つゲーム」は「避けるゲーム」へ進化したのか](danmaku-shmup-history.md) 🟢
 - [人はなぜ、そこへ歩いていくのか――位置情報ゲームの25年と、人が集まった場所で起きたこと](location-based-games-market-history-and-design-guide.md) 🟡
+- [広告の数秒で、遊び方が伝わるか――ハイパーカジュアルとは何か？](what-is-hyper-casual-game.md) 🟢
 - [RTA in Japan――寄付イベントとしてのタイムアタック文化](rta-in-japan-charity-speedrun-culture.md) 🟢
 
 #### 🍄 マリオの進む向き

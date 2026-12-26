@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:45:07 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:44:25 -0000</lastBuildDate>
+    <item>
+      <title>広告の数秒で、遊び方が伝わるか――ハイパーカジュアルとは何か？</title>
+      <link>https://umichang.github.io/blog/what-is-hyper-casual-game.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/what-is-hyper-casual-game.html</guid>
+      <description>車の流れに合流する『Traffic Run!』の試作と検証を例に、広告の数秒で遊びの面白さが伝わるかをどう確かめるのか、ハイパーカジュアルの開発と広告収益の仕組みからひもとく。</description>
+      <pubDate>Sat, 26 Dec 2026 02:44:25 -0000</pubDate>
+    </item>
     <item>
       <title>磨くほど、放っておけない人が増える――美少女ゲームを作る②</title>
       <link>https://umichang.github.io/blog/bishojo-game-design-02-growing-brings-more-people.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/github-pages-automation-tips.html</guid>
       <description>GitHub Pagesで25日間にわたり毎朝1本の記事を公開した経験から、定時実行の遅れやリンク切れへの対処、Macで30分おきに未公開分を確かめる仕組み、Xへの二重投稿を防ぎながら処理を再開する手順を紹介する。</description>
       <pubDate>Fri, 25 Dec 2026 01:13:12 -0000</pubDate>
-    </item>
-    <item>
-      <title>二度目の部屋は、まだ怖いか――ホラーゲームを作るには⑤</title>
-      <link>https://umichang.github.io/blog/horror-game-design-05-familiarity-and-death.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-05-familiarity-and-death.html</guid>
-      <description>同じゲームを繰り返し遊ぶ人の心拍を調べた実験と、『Amnesia』で目を覚ました後の変化、『Alien: Isolation』で手動セーブを待つ時間から、死んで同じ部屋に戻ったときに慣れが怖さをどう変えるかを考える。（シリーズ「ホラーゲームを作るには」第5回）</description>
-      <pubDate>Fri, 25 Dec 2026 00:36:28 -0000</pubDate>
     </item>
   </channel>
 </rss>

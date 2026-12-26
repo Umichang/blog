@@ -1,5 +1,7 @@
 ---
 articles:
+- path: what-is-hyper-casual-game.md
+  published_at: '2026-12-26T02:44:25Z'
 - path: bishojo-game-design-02-growing-brings-more-people.md
   published_at: '2026-12-26T01:45:07Z'
 - path: bishojo-game-design-01-going-to-meet-them.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-25T04:45:47Z'
 - path: github-pages-automation-tips.md
   published_at: '2026-12-25T01:13:12Z'
-- path: horror-game-design-05-familiarity-and-death.md
-  published_at: '2026-12-25T00:36:28Z'
