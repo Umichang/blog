@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [ゲームを小さくする手間は、誰がいつ払うのか――任天堂のAI圧縮、Kraken、計算で描くテクスチャ](shrinking-game-assets-who-pays-when.md) 🟡
 - [広告の数秒で、遊び方が伝わるか――ハイパーカジュアルとは何か？](what-is-hyper-casual-game.md) 🟢
 - [磨くほど、放っておけない人が増える――美少女ゲームを作る②](bishojo-game-design-02-growing-brings-more-people.md) 🟢
 - [会いに行くまでが、ゲームだった――美少女ゲームを作る①](bishojo-game-design-01-going-to-meet-them.md) 🟢
 - [そこに居るのに、怖くない――ホラーゲームを作るには・番外編](horror-game-design-extra-vr-presence.md) 🟢
-- [番外編：7時47分の記事は、昼に届く――GitHub Pagesの自動公開で困ったときのTips集](github-pages-automation-tips.md) 🟡
 
 <!-- recent-articles:end -->
 
@@ -399,6 +399,7 @@
 - [乱数に何を任せ、何を保証するのか——Eliteから『No Man's Sky』まで、プロシージャル生成の約束と限界](procedural-content-generation-history-and-design.md) 🟡
 - [ゲームにおける「ロード時間の隠蔽」技術史：黎明期から現代リマスターまで](history-of-hiding-load-times-in-games.md) 🟢
 - [なぜ最近のゲームは100GBを超えるのか――容量肥大化を支えるアセット、圧縮、差分パッチの実務](why-modern-games-are-so-large.md) 🟡
+- [ゲームを小さくする手間は、誰がいつ払うのか――任天堂のAI圧縮、Kraken、計算で描くテクスチャ](shrinking-game-assets-who-pays-when.md) 🟡
 - [GitやSVNだけではなぜ苦しくなるのか――ゲーム開発のバージョン管理・アセット管理実務](version-control-and-asset-management-for-game-development.md) 🔴
 - [ゲームの文字は誰が決めるのか――デザイナーの判断を支えるために、プランナーが知っておくこと](game-font-selection-license-implementation-for-planners.md) 🟡
 - [Unity Runtime Fee騒動から2026年のマルチエンジン時代へ――Godot台頭とゲームエンジン選定戦略](unity-runtime-fee-controversy-godot-multi-engine-era.md) 🟡
