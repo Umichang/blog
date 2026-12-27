@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:39:22 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:49:35 -0000</lastBuildDate>
+    <item>
+      <title>見えない気持ちに、話しかける――美少女ゲームを作る③</title>
+      <link>https://umichang.github.io/blog/bishojo-game-design-03-talking-to-hidden-feelings.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-03-talking-to-hidden-feelings.html</guid>
+      <description>『トゥルー・ラブストーリー』の下校会話、『キミキス』で思いがけない話題に返ってくる反応、『アマガミ』の行動マップと会話の手札を比べ、相手の気持ちをどこまで見せ、何を遊ぶ人の想像に任せるかを考える。（シリーズ「美少女ゲームを作る」第3回）</description>
+      <pubDate>Sun, 27 Dec 2026 06:49:35 -0000</pubDate>
+    </item>
     <item>
       <title>ゲームを小さくする手間は、誰がいつ払うのか――任天堂のAI圧縮、Kraken、計算で描くテクスチャ</title>
       <link>https://umichang.github.io/blog/shrinking-game-assets-who-pays-when.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-01-going-to-meet-them.html</guid>
       <description>『同級生』『同級生2』と両作のリメイクを手がかりに、噂話から相手の予定を読み、時刻表のようなメモを作って町を歩く遊びのうち、どこまでをプレイヤーに任せ、どこからゲームが手助けするかを考える。（シリーズ「美少女ゲームを作る」第1回）</description>
       <pubDate>Fri, 25 Dec 2026 06:34:34 -0000</pubDate>
-    </item>
-    <item>
-      <title>そこに居るのに、怖くない――ホラーゲームを作るには・番外編</title>
-      <link>https://umichang.github.io/blog/horror-game-design-extra-vr-presence.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/horror-game-design-extra-vr-presence.html</guid>
-      <description>『バイオハザード7』をテレビとVRで遊び比べた実験や、『脱出病棟Ω』でノコギリが当たった瞬間の反応を手がかりに、そこに居る感じと怖さの関係や、ふと我に返る瞬間が遊びにどう影響するかを考える。（シリーズ「ホラーゲームを作るには」番外編）</description>
-      <pubDate>Fri, 25 Dec 2026 04:45:47 -0000</pubDate>
     </item>
   </channel>
 </rss>

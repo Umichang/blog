@@ -1,5 +1,7 @@
 ---
 articles:
+- path: bishojo-game-design-03-talking-to-hidden-feelings.md
+  published_at: '2026-12-27T06:49:35Z'
 - path: shrinking-game-assets-who-pays-when.md
   published_at: '2026-12-27T01:39:22Z'
 - path: what-is-hyper-casual-game.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-26T01:45:07Z'
 - path: bishojo-game-design-01-going-to-meet-them.md
   published_at: '2026-12-25T06:34:34Z'
-- path: horror-game-design-extra-vr-presence.md
-  published_at: '2026-12-25T04:45:47Z'
