@@ -113,6 +113,8 @@ Unreal Engineでは、シェーダーなどの描画状態の組み合わせをP
 
 *画像出典（引用）：Digital Foundry「[Inside PlayStation 5: the specs and the tech that deliver Sony's next-gen vision](https://www.digitalfoundry.net/articles/digitalfoundry-2020-playstation-5-specs-and-tech-that-deliver-sonys-next-gen-vision)」。画像の権利は引用元に帰属します。*
 
+圧縮や展開の手間を、開発側、端末、作る人の誰がいつ引き受けるかは、[ゲームを小さくする手間は、誰がいつ払うのか](shrinking-game-assets-who-pays-when.md)で、任天堂の特許出願やKrakenなどを例に比べている。
+
 圧縮率と合わせて、対象機種にその方式で展開できるデコーダーがあるか、並列に展開できるか、ゲーム本編と同時に動かして余裕があるかを見る必要がある。PCではCPU、GPU、ドライバー、ストレージの幅も広い。最上位機で速い方式が、最低動作環境でも安全とは限らない。
 
 圧縮設定を変えると、見た目の確認から実機での動作試験まで、広い範囲で検証が必要になる。全素材を再変換し、実機でロード、メモリ、画質、音質を検証する。終盤ほど、変更によるリグレッション、つまり以前動いていた箇所の再発不具合が怖い。数GBを削る作業が技術的に可能でも、マスター提出前に再テストを終えられなければ採用できない。
