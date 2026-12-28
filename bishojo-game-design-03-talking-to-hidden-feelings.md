@@ -158,7 +158,7 @@ TLSでは、二人で帰りながら何を話そうかと考えた。『アマ�
 
 [1]: https://pc.watch.impress.co.jp/docs/article/980803/game.htm
 
-<a id="ref-2"></a>2. [相沢恵（取材・構成）「Leaf 高橋龍也＆原田宇陀児インタビュー」][2] — TINAMIX Vol. 1.30、6ページ目、2026年12月27日閲覧。発行日未確認。高橋氏が語る『同級生』とTLS、『To Heart』の執筆。
+<a id="ref-2"></a>2. [相沢恵（取材・構成）「Leaf 高橋龍也＆原田宇陀児インタビュー」][2] — TINAMIX Vol. 1.30、2000年5月1日。6ページ目。高橋氏が語る『同級生』とTLS、『To Heart』の執筆。
 
 [2]: http://www.tinami.com/x/interview/04/page6.html
 

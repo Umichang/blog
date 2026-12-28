@@ -201,7 +201,7 @@ difficulty: green
 
 [1]: https://www.famitsu.com/news/202310/08318863.html
 
-<a id="ref-2"></a>2. [相沢恵（取材・構成）「Leaf 高橋龍也＆原田宇陀児インタビュー」][2] — TINAMIX Vol. 1.30、6ページ目、2026年12月25日閲覧。発行日未確認。恋愛ゲームのパズルと物語についての高橋氏の発言。
+<a id="ref-2"></a>2. [相沢恵（取材・構成）「Leaf 高橋龍也＆原田宇陀児インタビュー」][2] — TINAMIX Vol. 1.30、2000年5月1日。6ページ目。恋愛ゲームのパズルと物語についての高橋氏の発言。
 
 [2]: http://www.tinami.com/x/interview/04/page6.html
 
@@ -209,7 +209,7 @@ difficulty: green
 
 [3]: https://www.gamebusiness.jp/article/2019/07/24/15991.html
 
-<a id="ref-4"></a>4. [相沢恵（取材・構成）「Leaf 高橋龍也＆原田宇陀児インタビュー」][4] — TINAMIX Vol. 1.30、2ページ目、2026年12月25日閲覧。発行日未確認。『同級生』で誰の結末まで見たかについての高橋氏の回想。
+<a id="ref-4"></a>4. [相沢恵（取材・構成）「Leaf 高橋龍也＆原田宇陀児インタビュー」][4] — TINAMIX Vol. 1.30、2000年5月1日。2ページ目。『同級生』で誰の結末まで見たかについての高橋氏の回想。
 
 [4]: http://www.tinami.com/x/interview/04/page2.html
 

@@ -1,5 +1,7 @@
 ---
 articles:
+- path: bishojo-game-design-04-reading-ordinary-days-together.md
+  published_at: '2026-12-28T02:36:11Z'
 - path: bishojo-game-design-03-talking-to-hidden-feelings.md
   published_at: '2026-12-27T06:49:35Z'
 - path: shrinking-game-assets-who-pays-when.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-26T02:44:25Z'
 - path: bishojo-game-design-02-growing-brings-more-people.md
   published_at: '2026-12-26T01:45:07Z'
-- path: bishojo-game-design-01-going-to-meet-them.md
-  published_at: '2026-12-25T06:34:34Z'
