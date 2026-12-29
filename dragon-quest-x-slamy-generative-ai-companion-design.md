@@ -10,7 +10,7 @@ difficulty: yellow
 
 ![「これからよろしくデスら！」とプレイヤーへ自発的に挨拶するおしゃべりスラミィ](image/dragon-quest-x-slamy-official-reaction.webp)
 
-出典：[目覚めし冒険者の広場「対話型AIバディ『おしゃべりスラミィ』クローズドベータテスト参加者募集！」][1]（© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX。画像は引用、MIT License の対象外）。
+出典：[目覚めし冒険者の広場「対話型AIバディ『おしゃべりスラミィ』クローズドベータテスト参加者募集！」][1]（© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX。画像は引用、CC BY 4.0 の対象外）。
 
 2026年3月18日の記者説明会では、『ドラゴンクエストX オンライン』ショーランナーの安西崇氏、スクウェア・エニックスAI＆エンジン開発ディビジョンの荒牧岳志氏、Google Cloudでゲーム部門のグローバルディレクターを務めるジャック・ビューザー氏が、その狙いを「真のゲーム内の相棒」という方向性から説明した。4月20日から5月20日11時59分までは当選者を対象としたクローズドベータテストが実施された。正式提供については、8月2日公表（8月6日更新）の中長期展望でも課題への対応と開発継続が示されるにとどまり、執筆時点の2026年8月23日において具体的な時期は明らかにされていない。[[3](#ref-3)][[4](#ref-4)][[5](#ref-5)]
 
@@ -157,4 +157,4 @@ Ubisoft Entertainmentの研究プロジェクト「Teammates」は、スラミ�
 
 ----
 
-この文書は、Perplexity、Claude、ChatGPT の3つのAIの支援を受けて著述されたものです。引用画像を除き、MIT License にて提供されています。
+このブログは、Perplexity、Claude、ChatGPT、Meta Muse の4つのAIの支援を受けて制作しています。この文書は、引用画像を除き、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) で提供しています。

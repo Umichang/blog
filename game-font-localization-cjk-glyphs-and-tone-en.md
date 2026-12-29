@@ -225,4 +225,4 @@ Even a perfectly translated line can pull a player out of the game if a familiar
 
 ----
 
-This document was written with the assistance of Perplexity, Claude, and ChatGPT. Except for quoted images, it is provided under the MIT License.
+This blog is produced with the assistance of four AIs: Perplexity, Claude, ChatGPT, and Meta Muse. Except for quoted images, this document is provided under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

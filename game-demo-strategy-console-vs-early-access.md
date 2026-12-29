@@ -40,7 +40,7 @@ difficulty: green
 
 ![『仁王3』公式スクリーンショットの戦闘場面](image/nioh3-alpha-demo-playstation-blog.webp)
 
-出典：[PlayStation Blog「PS5®『仁王3』2026年初頭発売決定！ 期間限定の体験版も本日配信開始！」][7]（©コーエーテクモゲームス。画像は引用、MIT License の対象外）。
+出典：[PlayStation Blog「PS5®『仁王3』2026年初頭発売決定！ 期間限定の体験版も本日配信開始！」][7]（©コーエーテクモゲームス。画像は引用、CC BY 4.0 の対象外）。
 
 ### コミュニティの早期形成
 
@@ -90,7 +90,7 @@ Steamの公式ドキュメントでは「早期アクセスはゲームの予約
 
 ![Steamworksドキュメントの早期アクセス説明画面](image/steamworks-early-access-doc.webp)
 
-出典：[Steamworksドキュメント - 早期アクセス][16]（スクリーンショットは引用、MIT License の対象外）。
+出典：[Steamworksドキュメント - 早期アクセス][16]（スクリーンショットは引用、CC BY 4.0 の対象外）。
 
 ### 早期アクセスの主なメリット
 
@@ -120,7 +120,7 @@ Steamの公式ドキュメントでは「早期アクセスはゲームの予約
 
 ![Steam Nextフェス公式ページで体験版が並ぶ一覧UI](image/steam-next-fest-demo-list.webp)
 
-出典：[Steam Nextフェス公式ページ][26]（2026年6月26日時点の表示。スクリーンショットは引用、MIT License の対象外）。
+出典：[Steam Nextフェス公式ページ][26]（2026年6月26日時点の表示。スクリーンショットは引用、CC BY 4.0 の対象外）。
 
 ゲーム市場コンサルタントのChris Zukowski氏の分析によれば、Steam Nextフェスで注目を集めるためには「直前ではなく数か月前から体験版を公開しておくこと」が有効であり、フェス1ヶ月以上前から公開したゲームはフェス直前に公開したゲームと比べてプレイヤー数の中央値が2倍以上多かったという。また、体験版を事前に公開してストリーマー（実況者）にプレイさせることが、フェス参加前のウィッシュリスト獲得の重要な手段となる。[[28](#ref-28)][[29](#ref-29)]
 
@@ -276,4 +276,4 @@ Steam早期アクセスは、資金調達とコミュニティ構築という点
 
 ----
 
-この文書は、Perplexity、Claude、ChatGPT の3つのAIの支援を受けて著述されたものです。引用画像を除き、MIT License にて提供されています。
+このブログは、Perplexity、Claude、ChatGPT、Meta Muse の4つのAIの支援を受けて制作しています。この文書は、引用画像を除き、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) で提供しています。

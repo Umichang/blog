@@ -53,4 +53,18 @@ Cloudflare の token は Web Analytics でホスト名 `umichang.github.io` を�
 
 ## ライセンス
 
-このリポジトリの文章は、注記がない限り MIT License で提供しています。詳細は [LICENSE](LICENSE) を参照してください。
+このリポジトリでは、文章とコードでライセンスを分けています。個別に注記がある場合は、その注記に従います。
+
+| 対象 | ライセンス | 全文 |
+| --- | --- | --- |
+| 記事などの文書と、自作の図表・画像 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) | [LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt) |
+| コード（`apps/` のミニWebアプリ、`scripts/`、`test/`、`assets/`、`_layouts/`、`_includes/` など）と、記事の中のコード例 | MIT License | [LICENSE](LICENSE) |
+
+次のものは、上のどちらのライセンスの対象にも含みません。
+
+- 引用した画像と文章、埋め込んだ動画・投稿・音源（権利はそれぞれの権利者にあります）
+- 第三者が提供する素材（ナビゲーションの背景画像など）
+
+文書を利用するときは、著作者名（Kai Kuchiki）、記事のタイトルとURL、CC BY 4.0 で提供されていること、変更した場合はその旨を表示してください。
+
+文書のライセンスは、2026年12月29日に MIT License から CC BY 4.0 へ変更しました。変更より前に MIT License で入手した版は、引き続き MIT License で利用できます。
