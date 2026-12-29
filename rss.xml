@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:00:37 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:47:03 -0000</lastBuildDate>
+    <item>
+      <title>うまく隠れるほど、遊びが止まる――『めっちゃカメレオン』が「見落とされた人」に点をあげた理由</title>
+      <link>https://umichang.github.io/blog/meccha-chameleon-overlooked-ranking-design.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/meccha-chameleon-overlooked-ranking-design.html</guid>
+      <description>『めっちゃカメレオン』がハンターの目の前で見落とされた人に点を与える理由をたどり、移動中や分身の得点の見直しと試合後の答え合わせから、勝ちたい気持ちを面白い隠れ方に結び付ける工夫を考える。</description>
+      <pubDate>Tue, 29 Dec 2026 03:47:03 -0000</pubDate>
+    </item>
     <item>
       <title>いつ戻っても、続きが待っている――美少女ゲームを作る⑥</title>
       <link>https://umichang.github.io/blog/bishojo-game-design-06-the-story-waits-for-you.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-03-talking-to-hidden-feelings.html</guid>
       <description>『トゥルー・ラブストーリー』の下校会話、『キミキス』で思いがけない話題に返ってくる反応、『アマガミ』の行動マップと会話の手札を比べ、相手の気持ちをどこまで見せ、何を遊ぶ人の想像に任せるかを考える。（シリーズ「美少女ゲームを作る」第3回）</description>
       <pubDate>Sun, 27 Dec 2026 06:49:35 -0000</pubDate>
-    </item>
-    <item>
-      <title>ゲームを小さくする手間は、誰がいつ払うのか――任天堂のAI圧縮、Kraken、計算で描くテクスチャ</title>
-      <link>https://umichang.github.io/blog/shrinking-game-assets-who-pays-when.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/shrinking-game-assets-who-pays-when.html</guid>
-      <description>任天堂のAI圧縮の出願、PS5のKraken、NVIDIAのNTC、ニンテンドー3DS、MapSynthを例に、データを縮めて配る方法と作り方を配る方法を比べ、配信容量・保存容量・描画メモリのどれを減らすかで制作中とプレイ中の手間がどう変わるかを考える。</description>
-      <pubDate>Sun, 27 Dec 2026 01:39:22 -0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [うまく隠れるほど、遊びが止まる――『めっちゃカメレオン』が「見落とされた人」に点をあげた理由](meccha-chameleon-overlooked-ranking-design.md) 🟢
 - [いつ戻っても、続きが待っている――美少女ゲームを作る⑥](bishojo-game-design-06-the-story-waits-for-you.md) 🟢
 - [会えない日も、時計は進む――美少女ゲームを作る⑤](bishojo-game-design-05-when-you-cannot-meet.md) 🟢
 - [何でもない日を、一緒に読む――美少女ゲームを作る④](bishojo-game-design-04-reading-ordinary-days-together.md) 🟢
 - [見えない気持ちに、話しかける――美少女ゲームを作る③](bishojo-game-design-03-talking-to-hidden-feelings.md) 🟢
-- [ゲームを小さくする手間は、誰がいつ払うのか――任天堂のAI圧縮、Kraken、計算で描くテクスチャ](shrinking-game-assets-who-pays-when.md) 🟡
 
 <!-- recent-articles:end -->
 
@@ -213,6 +213,7 @@
 - [『The Last of Us』は、なぜ「生き残る判断」を手放させないのか――資源、遭遇、敵AI、エリーのAIから読む設計](the-last-of-us-single-player-core-design.md) 🟡
 - [『METAL GEAR SOLID 3』は「サバイバル」をどう数値と操作へ翻訳したか――『METAL GEAR SOLID Δ』に学ぶ、変えないための変更](metal-gear-solid-3-survival-system-remake-translation.md) 🟡
 - [『METAL GEAR SOLID 4』のオクトカムは何を自動化したのか――迷彩と長大なカットシーンから読む、プレイヤーの裁量の設計](metal-gear-solid-4-octocamo-cutscene-agency.md) 🟡
+- [うまく隠れるほど、遊びが止まる――『めっちゃカメレオン』が「見落とされた人」に点をあげた理由](meccha-chameleon-overlooked-ranking-design.md) 🟢
 - [『バイオハザード4』と『バイオRE:4』——変えた設計、変えなかった設計](re4-vs-re4remake-game-design.md) 🟡
 - [『風ノ旅ビト』から『Sky 星を紡ぐ子どもたち』へ――非言語コミュニケーションを持続する関係へ翻訳する設計](journey-sky-nonverbal-communication-live-service-design.md) 🟡
 - [CEDEC2026予習：対話をメカニクスとして設計する――マーダーミステリー、TRPG、人狼、デジタルゲームの系譜](cedec2026-communication-games-murder-mystery-dialogue-mechanics.md) 🟡
