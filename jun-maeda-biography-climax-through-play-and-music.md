@@ -116,7 +116,7 @@ Keyはその後、全年齢向けの『CLANNAD』（2004年）や『リトルバ
 
 <a id="ref-1"></a>1. [ビジュアルアーツ「訃報」][1] — ビジュアルアーツ公式サイト、2026年12月8日。公式サイト上の告知名は「麻枝 准 逝去のお知らせ」。
 
-[1]: https://nhp.visual-arts.jp/wp/wp-content/uploads/2026/12/VA20261208_JP.pdf
+[1]: https://va-trialdist.azureedge.net/visual-arts/announcements/VA20261208_JP.pdf
 
 <a id="ref-2"></a>2. [ビジュアルアーツ「麻枝 准に関する大切なお知らせ」][2] — ビジュアルアーツ公式サイト、2026年10月19日。
 

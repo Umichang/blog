@@ -177,13 +177,13 @@ difficulty: green
 
 高橋氏は、恋愛ゲームのパズルの例に、『同級生』で相手を追いかけることと並べて、『ときめきメモリアル』で主人公の能力を表す数値を上げることを挙げている。[[2](#ref-2)] 次は、こちらを見てみたい。
 
-第2回以降は、今のところ次の順で取り上げる予定だ。内容や順番は変わることがある。
+第2回以降では、次の順で取り上げた。
 
-- 第2回　『ときめきメモリアル』
-- 第3回　『トゥルー・ラブストーリー』『キミキス』『アマガミ』
-- 第4回　『雫』『痕』『To Heart』と、感情を揺さぶる物語を中心に据えた[「泣きゲー」](jun-maeda-biography-climax-through-play-and-music.md)
-- 第5回　『ラブプラス』
-- 第6回　『ヘブンバーンズレッド』『ブルーアーカイブ』『ステラソラ』
+- 第2回　[磨くほど、放っておけない人が増える](bishojo-game-design-02-growing-brings-more-people.md)――『ときめきメモリアル』
+- 第3回　[見えない気持ちに、話しかける](bishojo-game-design-03-talking-to-hidden-feelings.md)――『トゥルー・ラブストーリー』『キミキス』『アマガミ』
+- 第4回　[何でもない日を、一緒に読む](bishojo-game-design-04-reading-ordinary-days-together.md)――『雫』『痕』『To Heart』『ONE』『Kanon』『AIR』
+- 第5回　[会えない日も、時計は進む](bishojo-game-design-05-when-you-cannot-meet.md)――『Little Lovers』『ラブプラス』
+- 第6回　[いつ戻っても、続きが待っている](bishojo-game-design-06-the-story-waits-for-you.md)――『ブルーアーカイブ』『ステラソラ』『ヘブンバーンズレッド』
 
 仲よくなるまでの手間を、何にするか。
 

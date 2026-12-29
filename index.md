@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [いつ戻っても、続きが待っている――美少女ゲームを作る⑥](bishojo-game-design-06-the-story-waits-for-you.md) 🟢
 - [会えない日も、時計は進む――美少女ゲームを作る⑤](bishojo-game-design-05-when-you-cannot-meet.md) 🟢
 - [何でもない日を、一緒に読む――美少女ゲームを作る④](bishojo-game-design-04-reading-ordinary-days-together.md) 🟢
 - [見えない気持ちに、話しかける――美少女ゲームを作る③](bishojo-game-design-03-talking-to-hidden-feelings.md) 🟢
 - [ゲームを小さくする手間は、誰がいつ払うのか――任天堂のAI圧縮、Kraken、計算で描くテクスチャ](shrinking-game-assets-who-pays-when.md) 🟡
-- [広告の数秒で、遊び方が伝わるか――ハイパーカジュアルとは何か？](what-is-hyper-casual-game.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -307,6 +307,7 @@
 - 第3回：[見えない気持ちに、話しかける――美少女ゲームを作る③](bishojo-game-design-03-talking-to-hidden-feelings.md) 🟢
 - 第4回：[何でもない日を、一緒に読む――美少女ゲームを作る④](bishojo-game-design-04-reading-ordinary-days-together.md) 🟢
 - 第5回：[会えない日も、時計は進む――美少女ゲームを作る⑤](bishojo-game-design-05-when-you-cannot-meet.md) 🟢
+- 第6回：[いつ戻っても、続きが待っている――美少女ゲームを作る⑥](bishojo-game-design-06-the-story-waits-for-you.md) 🟢
 
 ## 🛠️ 開発・運営とビジネス
 
