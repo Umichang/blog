@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:36:11 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:17:09 -0000</lastBuildDate>
+    <item>
+      <title>会えない日も、時計は進む――美少女ゲームを作る⑤</title>
+      <link>https://umichang.github.io/blog/bishojo-game-design-05-when-you-cannot-meet.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-05-when-you-cannot-meet.html</guid>
+      <description>パソコンの中の家族と一年暮らす『Little Lovers』と、告白の先に終わりを設けなかった『ラブプラス』を比べ、時計をずらす機能や約束を破ったときの返事から、現実の時間で会う遊びが、会えない日をどう扱ったかを考える。（シリーズ「美少女ゲームを作る」第5回）</description>
+      <pubDate>Tue, 29 Dec 2026 01:17:09 -0000</pubDate>
+    </item>
     <item>
       <title>何でもない日を、一緒に読む――美少女ゲームを作る④</title>
       <link>https://umichang.github.io/blog/bishojo-game-design-04-reading-ordinary-days-together.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/what-is-hyper-casual-game.html</guid>
       <description>車の流れに合流する『Traffic Run!』の試作と検証を例に、広告の数秒で遊びの面白さが伝わるかをどう確かめるのか、ハイパーカジュアルの開発と広告収益の仕組みからひもとく。</description>
       <pubDate>Sat, 26 Dec 2026 02:44:25 -0000</pubDate>
-    </item>
-    <item>
-      <title>磨くほど、放っておけない人が増える――美少女ゲームを作る②</title>
-      <link>https://umichang.github.io/blog/bishojo-game-design-02-growing-brings-more-people.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-02-growing-brings-more-people.html</guid>
-      <description>『ときめきメモリアル』で自分を磨くほど知り合いが増えて休日が忙しくなる仕組みや、放っておいた相手に付く爆弾、能力に関係なく現れる館林見晴を手がかりに、好きな人と仲よくなるまでの手間を考える。（シリーズ「美少女ゲームを作る」第2回）</description>
-      <pubDate>Sat, 26 Dec 2026 01:45:07 -0000</pubDate>
     </item>
   </channel>
 </rss>
