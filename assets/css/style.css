@@ -364,6 +364,11 @@ img { max-width: 100%; }
 }
 .article-body blockquote > *:first-child { margin-top: 0; }
 .article-body blockquote > *:last-child { margin-bottom: 0; }
+/* Xのポスト埋め込み。widgets.jsが幅550px以下のdivに置き換えるため、左右の余白を均等にして中央に置く。 */
+.article-body .twitter-tweet {
+  margin-left: auto;
+  margin-right: auto;
+}
 /* コードブロック（kramdown+rougeの出力 <div class="highlighter-rouge"><pre class="highlight"><code>）。
    従来は無地の等幅テキストで区切りが分かりにくかったため、背景色と枠線を付ける。 */
 .article-body .highlighter-rouge {
