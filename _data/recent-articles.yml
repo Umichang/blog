@@ -1,5 +1,7 @@
 ---
 articles:
+- path: game-industry-outlook-2027.md
+  published_at: '2026-12-31T22:17:04Z'
 - path: game-industry-layoffs-2026-review-2027-outlook.md
   published_at: '2026-12-31T01:02:58Z'
 - path: snk-crossover-ip-license-after-ownership-changes.md
@@ -8,5 +10,3 @@ articles:
   published_at: '2026-12-29T03:47:03Z'
 - path: bishojo-game-design-06-the-story-waits-for-you.md
   published_at: '2026-12-29T02:00:37Z'
-- path: bishojo-game-design-05-when-you-cannot-meet.md
-  published_at: '2026-12-29T01:17:09Z'

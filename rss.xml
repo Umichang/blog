@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:02:58 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:17:04 -0000</lastBuildDate>
+    <item>
+      <title>2027年のゲームは、何が帰ってきて、何が新しく始まるのか――TGA 2026から読む一年</title>
+      <link>https://umichang.github.io/blog/game-industry-outlook-2027.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-industry-outlook-2027.html</guid>
+      <description>日本で4月8日に発売される『FFVII リベレーション』と『EXODUS』を起点に、懐かしいシリーズの新作や初めて出会う物語、冒険を覚えていてくれる相棒をたどり、2027年の企画書に何を書くかを考える。</description>
+      <pubDate>Thu, 31 Dec 2026 22:17:04 -0000</pubDate>
+    </item>
     <item>
       <title>2026年、ゲーム業界を離れた人たちはどこへ向かうのか――レイオフの総括と2027年の行き先</title>
       <link>https://umichang.github.io/blog/game-industry-layoffs-2026-review-2027-outlook.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-06-the-story-waits-for-you.html</guid>
       <description>全6回で見てきた「仲よくなるまでの手間」を振り返り、『ブルーアーカイブ』の先生の返事、『ステラソラ』の読み返せる分岐、『ヘブンバーンズレッド』の最終章を手がかりに、しばらくゲームを離れた人が戻って物語の続きを読める条件を考える。（シリーズ「美少女ゲームを作る」第6回）</description>
       <pubDate>Tue, 29 Dec 2026 02:00:37 -0000</pubDate>
-    </item>
-    <item>
-      <title>会えない日も、時計は進む――美少女ゲームを作る⑤</title>
-      <link>https://umichang.github.io/blog/bishojo-game-design-05-when-you-cannot-meet.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-05-when-you-cannot-meet.html</guid>
-      <description>パソコンの中の家族と一年暮らす『Little Lovers』と、告白の先に終わりを設けなかった『ラブプラス』を比べ、時計をずらす機能や約束を破ったときの返事から、現実の時間で会う遊びが、会えない日をどう扱ったかを考える。（シリーズ「美少女ゲームを作る」第5回）</description>
-      <pubDate>Tue, 29 Dec 2026 01:17:09 -0000</pubDate>
     </item>
   </channel>
 </rss>
