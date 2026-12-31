@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [2026年、ゲーム業界を離れた人たちはどこへ向かうのか――レイオフの総括と2027年の行き先](game-industry-layoffs-2026-review-2027-outlook.md) 🟢
 - [名前を貸したあと、作品を守る手は残っているか――『SNKクロスオーバー』の騒動と、SNKのIPがたどった25年](snk-crossover-ip-license-after-ownership-changes.md) 🟡
 - [うまく隠れるほど、遊びが止まる――『めっちゃカメレオン』が「見落とされた人」に点をあげた理由](meccha-chameleon-overlooked-ranking-design.md) 🟢
 - [いつ戻っても、続きが待っている――美少女ゲームを作る⑥](bishojo-game-design-06-the-story-waits-for-you.md) 🟢
 - [会えない日も、時計は進む――美少女ゲームを作る⑤](bishojo-game-design-05-when-you-cannot-meet.md) 🟢
-- [何でもない日を、一緒に読む――美少女ゲームを作る④](bishojo-game-design-04-reading-ordinary-days-together.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -619,6 +619,7 @@
 - [ディレクターとプロデューサーは何が違うのか――役職の基礎知識](game-director-producer-role-boundaries.md) 🟢
 - [日本のゲーム業界における「クランチ」と労働法制の歴史](game-crunch-labor-law-japan-history.md) 🟡
 - [欧米ゲーム業界で続く大規模レイオフと、日本の労働法制](game-industry-mass-layoffs-japan-labor-law.md) 🟡
+- [2026年、ゲーム業界を離れた人たちはどこへ向かうのか――レイオフの総括と2027年の行き先](game-industry-layoffs-2026-review-2027-outlook.md) 🟢
 - [EAが非上場になって、現場で何が変わったのか――株主と貸し手が開発の判断に届くまで](ea-lbo-take-private-publisher-capital-structure-shift.md) 🟡
 - [ゲームプランナーの転職論――スキルアップか、泥舟から逃げるか](game-planner-career-change-preparation.md) 🟢
 - [同人ゲームプランナーの個人事業と確定申告――兼業と企業への助っ人参画を分けて考える](indie-game-planner-sole-proprietor-tax-contract-social-insurance.md) 🔴

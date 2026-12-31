@@ -5,7 +5,14 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:59:59 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:02:58 -0000</lastBuildDate>
+    <item>
+      <title>2026年、ゲーム業界を離れた人たちはどこへ向かうのか――レイオフの総括と2027年の行き先</title>
+      <link>https://umichang.github.io/blog/game-industry-layoffs-2026-review-2027-outlook.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/game-industry-layoffs-2026-review-2027-outlook.html</guid>
+      <description>大晦日にサーバーを閉じる『Arkheron』を起点に、2026年の国内外のゲーム業界の人員削減を振り返り、業界外への転職、アジアに集まる求人、かつての仲間との起業から、2027年の仕事のありかを考える。</description>
+      <pubDate>Thu, 31 Dec 2026 01:02:58 -0000</pubDate>
+    </item>
     <item>
       <title>名前を貸したあと、作品を守る手は残っているか――『SNKクロスオーバー』の騒動と、SNKのIPがたどった25年</title>
       <link>https://umichang.github.io/blog/snk-crossover-ip-license-after-ownership-changes.html</link>
@@ -33,13 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-05-when-you-cannot-meet.html</guid>
       <description>パソコンの中の家族と一年暮らす『Little Lovers』と、告白の先に終わりを設けなかった『ラブプラス』を比べ、時計をずらす機能や約束を破ったときの返事から、現実の時間で会う遊びが、会えない日をどう扱ったかを考える。（シリーズ「美少女ゲームを作る」第5回）</description>
       <pubDate>Tue, 29 Dec 2026 01:17:09 -0000</pubDate>
-    </item>
-    <item>
-      <title>何でもない日を、一緒に読む――美少女ゲームを作る④</title>
-      <link>https://umichang.github.io/blog/bishojo-game-design-04-reading-ordinary-days-together.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-04-reading-ordinary-days-together.html</guid>
-      <description>『雫』『痕』から『To Heart』へと続く文章を読む遊びの変化と、『ONE』『Kanon』『AIR』の笑いや返事、選択肢を手がかりに、何でもない日を一緒に読むうちに相手が大切な人になる過程をたどる。（シリーズ「美少女ゲームを作る」第4回）</description>
-      <pubDate>Mon, 28 Dec 2026 02:36:11 -0000</pubDate>
     </item>
   </channel>
 </rss>
