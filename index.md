@@ -37,11 +37,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [メダルゲームは、なぜ何も持ち帰れないのに50年以上続いたのか――風営法と店内循環の産業構造](medal-game-no-cash-prize-industry-structure.md) 🟡
 - [名前を貸したあと、作品を守る手は残っているか――『SNKクロスオーバー』の騒動と、SNKのIPがたどった25年](snk-crossover-ip-license-after-ownership-changes.md) 🟡
 - [うまく隠れるほど、遊びが止まる――『めっちゃカメレオン』が「見落とされた人」に点をあげた理由](meccha-chameleon-overlooked-ranking-design.md) 🟢
 - [いつ戻っても、続きが待っている――美少女ゲームを作る⑥](bishojo-game-design-06-the-story-waits-for-you.md) 🟢
 - [会えない日も、時計は進む――美少女ゲームを作る⑤](bishojo-game-design-05-when-you-cannot-meet.md) 🟢
-- [何でもない日を、一緒に読む――美少女ゲームを作る④](bishojo-game-design-04-reading-ordinary-days-together.md) 🟢
 
 <!-- recent-articles:end -->
 
