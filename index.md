@@ -695,6 +695,6 @@
 
 ## ✨ 番外編
 
-- [番外編：生成AIと一緒に、このブログを作るまで（四訂版）](making-this-blog-with-ai-tools.md) 🟢
+- [番外編：生成AIと一緒に、このブログを作るまで（五訂版）](making-this-blog-with-ai-tools.md) 🟢
 - [番外編：7時47分の記事は、昼に届く――GitHub Pagesの自動公開で困ったときのTips集](github-pages-automation-tips.md) 🟡
 - [番外編：アドベントカレンダー2026――ゲームの噂を25日間、確かめてみた](advent-calendar-2026.md) 🟢
