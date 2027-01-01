@@ -6,6 +6,8 @@ difficulty: yellow
 
 # AIで「勝手移植」が速くなる時代――速く作れることは、出してよい理由になるか
 
+日本語 ｜ [English](unauthorized-ports-ai-speed-is-not-permission-en.md) ｜ [Português (Brasil)](unauthorized-ports-ai-speed-is-not-permission-pt-br.md)
+
 > 2027年1月1日改版：2026年末までの動きを反映し、本文を全面的に改めました。内容の変更はGitの履歴から追えます。
 
 ## はじめに

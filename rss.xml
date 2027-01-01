@@ -5,7 +5,21 @@
     <link>https://umichang.github.io/blog/</link>
     <description>ゲームや技術に関する調査記事をまとめています。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:17:04 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:28:43 -0000</lastBuildDate>
+    <item>
+      <title>Quando a IA acelera os ports não autorizados: poder fazer rápido justifica lançar?</title>
+      <link>https://umichang.github.io/blog/unauthorized-ports-ai-speed-is-not-permission-pt-br.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/unauthorized-ports-ai-speed-is-not-permission-pt-br.html</guid>
+      <description>O que você precisa conferir antes de lançar um port? Os casos de Tekken 6, GG Aleste 3 e Alundra mostram o que está em jogo, dos arquivos distribuídos aos projetos que ainda não vieram a público.</description>
+      <pubDate>Fri, 01 Jan 2027 15:28:43 -0000</pubDate>
+    </item>
+    <item>
+      <title>When AI Speeds Up Unauthorized Ports: Does Being Able to Make One Quickly Justify Releasing It?</title>
+      <link>https://umichang.github.io/blog/unauthorized-ports-ai-speed-is-not-permission-en.html</link>
+      <guid isPermaLink="true">https://umichang.github.io/blog/unauthorized-ports-ai-speed-is-not-permission-en.html</guid>
+      <description>Cases involving Tekken 6, GG Aleste 3, and Alundra show why a port’s release can affect rights, unannounced projects, and the demos players get to try.</description>
+      <pubDate>Fri, 01 Jan 2027 15:27:06 -0000</pubDate>
+    </item>
     <item>
       <title>2027年のゲームは、何が帰ってきて、何が新しく始まるのか――TGA 2026から読む一年</title>
       <link>https://umichang.github.io/blog/game-industry-outlook-2027.html</link>
@@ -26,20 +40,6 @@
       <guid isPermaLink="true">https://umichang.github.io/blog/snk-crossover-ip-license-after-ownership-changes.html</guid>
       <description>『SNKクロスオーバー』の台詞や音をめぐる開発チームの修正報告とSNKの声明を手がかりに、旧SNKからの権利の譲渡とその後の株主・経営者の交代を区別し、作品を貸す側と借りる側が監修の判断や公開前の修正手順をどう後任に引き継ぐかを考える。</description>
       <pubDate>Tue, 29 Dec 2026 06:59:59 -0000</pubDate>
-    </item>
-    <item>
-      <title>うまく隠れるほど、遊びが止まる――『めっちゃカメレオン』が「見落とされた人」に点をあげた理由</title>
-      <link>https://umichang.github.io/blog/meccha-chameleon-overlooked-ranking-design.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/meccha-chameleon-overlooked-ranking-design.html</guid>
-      <description>『めっちゃカメレオン』がハンターの目の前で見落とされた人に点を与える理由をたどり、移動中や分身の得点の見直しと試合後の答え合わせから、勝ちたい気持ちを面白い隠れ方に結び付ける工夫を考える。</description>
-      <pubDate>Tue, 29 Dec 2026 03:47:03 -0000</pubDate>
-    </item>
-    <item>
-      <title>いつ戻っても、続きが待っている――美少女ゲームを作る⑥</title>
-      <link>https://umichang.github.io/blog/bishojo-game-design-06-the-story-waits-for-you.html</link>
-      <guid isPermaLink="true">https://umichang.github.io/blog/bishojo-game-design-06-the-story-waits-for-you.html</guid>
-      <description>全6回で見てきた「仲よくなるまでの手間」を振り返り、『ブルーアーカイブ』の先生の返事、『ステラソラ』の読み返せる分岐、『ヘブンバーンズレッド』の最終章を手がかりに、しばらくゲームを離れた人が戻って物語の続きを読める条件を考える。（シリーズ「美少女ゲームを作る」第6回）</description>
-      <pubDate>Tue, 29 Dec 2026 02:00:37 -0000</pubDate>
     </item>
   </channel>
 </rss>

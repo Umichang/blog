@@ -30,11 +30,11 @@
 ## 🆕 新着記事
 
 <!-- recent-articles:start -->
+- [Quando a IA acelera os ports não autorizados: poder fazer rápido justifica lançar?](unauthorized-ports-ai-speed-is-not-permission-pt-br.md) 🟡
+- [When AI Speeds Up Unauthorized Ports: Does Being Able to Make One Quickly Justify Releasing It?](unauthorized-ports-ai-speed-is-not-permission-en.md) 🟡
 - [2027年のゲームは、何が帰ってきて、何が新しく始まるのか――TGA 2026から読む一年](game-industry-outlook-2027.md) 🟢
 - [2026年、ゲーム業界を離れた人たちはどこへ向かうのか――レイオフの総括と2027年の行き先](game-industry-layoffs-2026-review-2027-outlook.md) 🟢
 - [名前を貸したあと、作品を守る手は残っているか――『SNKクロスオーバー』の騒動と、SNKのIPがたどった25年](snk-crossover-ip-license-after-ownership-changes.md) 🟡
-- [うまく隠れるほど、遊びが止まる――『めっちゃカメレオン』が「見落とされた人」に点をあげた理由](meccha-chameleon-overlooked-ranking-design.md) 🟢
-- [いつ戻っても、続きが待っている――美少女ゲームを作る⑥](bishojo-game-design-06-the-story-waits-for-you.md) 🟢
 
 <!-- recent-articles:end -->
 
@@ -580,6 +580,8 @@
 - [生成AIと著作権法 ― ゲーム業界の実務論点ガイド](generative-ai-copyright-game-industry-guide.md) 🔴
 - [その顔と声は、誰の了承で使うのか――ゲームの役者・声優の権利と、生成AI時代にやってはいけないこと](performer-voice-likeness-rights-in-games.md) 🟡
 - [AIで「勝手移植」が速くなる時代――速く作れることは、出してよい理由になるか](unauthorized-ports-ai-speed-is-not-permission.md) 🟡
+- [When AI Speeds Up Unauthorized Ports: Does Being Able to Make One Quickly Justify Releasing It?](unauthorized-ports-ai-speed-is-not-permission-en.md) 🟡
+- [Quando a IA acelera os ports não autorizados: poder fazer rápido justifica lançar?](unauthorized-ports-ai-speed-is-not-permission-pt-br.md) 🟡
 - [ゲームシステムに関わる特許：プランナーが知るべき特許リスクと取得戦略](game-system-patents-risks-and-strategy-for-planners.md) 🟡
 - [『パルワールド』訴訟はゲームデザインをどう動かしたか――特許係争と1.0正式版までの歩み](palworld-nintendo-patent-lawsuit-and-game-design-analysis.md) 🔴
 - [ソニーvsテンセント『Horizon』対『Light of Motiram』訴訟の経緯と決着](sony-tencent-horizon-light-of-motiram-lawsuit.md) 🟡
