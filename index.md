@@ -494,7 +494,7 @@
 - [ゲームはどこまで保存できるのか――博物館に残せる作品と、戻らないライブサービスの「お祭り」](game-preservation-playable-archives-and-live-service-limits.md) 🟡
 - [『文豪ストレイドッグス 迷ヰ犬怪奇譚』――告知から実質1日、廃業と「異能石」払戻し拒否が突いた法とサービス終了設計の隙間](bungo-stray-dogs-mayoi-inu-bankruptcy-shutdown-refund-gap.md) 🔴
 - [『BLUE PROTOCOL』はなぜ美しいまま終わったのか――絵が集めた客層と、設計が想定した客層のずれ](blue-protocol-visual-success-and-live-service-failure.md) 🟡
-- [Concordはなぜ2週間で終わったのか――市場適合と「超短命サービス終了」の実務](concord-rapid-shutdown-case-study.md) 🟢
+- [Concordはなぜ2週間で終わったのか――無料のベータには来た人が、発売日に来なかった](concord-rapid-shutdown-case-study.md) 🟢
 - [TOKYO BEASTはなぜ76日で終わったのか――大型ブロックチェーンゲームの立ち上げから撤退まで](tokyo-beast-p2e-game-shutdown-case-study.md) 🟡
 - [『ファイナルファンタジーXIV モバイル』は中国で何に挑み、なぜ468日で終わったのか――ガチャなしの本格MMOと、ライセンスが止めたグローバル展開](ffxiv-mobile-license-termination-global-cancellation.md) 🟡
 
