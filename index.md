@@ -512,7 +512,7 @@
 - [『めっちゃカメレオン』の悪性ModマップとDiscord乗っ取り――「技術的な連鎖」と「同一犯」を混同しないために](meccha-chameleon-workshop-malware-discord-incident.md) 🔴
 - [にじさんじ甲子園――個人発の大会に、パブリッシャーが関与を深めた軌跡](nijisanji-koshien-publisher-engagement-design.md) 🟢
 - [『hololive Dreams』とholo Indie――配信者IPを「ファンと一緒に遊び続けるゲーム」へ翻訳する設計](hololive-dreams-vtuber-ip-co-creation-design.md) 🟡
-- [にじさんじサーバー――Minecraftのアバターが育てる、もう一つの生活拠点](nijisanji-minecraft-server-digital-twin-governance.md) 🟢
+- [にじさんじサーバー――置きっぱなしの丸石が、みんなの名所になるまで](nijisanji-minecraft-server-digital-twin-governance.md) 🟢
 
 ### 💳 マネタイズ・F2P・デジタル商品
 
